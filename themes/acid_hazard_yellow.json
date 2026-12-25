@@ -1,0 +1,9 @@
+{
+  "name": "Радіація (Яскраво-жовтий + Чорний)",
+  "accent": "#ffe600",
+  "text_main": "#fffbe0",
+  "border": "#998a00",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1f1c00, stop:0.5 #121000, stop:1 #080700)",
+  "bg_panel": "#0a0900",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #3b3500, stop:1 #211d00)"
+}

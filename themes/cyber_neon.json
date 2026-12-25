@@ -1,0 +1,9 @@
+{
+  "name": "Кіберпанк Неон (Бірюза + Фіолет)",
+  "accent": "#00f0ff",
+  "text_main": "#e0f7ff",
+  "border": "#0088aa",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #140c24, stop:0.5 #0d1629, stop:1 #080b14)",
+  "bg_panel": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0b192c, stop:1 #060d17)",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1b2845, stop:1 #101729)"
+}

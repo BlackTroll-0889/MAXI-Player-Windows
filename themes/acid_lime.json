@@ -1,0 +1,9 @@
+{
+  "name": "Кислотний Лайм (Toxic Rave)",
+  "accent": "#ccff00",
+  "text_main": "#f4ffe0",
+  "border": "#779900",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #141c00, stop:0.5 #0b1000, stop:1 #050800)",
+  "bg_panel": "#080c00",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #263600, stop:1 #151f00)"
+}

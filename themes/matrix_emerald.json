@@ -1,0 +1,9 @@
+{
+  "name": "Матриця (Смарагд + Чорний графіт)",
+  "accent": "#00e676",
+  "text_main": "#d9ffe8",
+  "border": "#1b5e3a",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #0d1f16, stop:1 #060f0a)",
+  "bg_panel": "#040a07",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #143323, stop:1 #0b1c13)"
+}

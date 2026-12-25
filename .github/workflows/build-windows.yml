@@ -1,0 +1,64 @@
+name: Build MAXI-Player Windows x64 (.exe)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install PyQt6 python-mpv pyaudiowpatch pyinstaller requests
+
+      - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path bin_win
+          $repoPath = "shinchiro/mpv-winbuild-cmake"
+          $h = "api." + "github.com"; $apiUrl = "https://$h/repos/$repoPath/releases/latest"
+          $mpvRelease = Invoke-RestMethod -Uri $apiUrl
+          $mpvAsset = $mpvRelease.assets | Where-Object { $_.name -match "mpv-dev-x86_64-.*\.7z$" } | Select-Object -First 1
+          Invoke-WebRequest -Uri $mpvAsset.browser_download_url -OutFile "mpv-dev.7z"
+          7z x mpv-dev.7z -obin_win -y
+          $dll = Get-ChildItem -Path bin_win -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
+          Copy-Item $dll.FullName -Destination "libmpv-2.dll"
+
+          $ffHost = "www.gyan.dev"
+          $ffUrl = "https://$ffHost/ffmpeg/builds/ffmpeg-release-essentials.zip"
+          Invoke-WebRequest -Uri $ffUrl -OutFile "ffmpeg.zip"
+          Expand-Archive -Path "ffmpeg.zip" -DestinationPath "ffmpeg_tmp" -Force
+          $ff = Get-ChildItem -Path "ffmpeg_tmp" -Filter "ffmpeg.exe" -Recurse | Select-Object -First 1
+          Copy-Item $ff.FullName -Destination "ffmpeg.exe"
+
+      - name: Build MAXI-Player-Windows-x64.exe
+        run: |
+          pyinstaller --noconfirm --onefile --windowed ^
+            --name "MAXI-Player-Windows-x64" ^
+            --add-data "themes;themes" ^
+            --add-data "radio_ukraine.m3u8;." ^
+            --add-data "radio_world.m3u8;." ^
+            --add-binary "libmpv-2.dll;." ^
+            --add-binary "ffmpeg.exe;." ^
+            main.py
+
+      - name: Create Release and Upload EXE
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0-win64-${{ github.run_number }}
+          name: MAXI Player Windows x64 Build #${{ github.run_number }}
+          files: dist/MAXI-Player-Windows-x64.exe

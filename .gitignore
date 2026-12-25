@@ -1,0 +1,10 @@
+.venv/
+build/
+dist/
+*.spec
+
+.venv/
+build/
+dist/
+release_pkgs/
+*.spec

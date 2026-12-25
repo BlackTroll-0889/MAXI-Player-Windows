@@ -1,0 +1,8 @@
+{
+  "accent": "#059669",
+  "text_main": "#064e3b",
+  "border": "#a7f3d0",
+  "bg_main": "qlineargradient(x1:0,y1:0,x2:0,y2:1,stop:0 #ecfdf5,stop:1 #d1fae5)",
+  "bg_panel": "#ffffff",
+  "btn_bg": "#a7f3d0"
+}

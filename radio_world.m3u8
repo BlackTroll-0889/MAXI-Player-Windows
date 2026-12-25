@@ -1,0 +1,3995 @@
+#EXTM3U
+#EXTINF:-1,🌍 [RU] Anon.FM
+https://icecast.anon.fm/radio
+#EXTINF:-1,🌍 [IT] Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
+#EXTINF:-1,🌍 [FI] Christmas FM Non-stop!
+https://xmas-node1.zip.wf/live.aac
+#EXTINF:-1,🌍 [IR] Iran International (HTTPS stream)
+https://stream.radiojar.com/iintl_c
+#EXTINF:-1,🌍 [US] Classic Vinyl HD
+https://icecast.walmradio.com:8443/classic
+#EXTINF:-1,🌍 Dance Wave!
+https://dancewave.online/dance.mp3
+#EXTINF:-1,🌍 [US] Radio Paradise Main Mix (EU) 320k AAC
+http://stream-uk1.radioparadise.com/aac-320
+#EXTINF:-1,🌍 [FR] EuroDance 90 radio
+https://stream-eurodance90.fr/radio/8000/128.mp3?1627933323
+#EXTINF:-1,🌍 [US] 101 SMOOTH JAZZ
+http://jking.cdnstream1.com/b22139_128mp3
+#EXTINF:-1,🌍 [ES] Cadena 100
+http://cadena100-streamers-mp3.flumotion.com/cope/cadena100.mp3
+#EXTINF:-1,🌍 [IR] Radio Navahang
+https://navairan.com/;stream.nsv
+#EXTINF:-1,🌍 [CZ] RFE/RL Radio Farda
+http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
+#EXTINF:-1,🌍 [GB] BBC Radio 6 Music
+http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8
+#EXTINF:-1,🌍 [IR] parsa
+http://parsa.icdndhcp.com:18000/stream
+#EXTINF:-1,🌍 [FR] France Info
+http://icecast.radiofrance.fr/franceinfo-hifi.aac
+#EXTINF:-1,🌍 [YE] اذاعة الحادي والعشرين من سبتمبر
+http://procyon.shoutca.st:8488/index
+#EXTINF:-1,🌍 [GB] Radio Caroline
+http://78.129.202.200:8040/;
+#EXTINF:-1,🌍 [US] NPR 24 Hour Program Stream
+http://npr-ice.streamguys1.com/live.mp3
+#EXTINF:-1,🌍 [US] WALM 2 HD
+https://icecast.walmradio.com:8443/walm2
+#EXTINF:-1,🌍 [YE] Sana’a Radio راديو صنعاء
+https://dc5.serverse.com/proxy/pbmhbvxs/stream
+#EXTINF:-1,🌍 [DE] MANGORADIO
+https://mangoradio.stream.laut.fm/mangoradio
+#EXTINF:-1,🌍 [IT] Radio 24 il sole 24 ore
+http://shoutcast2.radio24.it:8000/;
+#EXTINF:-1,🌍 [TN] Mosaique FM
+http://radio.mosaiquefm.net:8000/mosalive
+#EXTINF:-1,🌍 [DE] 90s90s HipHop & Rap
+http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/
+#EXTINF:-1,🌍 [US] Pulse 102.7 FM (The Hits)
+https://a10.asurahosting.com:7100/radio.mp3
+#EXTINF:-1,🌍 [DE] SWR3
+https://liveradio.swr.de/sw282p3/swr3/play.mp3
+#EXTINF:-1,🌍 [ES] Cope Madrid FM
+https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3
+#EXTINF:-1,🌍 [PL] RMF FM
+http://195.150.20.9/RMFFM48
+#EXTINF:-1,🌍 [DE] 80s80s Radio
+http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o29qn40%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797904960
+#EXTINF:-1,🌍 [PE] Panamericana Retro Rock
+https://mdstrm.com/audio/6598b728d982060896866b8a/icecast.audio
+#EXTINF:-1,🌍 [FR] 100% Radio 80
+http://100radio-80.ice.infomaniak.ch/100radio-80-128.mp3
+#EXTINF:-1,🌍 [GB] Capital FM London
+http://media-ice.musicradio.com/CapitalMP3
+#EXTINF:-1,🌍 [ES] 1000 HITS 80s
+http://c2.auracast.net:8048/stream
+#EXTINF:-1,🌍 [TR] Virgin Radio Türkiye
+http://29103.live.streamtheworld.com/VIRGIN_RADIO_SC
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Chillout
+http://mp3channels.webradio.antenne.de/chillout
+#EXTINF:-1,🌍 [PL] Radio 357
+https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1,🌍 [RU] Ретро ФМ
+http://retroserver.streamr.ru:8043/retro128
+#EXTINF:-1,🌍 [PL] VOX FM
+http://ic1.smcdn.pl/3990-1.mp3
+#EXTINF:-1,🌍 [DE] RADIO BOB! Classic Rock
+http://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/
+#EXTINF:-1,🌍 [GB] Heart 80s
+https://media-ssl.musicradio.com/Heart80sMP3
+#EXTINF:-1,🌍 [FR] 📺 RFI Monde
+https://rfiafrique64k.ice.infomaniak.ch/rfimonde-64.mp3
+#EXTINF:-1,🌍 [EG] إذاعة القرآن الكريم من القاهرة
+http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5
+#EXTINF:-1,🌍 [DZ] Chaine 1 القناة الأولى
+https://webradio1.tda.dz:8001/Chaine1_64K.mp3
+#EXTINF:-1,🌍 [ES] Cadena SER Radio MADRID
+http://server7.20comunicacion.com:8040/
+#EXTINF:-1,🌍 [IR] Radio Sarcheshme
+http://sarcheshmeh.icdndhcp.com:18452/stream
+#EXTINF:-1,🌍 [MX] LA MEJOR FM 92.7 (Querétaro) - 92.7 FM - XHXE-FM - Grupo Multimundo Radio - Querétaro, Querétaro
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHXEAAC.aac
+#EXTINF:-1,🌍 [ES] Los 40 Dance
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC
+#EXTINF:-1,🌍 [US] Big R Radio - 80s Metal FM
+http://bigrradio.cdnstream1.com/5186_128
+#EXTINF:-1,🌍 [UM] Radio Farda
+https://stream.radiojar.com/cp13r2cpn3quv
+#EXTINF:-1,🌍 [NL] Intense Radio - We love Dance 256K
+https://secure.live-streams.nl/main
+#EXTINF:-1,🌍 [FR] RMC Info Talk Sport
+https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web
+#EXTINF:-1,🌍 [UA] Kiss FM 106.5
+http://online.kissfm.ua/KissFM
+#EXTINF:-1,🌍 [TN] KnOOz FM
+http://streaming.knoozfm.net:8000/knoozfm
+#EXTINF:-1,🌍 [GB] BBC Radio 3 (128k)
+http://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [DE] TranceBase.FM - AAC HD 256k
+http://listen.trancebase.fm/tunein-aac-hd-pls
+#EXTINF:-1,🌍 [CA] # RdMix Classic Rock 70s 80s 90s
+https://cast1.torontocast.com:4610/stream
+#EXTINF:-1,🌍 [DE] 1LIVE
+https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [DE] 90s90s Hits
+http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/
+#EXTINF:-1,🌍 [PL] RMF Classic
+http://31.192.216.8/RMFCLASSIC48
+#EXTINF:-1,🌍 [GB] BBC World Service
+https://stream.live.vc.bbcmedia.co.uk/bbc_world_service
+#EXTINF:-1,🌍 [IN] Bollywood Gaane Purane
+https://stream.zeno.fm/6n6ewddtad0uv
+#EXTINF:-1,🌍 [YE] Afaq FM  راديو آفاق
+http://edge.mixlr.com/channel/rumps
+#EXTINF:-1,🌍 [US] Your Classical - Relax
+http://relax.stream.publicradio.org/relax.mp3
+#EXTINF:-1,🌍 [DE] Bayern 3
+https://dispatcher.rndfnk.com/br/br3/live/mp3/mid
+#EXTINF:-1,🌍 [US] Frisky
+http://stream2.friskyradio.com/frisky_mp3_hi
+#EXTINF:-1,🌍 [GB] LBC Radio
+http://media-sov.musicradio.com/LBC973MP3Low
+#EXTINF:-1,🌍 [PL] ESKA ROCK
+http://n05-eu3.rcs.revma.com/1nnezw8qz7zuv
+#EXTINF:-1,🌍 [TN] Radio Tunisie Nationale
+http://rtstream.tanitweb.com/nationale
+#EXTINF:-1,🌍 [IR] Faz
+http://www.radiofaaz.com:8000/radiofaaz
+#EXTINF:-1,🌍 [UA] Радио НВ
+http://91.218.212.84:8000/radionv.mp3
+#EXTINF:-1,🌍 [FR] Chante France
+http://stream.chantefrance.com/Chante_France
+#EXTINF:-1,🌍 [DZ] El Bahdja - الجزائر العاصمة
+https://webradio3.tda.dz:8001/ElBahdja_64K.mp3
+#EXTINF:-1,🌍 [UA] Kiss FM Ukrainian
+https://online.kissfm.ua/KissFM_Ukr
+#EXTINF:-1,🌍 [DE] Chillhouse Live
+https://stream.chillhouse-live.com/live
+#EXTINF:-1,🌍 [ES] Chocolate FM
+http://streaming5.elitecomunicacion.es:8082/live.mp3
+#EXTINF:-1,🌍 [ES] LOS40 Classic
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.mp3
+#EXTINF:-1,🌍 [FR] France Culture
+http://icecast.radiofrance.fr/franceculture-hifi.aac
+#EXTINF:-1,🌍 [GB] Gold
+https://media-ssl.musicradio.com/GoldMP3
+#EXTINF:-1,🌍 [FR] RFM Collector
+http://stream.rfm.fr/rfm-wr1.mp3
+#EXTINF:-1,🌍 [RU] РЕТРО ХИТ - RETRO HIT
+http://retro.volna.top/Retro
+#EXTINF:-1,🌍 [TN] Diwan FM
+https://streaming.diwanfm.net/stream
+#EXTINF:-1,🌍 [US] Soft Classic Rock Radio
+http://64.71.133.122:8000/;
+#EXTINF:-1,🌍 [GB] TMM 2
+https://listen-msmn.sharp-stream.com/nme2.mp3
+#EXTINF:-1,🌍 [RU] РАДИО ВАНЯ
+https://icecast-radiovanya.cdnvideo.ru/radiovanya
+#EXTINF:-1,🌍 [DZ] Jil FM
+https://webradio1.tda.dz:8001/Jeunesse_64K.mp3
+#EXTINF:-1,🌍 [GB] BBC Radio 5 Live (128k)
+http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [ES] Radio Nacional de España - Radio 5 Todo noticias
+https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20
+#EXTINF:-1,🌍 [TN] Jawhara FM
+http://streaming2.toutech.net:8000/jawharafm
+#EXTINF:-1,🌍 [DZ] Chaine 3 القناة الثالثة
+https://webradio1.tda.dz:8001/Chaine3_64K.mp3
+#EXTINF:-1,🌍 [AT] ORF Hitradio Ö3 | HQ
+https://orf-live.ors-shoutcast.at/oe3-q2a
+#EXTINF:-1,🌍 [UA] TRANCE IS STAR RADIO
+https://myradio24.org/tisradio
+#EXTINF:-1,🌍 [TN] Mosaique FM
+https://radio.mosaiquefm.net/mosalive
+#EXTINF:-1,🌍 Rock Antenne
+https://mp3channels.webradio.antenne.de/rockantenne
+#EXTINF:-1,🌍 [IN] MY RADIO DJ
+http://stream.zeno.fm/84h97t3ewg0uv
+#EXTINF:-1,🌍 [RU] Вести FM (AAC)
+https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_32kbps
+#EXTINF:-1,🌍 [EG] إذاعة القرآن الكريم
+https://n0a.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABhdgGORQA-2acfyF3_4WY2g
+#EXTINF:-1,🌍 [RU] Русский Рок - Russian Rock
+http://rock.volna.top/RusRock
+#EXTINF:-1,🌍 [US] .977 Country
+http://26343.live.streamtheworld.com/977_COUNTRY_SC
+#EXTINF:-1,🌍 [IR] caltexmusic
+http://n13.radiojar.com/cp13r2cpn3quv?rj-ttl=5&rj-tok=AAABeB5OHJQA07FIiDdZAZNHWw
+#EXTINF:-1,🌍 [US] Miami Beach Radio
+https://streaming.radiostreamlive.com/miamibeachradio_devices
+#EXTINF:-1,🌍 [TN] Mosaique FM Tarab
+https://radio.mosaiquefm.net/mosatarab
+#EXTINF:-1,🌍 [GB] Heart London 106.2 [AAC]
+http://media-ice.musicradio.com/HeartLondon
+#EXTINF:-1,🌍 [DZ] اذاعة القرآن الكريم
+http://stream.radiojar.com/0tpy1h0kxtzuv
+#EXTINF:-1,🌍 [RU] дорожное радио (Dorognoe Radio)
+http://dorognoe.hostingradio.ru:8000/dorognoe
+#EXTINF:-1,🌍 [ID] I-Radio Jakarta
+http://stream.radiojar.com/4ywdgup3bnzuv
+#EXTINF:-1,🌍 [DE] Sunshine Live
+http://sunsl.streamabc.net/sunsl-sslsimulcast-mp3-192-4434053?sABC=6557p1o3%230%236080533n48sp2nrq0o4389q6o67o3qps%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1700250035
+#EXTINF:-1,🌍 [GB] Classic FM
+http://media-ice.musicradio.com/ClassicFMMP3
+#EXTINF:-1,🌍 [CH] 1.FM - Blues Radio
+http://strm112.1.fm/blues_mobile_mp3
+#EXTINF:-1,🌍 [YE] Sam FM
+http://edge.mixlr.com/channel/kijwr
+#EXTINF:-1,🌍 [PL] RMF FM
+http://31.192.216.8/rmf_fm
+#EXTINF:-1,🌍 [US] Classic Vinyl HD Opus
+https://icecast.walmradio.com:8443/classic_opus
+#EXTINF:-1,🌍 [DE] Sunshine LIve - Trance (64kbps)
+http://stream.sunshine-live.de/trance/aac-64/stream.sunshine-live.de/
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Weihnachtshits
+http://mp3channels.webradio.antenne.de/weihnachts-hits
+#EXTINF:-1,🌍 [RU] Русское Радио
+https://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1,🌍 [CH] 1.FM - Deep House Radio
+http://strm112.1.fm/deephouse_mobile_mp3
+#EXTINF:-1,🌍 [BR] Antena 1 FM 94.7 São Paulo
+http://antena1.newradio.it/stream
+#EXTINF:-1,🌍 [IR] Radio Yar Plus2
+https://stream-163.zeno.fm/yxemzpoaocavv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eGVtenBvYW9jYXZ2IiwiaG9zdCI6InN0cmVhbS0xNjMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6InhKNHZlRTRtVFFPQTZ6RWJwMy1MOXciLCJpYXQiOjE3NTc2MzE3MDEsImV4cCI6MTc1NzYzMTc2MX0.KyIREwfc-nOvruWM_wiFaNS-xCgh1CfF2i8PE-xSm9E
+#EXTINF:-1,🌍 [DZ] Hits 1 Algérie
+https://radio12.pro-fhi.net/listen/whmnrlow/stream
+#EXTINF:-1,🌍 [AE] Exclusively Depeche Mode
+https://streaming.exclusive.radio/er/depechemode/icecast.audio
+#EXTINF:-1,🌍 [HU] Oxygen The 80s Hits
+https://oxygenmusic.hu:8443/oxygenthe80shits
+#EXTINF:-1,🌍 [HN] Musiquera 93.3 FM
+https://stream.zeno.fm/83h238tqsceuv
+#EXTINF:-1,🌍 [MA] Radio Star Maroc FM
+https://a2.asurahosting.com:6100/radio.mp3
+#EXTINF:-1,🌍 [FR] Chante France Emotion
+http://stream.chantefrance.com/cf-emotion
+#EXTINF:-1,🌍 [US] NBC News Radio
+http://stream.revma.ihrhls.com/zc6043
+#EXTINF:-1,🌍 [RU] Радио Маяк (Radio Mayak)
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
+#EXTINF:-1,🌍 [DE] Deutschlandfunk | DLF | MP3 128k
+https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1,🌍 [FR] RTL
+https://live.m6radio.quortex.io/webM89Hc99XApzgfhXNX8ASN5/grouprtl/national/short/audio-64000/index.m3u8
+#EXTINF:-1,🌍 [TN] Radio Tunisie Jeunes
+http://rtstream.tanitweb.com/jeunes
+#EXTINF:-1,🌍 [HR] bravo!
+http://c5.hostingcentar.com:8059/stream?4960
+#EXTINF:-1,🌍 [CA] # 70s 80s 90s RdMix Network
+https://cast1.torontocast.com:1830/stream
+#EXTINF:-1,🌍 [IN] Hindi Gold Radio
+https://azuracast.vibesounds.in:8010/radio.mp3
+#EXTINF:-1,🌍 [IT] Radio 105 Network
+http://icecast.unitedradio.it/Radio105.mp3
+#EXTINF:-1,🌍 [CU] Cuban Flow Radio
+http://nap.casthost.net:9194/stream.mp3
+#EXTINF:-1,🌍 [CH] 1.FM - Amsterdam Trance Radio
+http://strm112.1.fm/atr_mobile_mp3
+#EXTINF:-1,🌍 [IR] Radio Simorgh
+https://stream.zeno.fm/jl8n7thgcdftv
+#EXTINF:-1,🌍 [ES] Cadena Dial
+http://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL.mp3
+#EXTINF:-1,🌍 [FR] La Grosse Radio Reggae
+http://hd.lagrosseradio.info/lagrosseradio-reggae-192.mp3
+#EXTINF:-1,🌍 [YE] Noor Al-Eman
+http://edge.mixlr.com/channel/boaht
+#EXTINF:-1,🌍 [FR] Nrj Hits
+https://streaming.nrjaudio.fm/ou7xugf3s5gi?origine=playernrj&aw_0_req.userConsentV2=&aw_0_1st.station=NRJ-Hits
+#EXTINF:-1,🌍 [IR] RadioSimorgh Authentic Iranian music
+https://stream.zeno.fm/9svfnobkrxrvv
+#EXTINF:-1,🌍 Dance Wave Retro!
+https://dancewave.online/retrodance.mp3
+#EXTINF:-1,🌍 [DE] DrGnu - Metal 1
+http://streams.radiobob.de/bob-metal/mp3-192/mediaplayer
+#EXTINF:-1,🌍 [IN] Diverse FM
+https://carol.epichosts.co.uk:8570/;
+#EXTINF:-1,🌍 [IR] Iran On Air
+http://ice41.securenetsystems.net/KIRN
+#EXTINF:-1,🌍 [HU] Klubrádió 95,3
+https://a7.asurahosting.com:8160/radio.mp3
+#EXTINF:-1,🌍 [IN] Hitsbollywood
+https://stream-164.zeno.fm/rqqps6cbe3quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJycXFwczZjYmUzcXV2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ik92MjllQWlLUjd1ZU9YU1hmYXZhX3ciLCJpYXQiOjE
+#EXTINF:-1,🌍 [PL] Radio ZET
+https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5
+#EXTINF:-1,🌍 [YE] Huna Aden FM
+https://c30.radioboss.fm:18267/stream
+#EXTINF:-1,🌍 [PL] Radioparty.pl Vocal Trance
+http://s2.radioparty.pl:8025/vocaltrance
+#EXTINF:-1,🌍 [DE] Absolut Christmas Time
+https://absolut-christmastime.live-sm.absolutradio.de/absolut-christmastime/stream/aacp
+#EXTINF:-1,🌍 [GB] Smooth Chill
+https://media-ssl.musicradio.com/ChillMP3
+#EXTINF:-1,🌍 [MA] Radio Mars
+https://radiomars.ice.infomaniak.ch/radiomars-128.mp3
+#EXTINF:-1,🌍 [QA] الجزيرة صوت
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/01.m3u8
+#EXTINF:-1,🌍 [BY] Юмор FM
+http://live.humorfm.by:8000/veseloeradio
+#EXTINF:-1,🌍 [CA] # 100 GREATEST HEAVY METAL
+https://cast1.torontocast.com:4660/stream
+#EXTINF:-1,🌍 [MX] Los 40 Principales México
+http://14843.live.streamtheworld.com/LOS40_MEXICO_SC
+#EXTINF:-1,🌍 [QA] Al araby
+https://l3.itworkscdn.net/alarabyradiolive/alarabyradio_audio/icecast.audio
+#EXTINF:-1,🌍 [CR] Urbano 106 - 105.9 FM - San José, Costa Rica
+https://usa18.fastcast4u.com/proxy/rmoohhrw?mp=/1
+#EXTINF:-1,🌍 [PL] Polskie Radio 24
+http://stream3.polskieradio.pl:8080/;.mp3
+#EXTINF:-1,🌍 [US] 181.FM - True Blues
+https://listen.181fm.com/181-blues_128k.mp3
+#EXTINF:-1,🌍 [IN] Goldy Mukesh
+https://stream.zeno.fm/t39watus1p8uv
+#EXTINF:-1,🌍 [MA] Radio Aswat
+http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3
+#EXTINF:-1,🌍 [ES] RAC1 +1
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3
+#EXTINF:-1,🌍 [IT] Rai Radio 1
+http://icestreaming.rai.it/1.mp3
+#EXTINF:-1,🌍 [YE] Radio Lana FM
+http://node-24.zeno.fm/542gubz258quv
+#EXTINF:-1,🌍 [PE] Radio Oxígeno
+https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8
+#EXTINF:-1,🌍 [US] LOVE RADIO Only Love Songs 70s80s90s - www.love.radio
+http://shoutcast3.streamingmedia.it:3162/
+#EXTINF:-1,🌍 [PL] Radio Wnet
+http://audio.radiownet.pl:8000/stream
+#EXTINF:-1,🌍 [FR] France Info
+https://stream.radiofrance.fr/franceinfo/franceinfo_hifi.m3u8
+#EXTINF:-1,🌍 [ES] RNE - R1 --> Madrid
+https://d121.rndfnk.com/star/crtve/rne1/mad/mp3/128/stream.mp3?cid=01GEM7S23A9B744SKFN04XA893&sid=2HgEg5aD71G8EuEf67MKTba5AnL&token=n_qXJorii6EVsZ_IP-RSzQP8sRamUc8gqb1nDnqiNT8&tvf=HHgasgd8KBdkMTIxLnJuZGZuay5jb20
+#EXTINF:-1,🌍 [DE] HR1
+https://dispatcher.rndfnk.com/hr/hr1/live/mp3/high
+#EXTINF:-1,🌍 [GB] Jazz London Radio
+http://radio.canstream.co.uk:8075/live.mp3
+#EXTINF:-1,🌍 [EC] Radio La Otra - 91.3 FM
+https://laotrafm.makrodigital.com/stream/laotrafmquito
+#EXTINF:-1,🌍 [DE] Antenne Bayern
+https://stream.antenne.de/antenne/stream/mp3
+#EXTINF:-1,🌍 [MA] MA:-Hit Radio Maroc
+https://stream.zeno.fm/une3a02mb
+#EXTINF:-1,🌍 [US] Nostalgie New York
+http://c32.radioboss.fm:8139/stream
+#EXTINF:-1,🌍 [GB] BBC Radio 4 Extra (128k)
+http://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [FR] Radio Nostalgie France
+https://streaming.nrjaudio.fm/oug7girb92oc?origine=tingfm
+#EXTINF:-1,🌍 [IT] Virgin Radio Classic Rock
+http://icy.unitedradio.it/VirginRockClassics.mp3
+#EXTINF:-1,🌍 [GB] TMM 1
+https://listen-msmn.sharp-stream.com/nme1.mp3
+#EXTINF:-1,🌍 [UA] KissFm Deep
+http://online.kissfm.ua/KissFM_Deep_Live
+#EXTINF:-1,🌍 [RO] Deep House Radio - Bucharest Romania
+http://live.dancemusic.ro:7000/radio.mp3
+#EXTINF:-1,🌍 [US] Fox News Radio
+https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
+#EXTINF:-1,🌍 [RU] Радио «Комсомольская Правда» | КП Россия
+http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3
+#EXTINF:-1,🌍 [YE] راديو الشيخ محمد المقرمي إذاعة (هندسة القلوب)
+https://s1.reliastream.com/proxy/almaqrami?mp=/stream
+#EXTINF:-1,🌍 [ID] CNN Indonesia
+https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
+#EXTINF:-1,🌍 [FR] France Inter
+http://direct.franceinter.fr/live/franceinter-midfi.mp3
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Classic Rock Live (MP3)
+http://mp3channels.webradio.antenne.de/classic-rock-live
+#EXTINF:-1,🌍 [EG] إذاعة مصطفى إسماعيل
+https://qurango.net/radio/mustafa_ismail
+#EXTINF:-1,🌍 [UA] Українське радіо
+http://91.218.213.49:8000/ur1-mp3
+#EXTINF:-1,🌍 [QA] Al Jazeera - English
+https://live-hls-audio-web-aje.getaj.net/VOICE-AJE/01.m3u8
+#EXTINF:-1,🌍 [PL] Radioparty.pl
+http://s7.radioparty.pl:8000/
+#EXTINF:-1,🌍 [EG] OM Kalthom
+https://stream.zeno.fm/zsgrfxg71s8uv
+#EXTINF:-1,🌍 [ID] Hot 93.2 FM
+http://103.246.184.62:1935/noice_hotfm/hotfm/chunklist_w167204702.m3u8
+#EXTINF:-1,🌍 [GB] BBC Radio 4 (128k)
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [PT] Rádio Observador
+http://195.23.85.126:8455/stream
+#EXTINF:-1,🌍 [US] FUNKY RADIO - Only Funk Music (60's & 70's)
+https://funkyradio.streamingmedia.it/audio.aac
+#EXTINF:-1,🌍 [HN] Estereo Clase 92.9 FM
+https://stream.zeno.fm/k6grbcx0zceuv
+#EXTINF:-1,🌍 [EG] Radio 9090
+https://9090streaming.mobtada.com/9090FMEGYPT
+#EXTINF:-1,🌍 [EG] Tes3enat FM
+http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8
+#EXTINF:-1,🌍 [ES] Radio Marca
+https://www.marca.com/radio/geoblock/getSrcApp.php?dial=Nacional&dist=radiomarcaweb
+#EXTINF:-1,🌍 [GB] BBC Radio 4
+http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8
+#EXTINF:-1,🌍 [UA] Люкс FМ 103.1
+http://icecastdc.luxnet.ua/lux_mp3_128
+#EXTINF:-1,🌍 [MA] Rap Lbeldi Maroc - Hip Hop Music from Morocco FR AR
+https://stream.zeno.fm/ivdufrl7q0quv
+#EXTINF:-1,🌍 [RO] Radio 1 Manele
+http://radio1manele.no-ip.org:8000/;
+#EXTINF:-1,🌍 [DE] Radio Bollerwagen
+http://player.ffn.de/radiobollerwagen.mp3
+#EXTINF:-1,🌍 [VE] Radio Retro
+https://stream.zeno.fm/07brb24epkhvv
+#EXTINF:-1,🌍 [DE] NIUS
+http://radio.nius.de/live?ref=radiobrowser
+#EXTINF:-1,🌍 [DE] WDR4
+https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [ES] Radio Marca Madrid
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC
+#EXTINF:-1,🌍 [IN] bollywood 90s radio
+https://stream-159.zeno.fm/rm4i9pdex3cuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJybTRpOXBkZXgzY3V2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlMzMHdNYU40UUZtNml2WnR3UFRhSmciLCJpYXQiOjE
+#EXTINF:-1,🌍 [GB] BBC World Service (128k)
+http://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [HN] Radioactiva 99.7 FM
+https://stream.zeno.fm/6n7fp9t2pceuv/
+#EXTINF:-1,🌍 [RU] Комсомольская правда
+https://kpradio.hostingradio.ru:8000/64
+#EXTINF:-1,🌍 [AT] FM4 | ORF | HQ
+https://orf-live.ors-shoutcast.at/fm4-q2a
+#EXTINF:-1,🌍 [PE] Nueva Q
+https://mdstrm.com/audio/6839e1f153fcf56d988d5943/live.m3u8?property=aiir
+#EXTINF:-1,🌍 [DE] - 0 N - Smooth Jazz on Radio
+https://0n-smoothjazz.radionetz.de/0n-smoothjazz.aac
+#EXTINF:-1,🌍 [TN] Radio Tunisie Monastir
+http://rtstream.tanitweb.com/monastir
+#EXTINF:-1,🌍 [IT] Tele Radio Stereo
+http://trsw.inmystream.info:8068/;stream.mp3
+#EXTINF:-1,🌍 [DE] delta radio DER BESTE ROCKPOP RELOADED
+https://streams.deltaradio.de/delta-poprock/mp3-192/streams.deltaradio.de/
+#EXTINF:-1,🌍 [HU] Poptarisznya
+http://adas.poptarisznya.hu:8200/live.mp3
+#EXTINF:-1,🌍 [IT] Rai Radio 3
+http://icestreaming.rai.it/3.mp3
+#EXTINF:-1,🌍 [FR] Chante France 80's
+http://stream1.chantefrance.com/cf-80
+#EXTINF:-1,🌍 [ES] RNE Radio 3
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
+#EXTINF:-1,🌍 [US] Christmas Vinyl HD
+https://icecast.walmradio.com:8443/christmas
+#EXTINF:-1,🌍 [YE] صوت المقاومة
+https://node-23.zeno.fm/b67qheuk54zuv
+#EXTINF:-1,🌍 [DE] ROCK ANTENNE Classic Perlen
+http://mp3channels.webradio.rockantenne.de/classic-perlen
+#EXTINF:-1,🌍 [UA] Мелодія FM 95.2
+http://online.melodiafm.ua/MelodiaFM
+#EXTINF:-1,🌍 [TR] TRT Türkü
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1,🌍 [GB] HearMe - Classic Hard Rock
+https://radio.hearme.fm:8250/stream
+#EXTINF:-1,🌍 [VN] RFI Tiếng Việt
+https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3
+#EXTINF:-1,🌍 [GB] JFSR - Jazz Funk Soul Radio
+https://s2.radio.co/s22ae5a8a6/listen
+#EXTINF:-1,🌍 [UA] Хіт ФМ Українські хіти
+http://online.hitfm.ua/HitFM_Ukr
+#EXTINF:-1,🌍 [KE] Kameme FM
+https://kamemefm-atunwadigital.streamguys1.com/kamemefm
+#EXTINF:-1,🌍 [RU] Наше Радио
+http://nashe.streamr.ru/nashe-128.mp3
+#EXTINF:-1,🌍 [FR] Europe 2
+http://europe2.lmn.fm/europe2.mp3
+#EXTINF:-1,🌍 [US] MSNBC
+https://tunein.cdnstream1.com/3511_96.mp3
+#EXTINF:-1,🌍 [RU] Европа плюс
+http://ep128server.streamr.ru:8030/ep128
+#EXTINF:-1,🌍 Classical Christmas FM
+https://christmasfm.cdnstream1.com/2550_128.mp3?aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1605423292
+#EXTINF:-1,🌍 [ES] esRadio Madrid
+http://livestreaming3.esradio.fm/stream64.mp3
+#EXTINF:-1,🌍 [CH] 1.FM - Absolute Trance (Euro) Radio
+http://strm112.1.fm/trance_mobile_mp3
+#EXTINF:-1,🌍 [TN] Zitouna Zitouna FM
+https://radio.radiotunisienne.tn/radiozaitouna
+#EXTINF:-1,🌍 [GR] Off Radio - Athens
+http://s3.yesstreaming.net:7062/stream
+#EXTINF:-1,🌍 [IT] name	Radio Margherita
+https://streaming.radiomargherita.com/stream/radiomargherita
+#EXTINF:-1,🌍 [DE] Laut.FM 1000 Oldies
+http://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29&uuid=37780fea-d865-4439-9a4a-66f3ec1715a0
+#EXTINF:-1,🌍 [ID] Wijaya FM 103.5 FM Surabaya
+http://wijayafm.onlivestreaming.net:9880/stream?
+#EXTINF:-1,🌍 [LT] RELAX FM Lietuva
+https://stream1.relaxfm.lt/relaxfm128.mp3
+#EXTINF:-1,🌍 [FR] RFM
+http://stream.rfm.fr/rfm.mp3
+#EXTINF:-1,🌍 [FR] Jazz Radio Soul
+http://jazz-wr10.ice.infomaniak.ch/jazz-wr10-128.mp3
+#EXTINF:-1,🌍 [CU] CubanFlow Radio
+http://nap.casthost.net:9194/
+#EXTINF:-1,🌍 [ES] LOCA FM Trance
+http://s02.fjperezdj.com:8055/live
+#EXTINF:-1,🌍 SHEMROON
+http://69.197.169.178:33640/;
+#EXTINF:-1,🌍 [MX] La Rancherita Juárez 1000 AM
+https://stream.zeno.fm/6ga3mhs91rhvv
+#EXTINF:-1,🌍 [RS] Radio S3 Južni
+https://stream.radios.rs:9038/;*.mp3
+#EXTINF:-1,🌍 [FR] Nostalgie HQ
+https://streaming.nrjaudio.fm/oua8a3w2dqao?origine=playernostalgie&aw_0_req.userConsentV2=&aw_0_1st.station=
+#EXTINF:-1,🌍 [US] Radio Paradise Rock Mix FLAC
+https://stream.radioparadise.com/rock-flac
+#EXTINF:-1,🌍 [MX] 90S DANCE by Mix: Dance de los 90
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR11_s01AAC.aac
+#EXTINF:-1,🌍 [EG] Radio Masrawy - مصراوي
+https://9090streaming.mobtada.com/9090FMEGYPT?type=.mp3%2F%3Bstream.mp3
+#EXTINF:-1,🌍 [DZ] Algérie Internationale الجزائر الدولية
+https://webradio3.tda.dz:8001/Internationale_64K.mp3
+#EXTINF:-1,🌍 [PE] Radio Panamericana
+https://mdstrm.com/audio/6598b62dded1380470f4e539/icecast.audio
+#EXTINF:-1,🌍 [US] .977 Oldies
+http://17573.live.streamtheworld.com/977_OLDIES_SC
+#EXTINF:-1,🌍 [US] Hard Rock Radio FM
+http://67.249.184.45:8015/
+#EXTINF:-1,🌍 [IN] Air Vividh Bharti
+http://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8
+#EXTINF:-1,🌍 [US] Ambient Sleeping Pill
+http://radio.stereoscenic.com/asp-h
+#EXTINF:-1,🌍 [CA] CBC Radio 1 Toronto
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
+#EXTINF:-1,🌍 [US] Radio Paradise Main Mix 128 AAC
+http://stream.radioparadise.com/aac-128
+#EXTINF:-1,🌍 [MX] BEAUTIFUL Instrumentals
+http://s3.voscast.com:10038/
+#EXTINF:-1,🌍 [GB] Heart UK
+http://media-ice.musicradio.com/HeartUKMP3
+#EXTINF:-1,🌍 [US] 181.FM - Christmas Classics
+https://listen.181fm.com/181-xtraditional_128k.mp3
+#EXTINF:-1,🌍 [SA] Rotana FM
+http://philae.shoutca.st:8250/stream
+#EXTINF:-1,🌍 [LY] راديو فنون طرابلس - Radio Arts Tripoli
+https://stream.zeno.fm/z9wfrdpmgg0uv
+#EXTINF:-1,🌍 [DE] 1000 Oldies - laut.fm
+https://1000oldies.stream.laut.fm/1000oldies
+#EXTINF:-1,🌍 [GR] Galaxy 92
+http://netradio.live24.gr/galaxy9292
+#EXTINF:-1,🌍 [MA] U RADIO
+https://uradio-aac.ice.infomaniak.ch/uradio.aac
+#EXTINF:-1,🌍 [FR] Kiss FM (de Saint-Tropez à Monaco)
+http://kissfm.ice.infomaniak.ch/kissfm-128.mp3
+#EXTINF:-1,🌍 [RU] Радиостация Маяк Москва 128kbs
+http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
+#EXTINF:-1,🌍 [NG] Nigeria Info
+https://nigeriainfofmlagos993-atunwadigital.streamguys1.com/nigeriainfofmlagos993
+#EXTINF:-1,🌍 [BG] Christmas Soul & Jazz | G-Tunes
+https://radio.g-tunes.app/christmas.mp3
+#EXTINF:-1,🌍 [TN] تراتيل
+https://qurango.net/radio/tarateel
+#EXTINF:-1,🌍 [PL] Kiss FM Poland
+https://streaming.g-news.pl:8090/kissfm
+#EXTINF:-1,🌍 [DE] NDR 2 Hamburg
+https://icecast.ndr.de/ndr/ndr2/hamburg/mp3/128/stream.mp3?1728423809880&aggregator=web
+#EXTINF:-1,🌍 [DE] - 0 N - Chillout on Radio
+https://0n-chillout.radionetz.de/0n-chillout.aac
+#EXTINF:-1,🌍 [HU] Retro Rádió
+https://icast.connectmedia.hu/5001/live.mp3
+#EXTINF:-1,🌍 [BY] Русское радио Минск 98.9 FM
+https://stream.rusradio.by:8443/live128
+#EXTINF:-1,🌍 [US] SMOOTH JAZZ 24/7
+http://jking.cdnstream1.com/b75154_128mp3
+#EXTINF:-1,🌍 [BY] Народное Радио
+https://live.novoeradio.by:444/live/narodnoeradio_aac128/icecast.audio
+#EXTINF:-1,🌍 [BE] Qmusic
+https://streams.radio.dpgmedia.cloud/redirect/qmusic_be/mp3
+#EXTINF:-1,🌍 [DZ] Tizi Ouzou  تيزي وزو
+https://webradio2.tda.dz:8001/TiziOuzou_64K.mp3
+#EXTINF:-1,🌍 [ES] Radiolé
+http://28023.live.streamtheworld.com/RADIOLEAAC_SC
+#EXTINF:-1,🌍 [DE] Hit Radio FFH (105,9)
+https://mp3.ffh.de/radioffh/hqlivestream.mp3
+#EXTINF:-1,🌍 [NL] JOE mp3
+https://icecast-qmusicnl-cdp.triple-it.nl/Joe_nl.mp3
+#EXTINF:-1,🌍 [TR] 90lar turkey
+http://37.247.98.8/stream/166/
+#EXTINF:-1,🌍 [US] WEOW FM 92.7
+http://ice42.securenetsystems.net/WEOW
+#EXTINF:-1,🌍 [IN] Radio BollyFm
+http://stream.radiobollyfm.in:8201/hd?t=1526570335
+#EXTINF:-1,🌍 [EG] القران الكريم من القاهره
+http://n0c.radiojar.com/8s5u5tpdtwzuv?rj-ttl=5&amp;rj-tok=AAABdI5Qnd0AEmvTTG5DVtU31A&amp;autoplay=1%22%20type=%22audio/mpeg
+#EXTINF:-1,🌍 [CH] 1.FM - Rock Classics Radio
+http://strm112.1.fm/rockclassics_mobile_mp3
+#EXTINF:-1,🌍 [DE] Bayern 2
+https://dispatcher.rndfnk.com/br/br2/live/mp3/mid
+#EXTINF:-1,🌍 [NL] Christmas Hits Radio NL
+https://stream06.dotpoint.nl:8006/stream
+#EXTINF:-1,🌍 [FR] France Musique
+http://direct.francemusique.fr/live/francemusique-midfi.mp3
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Abdulbasit Abdulsamad - عبدالباسط عبدالصمد
+https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1,🌍 [TR] Power POP
+https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
+#EXTINF:-1,🌍 [UA] Kiss FM Deep
+https://online.kissfm.ua/KissFM_Deep
+#EXTINF:-1,🌍 [DE] RPR1 Old School Hip Hop
+https://streams.rpr1.de/rpr-hiphop-128-mp3
+#EXTINF:-1,🌍 [DE] Absolut Relax
+https://edge19.live-sm.absolutradio.de/absolut-relax/stream/aacp
+#EXTINF:-1,🌍 [TN] Jawhara FM
+https://streaming2.toutech.net/jawharafm
+#EXTINF:-1,🌍 [RU] Юмор FM
+http://pub0101.101.ru:8000/stream/air/aac/64/102
+#EXTINF:-1,🌍 [PE] Radio Chocolate Rock & Pop
+https://stream.zeno.fm/g2w7ukzh64zuv
+#EXTINF:-1,🌍 [IN] Fnf.Fm Hindi
+http://192.99.8.192:5032/;stream
+#EXTINF:-1,🌍 [UA] Radio Gold Ukraine
+https://online.radioplayer.ua/RadioGold
+#EXTINF:-1,🌍 [TN] Radio Tunisie Tataouine
+http://rtstream.tanitweb.com/tataouine
+#EXTINF:-1,🌍 [IN] MY CLUB REMIX
+http://stream.zeno.fm/u7eee0hyzp8uv
+#EXTINF:-1,🌍 [IN] kishorekumarradio
+https://stream.zeno.fm/0ghtfp8ztm0uv
+#EXTINF:-1,🌍 [TN] radio coran
+http://n0b.radiojar.com/0tpy1h0kxtzuv?
+#EXTINF:-1,🌍 [GB] 1Mix Radio - Trance (UK) 32kb aac+
+http://fr2.1mix.co.uk:9000/aacb
+#EXTINF:-1,🌍 [IT] Virgin Radio Italy
+https://icy.unitedradio.it/Virgin.mp3
+#EXTINF:-1,🌍 [BG] Radio 1 радио 1 класическите хитове
+http://stream.radioreklama.bg/radio164
+#EXTINF:-1,🌍 [UA] Radio ROKS Hard'n'Heavy
+http://online.radioroks.ua/RadioROKS_HardnHeavy_HD
+#EXTINF:-1,🌍 [CO] Caracol Radio (Bogotá) - 100.9 FM / 810 AM - HJGL / HJCY - PRISA Radio - Bogotá, Colombia
+https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIOAAC.aac
+#EXTINF:-1,🌍 [HU] Poptarisznya Oldies
+http://adas.poptarisznya.hu:8200/oldies.mp3
+#EXTINF:-1,🌍 [SN] RTS 92.5 RSI
+https://10gb1.acangroup.org:8000/rsi
+#EXTINF:-1,🌍 [CU] 96.7 Radio Rebelde FM
+https://theonestopradio.com/stream?url=https://icecast.teveo.cu/zrXXWK9F
+#EXTINF:-1,🌍 [EG] Solly
+https://stream.zeno.fm/vo4dh4tlesivv
+#EXTINF:-1,🌍 [CL] ADN Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/ADNAAC.aac
+#EXTINF:-1,🌍 [RU] Радио Рекорд Russian Mix
+http://radiorecord.hostingradio.ru/rus96.aacp
+#EXTINF:-1,🌍 [GB] Heart 90s
+https://media-ssl.musicradio.com/Heart90sMP3
+#EXTINF:-1,🌍 [FR] BFM Radio (128.mp3)
+https://audio.bfmtv.com/bfmradio_128.mp3
+#EXTINF:-1,🌍 [ES] Loca FM Urban
+http://locafm02.we4stream.com:8015/live
+#EXTINF:-1,🌍 [IT] Radio Italia Solo Musica Italiana
+https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8
+#EXTINF:-1,🌍 [ES] MegaStarFM
+http://flucast09-o-cloud.flumotion.com/cope/megastar.mp3
+#EXTINF:-1,🌍 [RW] Radio Rwanda
+https://listen.rba.co.rw:8008/rwanda/
+#EXTINF:-1,🌍 [IN] 60sforever
+https://stream.zeno.fm/btrks671ynhvv
+#EXTINF:-1,🌍 [US] .977 Hitz
+http://18853.live.streamtheworld.com/977_HITS_SC
+#EXTINF:-1,🌍 [RO] Kiss Fm Ro
+https://live.kissfm.ro/kissfm.aacp
+#EXTINF:-1,🌍 [MA] Yabiladi Chaabi Maroc
+https://radio.yabiladi.com:8102/;stream.mp3
+#EXTINF:-1,🌍 [EG] Arab Mix Drama
+https://stream.zeno.fm/egynebf171zuv.acc
+#EXTINF:-1,🌍 [PL] radio złote przeboje
+http://radiostream.pl/tuba8928-1.mp3
+#EXTINF:-1,🌍 [RU] Радио Русские Песни
+http://listen.rusongs.ru/ru-mp3-128
+#EXTINF:-1,🌍 [DO] Salsa - Dominicana
+http://radio.domiplay.net:2002/;
+#EXTINF:-1,🌍 [FR] PulsRadio Trance
+http://213.251.190.165/pulstranceHD.mp3
+#EXTINF:-1,🌍 [PL] Radio Plus
+https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02
+#EXTINF:-1,🌍 [QA] aljazeera
+https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+#EXTINF:-1,🌍 [DE] Sunshine Live - Techno
+http://stream.sunshine-live.de/techno/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1,🌍 [US] SomaFM Space Station Soma (128k AAC)
+https://ice2.somafm.com/spacestation-128-aac
+#EXTINF:-1,🌍 [LT] Zip FM is Kasetes
+https://klausyk.radijas.lt/listen/is-kasetes/live
+#EXTINF:-1,🌍 [ID] Mettaswara Koplo
+https://mettaswara.com:8700//koplo
+#EXTINF:-1,🌍 [GB] talkSPORT
+https://radio.talksport.com/stream
+#EXTINF:-1,🌍 [US] Frisky Chill
+http://chill.friskyradio.com/friskychill_mp3_high
+#EXTINF:-1,🌍 [RO] DIGI FM
+http://edge76.rdsnet.ro:84/digifm/digifm.mp3
+#EXTINF:-1,🌍 [PL] Radioparty.pl Dj Mixes Party
+http://djmixes.radioparty.pl:8035/
+#EXTINF:-1,🌍 [RO] Chill FM Romania
+http://edge126.rdsnet.ro:84/profm/chillfm.mp3
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Abdulrahman Alsudais - عبدالرحمن السديس
+https://radio.mp3islam.com/listen/sudais/radio.mp3
+#EXTINF:-1,🌍 [RU] Nashe Radio
+http://nashe1.hostingradio.ru/nashe-128.mp3
+#EXTINF:-1,🌍 Al Jazeera Arabic
+https://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
+#EXTINF:-1,🌍 [GB] Heart Dance
+https://media-ssl.musicradio.com/HeartDanceMP3
+#EXTINF:-1,🌍 [PL] SmoothJazz.com.pl
+https://bcast.vigormultimedia.com:48888/sjcompl320mp3
+#EXTINF:-1,🌍 [CA] # RdMix Italo Disco 80s
+https://cast1.torontocast.com:2130/stream
+#EXTINF:-1,🌍 [DE] OLDSCHOOL HIPHOP
+http://stream.laut.fm/oldschool-hiphop
+#EXTINF:-1,🌍 [LB] Radio Liban Libre
+https://edge.mixlr.com/channel/qtqeb
+#EXTINF:-1,🌍 [MW] ZBS Zodiak FM
+https://ice31.securenetsystems.net/0079
+#EXTINF:-1,🌍 [CL] Retromusica Chile
+https://sonicpanel.cc:8008/stream
+#EXTINF:-1,🌍 [US] WTOP 103.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/WTOPFM.mp3
+#EXTINF:-1,🌍 [PL] RMF24
+http://rmfstream1.interia.pl/rmf_24
+#EXTINF:-1,🌍 [GB] BBC Radio 2
+http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d96000.m3u8
+#EXTINF:-1,🌍 [LY] Libyana Hits FM
+http://proxima.shoutca.st:8946/stream
+#EXTINF:-1,🌍 [DE] NDR2 MV
+https://icecast.ndr.de/ndr/ndr2/mecklenburgvorpommern/mp3/128/stream.mp3?1681641486761&aggregator=web
+#EXTINF:-1,🌍 [FR] Radio Nova France
+https://novazz.ice.infomaniak.ch/novazz-128.mp3
+#EXTINF:-1,🌍 [RU] Радио Шансон - Radio Shanson
+http://chanson.hostingradio.ru:8041/chanson256.mp3
+#EXTINF:-1,🌍 [FR] Latina reggaeton
+https://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3
+#EXTINF:-1,🌍 [US] Nu Metal Radio
+http://stream.revma.ihrhls.com/zc9483/hls.m3u8
+#EXTINF:-1,🌍 [IR] go
+https://stream.zeno.fm/v5kxmagseg0uv
+#EXTINF:-1,🌍 [GB] Smooth Christmas
+https://media-ice.musicradio.com/SmoothXmasMP3
+#EXTINF:-1,🌍 [PT] TSF Rádio Notícias
+https://directo.tsf.pt/tsfdirecto.mp3
+#EXTINF:-1,🌍 [EG] Nogoum FM
+https://stream-159.zeno.fm/qb1zvsykm98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxYjF6dnN5a205OHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ild2WTItbVhJU2Z5VlBEOHc3a2J1X0EiLCJpYXQiOjE3NzA5ODcyOTUsImV4cCI6MTc3MDk4NzM1NX0.ob8jdjoAgAzIcrxMk5b127wgaxpnJHEASSChnE5v5ro
+#EXTINF:-1,🌍 [IN] Chillwave Radio
+https://radio.rklab.co.in/stream.mp3
+#EXTINF:-1,🌍 [HU] Inforádió
+http://stream.infostart.hu/lejatszo/index.html?sid=1
+#EXTINF:-1,🌍 [HR] Extra FM
+http://streams.extrafm.hr:8110/;
+#EXTINF:-1,🌍 [GE] ავტორადიო (Avtoradio)
+https://tv.cdn.xsg.ge/cld9-0386/avtoradio/tracks-a1/mono.m3u8
+#EXTINF:-1,🌍 [EG] Elissa FM
+https://stream.zeno.fm/v7n499m8ckhvv
+#EXTINF:-1,🌍 [FR] Radio Nova
+http://novazz.ice.infomaniak.ch/novazz-128.mp3
+#EXTINF:-1,🌍 [IN] Swachh Radio Navi Mumbai
+https://stream.zeno.fm/4dycn4hmffhvv
+#EXTINF:-1,🌍 [BO] Radio Gigante Bolivia
+https://cloudstream2032.conectarhosting.com:7311/;
+#EXTINF:-1,🌍 [DE] 80s80s Italo Disco
+http://regiocast.streamabc.net/regc-80s80sitalohits4327678-mp3-192-4934150?sABC=654902n3%230%232qqpnss01895rqr0s8oq129o03s183o0%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1699283619
+#EXTINF:-1,🌍 [US] 100hitz - Indie Rock
+http://pureplay.cdnstream1.com/6056_64.aac?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1ODAzMywiaXNzIjoidGlzcnYifQ.iRK4czQtolWgtNsj8Uy5lioP0EoZu1wCuvj2VwsCs3o
+#EXTINF:-1,🌍 [PL] PR TRÓJKA
+https://stream13.polskieradio.pl/pr3/pr3.sdp/playlist.m3u8
+#EXTINF:-1,🌍 [BR] Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM) [aac]
+http://antena1.newradio.it/stream?ext=.mp3
+#EXTINF:-1,🌍 [US] Hot 108 JAMZ
+http://sc.hot108.com:4000/
+#EXTINF:-1,🌍 [PL] Polskie Radio Trójka
+https://stream13.polskieradio.pl/pr3/pr3.sdp/chunklist_w476233979.m3u8
+#EXTINF:-1,🌍 [TN] oxygene fm
+http://stream.radios-arra.fr:8000/oxygenefm
+#EXTINF:-1,🌍 [RU] вести фм (Vesti FM)
+http://icecast.vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
+#EXTINF:-1,🌍 [PL] Rmf Fm Polska
+https://rs101-krk-cyfronet.rmfstream.pl/RMFFM48
+#EXTINF:-1,🌍 [MX] RADIO AGUERRIDO 96.9 (Álvaro Obregón) - 96.9 FM - XHSCCU-FM - Radio Aguerrida, A.C. - Álvaro Obregón, Michoacán
+https://sseg.us/proxy/guadalu1?mp=/stream
+#EXTINF:-1,🌍 [CO] Olimpica Stereo 90.5 fm Cartagena
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CARTAGENAAAC_SC?1715570345
+#EXTINF:-1,🌍 [UA] Радіо Максимум 94.2
+http://icecastdc.luxnet.ua/maximum_mp3_128
+#EXTINF:-1,🌍 [FR] Latina
+http://start-latina.ice.infomaniak.ch/start-latina-high.mp3
+#EXTINF:-1,🌍 [US] Radio Yar1
+http://192.34.153.102:8000/RadioYAR.mp3
+#EXTINF:-1,🌍 [TN] راديو فن    Fenn Radio
+https://stream.zeno.fm/76e9f1gsduhvv
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Top 40
+http://mp3channels.webradio.antenne.de/top-40
+#EXTINF:-1,🌍 [ES] Rock FM
+https://rockfm-cope.flumotion.com/playlist.m3u8
+#EXTINF:-1,🌍 [GB] Hits Radio (Peterborough, Stamford & Rutland)
+https://stream-mz.hellorayo.co.uk/net1peterborough.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,🌍 [US] Radio Paradise Mellow Mix 320k AAC
+http://stream.radioparadise.com/mellow-320
+#EXTINF:-1,🌍 [GB] Pink Floyd
+https://stream.pcradio.ru/Pink_Floyd-hi
+#EXTINF:-1,🌍 [RU] комерсант (Kommersant FM) 93.6 Moscow
+http://kommersant77.hostingradio.ru:8016/kommersant64.mp3
+#EXTINF:-1,🌍 [EG] إذاعة ياسر الدوسري
+https://qurango.net/radio/yasser_aldosari
+#EXTINF:-1,🌍 [IT] Radio Ibiza
+http://wma08.fluidstream.net:5010/;stream.aac
+#EXTINF:-1,🌍 [GH] Asempa Fm
+https://mmg.streamguys1.com/AsempaFM-mp3?key=23f81ad063fc94d769b3f56668d742562a0645bb7ba0f5633dbce7d73d151195adfd4a7b4b2afeeff7fb81cf4ef6e790&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609843961148%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1,🌍 [RU] Instrumental Jazz
+https://jfm1.hostingradio.ru:14536/ijstream.mp3
+#EXTINF:-1,🌍 [GH] Joy Fm
+https://mmg.streamguys1.com/JoyFM-mp3?key=8689cc761932e3151f94ddbdbfdf4aa0f4000234b5caeaaa179a2fc0d59a4be9b8b774c3653cb14d1fd76f5cbf80e482&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609840716923%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1,🌍 [YE] إذاعة ابن القيم السلفية
+https://c38.radioboss.fm:8323/stream
+#EXTINF:-1,🌍 [HN] Radio HRN 670 AM
+https://ice42.securenetsystems.net/HRN
+#EXTINF:-1,🌍 [ID] Suara Giri 98.4 FM
+http://streaming.girifm.com:8010/
+#EXTINF:-1,🌍 [FR] Skyrock Hits
+https://icecast.skyrock.net/s/hit_skyrock_aac_64k?tvr_name=radiofr&tvr_section1=64aac
+#EXTINF:-1,🌍 [DE] WDR 1Live Diggi
+http://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [IE] Newstalk Ireland
+https://edge.audioxi.com/NT
+#EXTINF:-1,🌍 [IR] Radio Mojdeh - Iranian Farsi/Persian Christian music and talk
+https://ic2326.c1261.fastserv.com/rm128
+#EXTINF:-1,🌍 [US] 181.FM - Christmas Standards
+https://listen.181fm.com/181-xstandards_128k.mp3
+#EXTINF:-1,🌍 Astounded Old School Radio
+https://stream.laut.fm/astounded
+#EXTINF:-1,🌍 [PT] RDP Africa (Portugal)
+https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
+#EXTINF:-1,🌍 [MA] Med Radio
+http://medradio.ice.infomaniak.ch/medradio-128.mp3
+#EXTINF:-1,🌍 [IR] Radio Gachsaran
+https://radio.gachsaran.org/gach
+#EXTINF:-1,🌍 [PL] Radio RMF MAXX
+http://rs202-krk.rmfstream.pl/RMFMAXXX48
+#EXTINF:-1,🌍 [IR] Iran Intl (Iran International)
+https://radio.iraninternational.app/iintl_c
+#EXTINF:-1,🌍 [GB] LBC London (National stream)
+http://media-ice.musicradio.com/LBCUKMP3Low
+#EXTINF:-1,🌍 [IT] Radio Sportiva
+https://sportiva.inmystream.it/stream/sportiva
+#EXTINF:-1,🌍 [PL] Radio Nowy Świat
+https://go-audio.toya.net.pl/63214
+#EXTINF:-1,🌍 [PL] Radio ZET - 2000
+https://zt04.cdn.eurozet.pl/ZET200.mp3
+#EXTINF:-1,🌍 [HR] JR Radio
+http://stream.zeno.fm/pdkt234k698uv.mp3
+#EXTINF:-1,🌍 [MA] Medi1 Tarab
+https://cdn.live.easybroadcast.io/medi1radio/Tarab
+#EXTINF:-1,🌍 [BR] Radio Transdutor - Underground Electronic Music
+https://server28.srvsh.com.br:9138/
+#EXTINF:-1,🌍 [DE] FluxFM - BoomFM Classics
+http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-128-9062018?sABC=6o29pnnq%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797900973
+#EXTINF:-1,🌍 [BR] Smooth Jazz Lounge
+https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge
+#EXTINF:-1,🌍 [ES] __80 EXITOS
+https://80sexitos.stream.laut.fm/80sexitos
+#EXTINF:-1,🌍 [MY] 988 FM
+https://28103.live.streamtheworld.com/988_FMAAC.aac
+#EXTINF:-1,🌍 [ID] SB FM tembang kenangan
+https://stream.zeno.fm/d16n50mkzhhvv
+#EXTINF:-1,🌍 [IN] Radio Hungama Bollywood Dil Se
+https://stream.zeno.fm/143d7gty24zuv
+#EXTINF:-1,🌍 [PH] FM Radio Manila
+http://209.126.124.126:8872/stream
+#EXTINF:-1,🌍 [DE] Radio Regenbogen Christmas Hits
+https://stream.regenbogen.de/christmas/mp3-128/radiobrowser
+#EXTINF:-1,🌍 [DE] 1000 Discohits
+http://stream.laut.fm/1000discohits
+#EXTINF:-1,🌍 [DZ] Oran وهران
+https://webradio2.tda.dz:8001/Oran_64K.mp3
+#EXTINF:-1,🌍 [IN] goldenvoiceradio
+https://stream.zeno.fm/s3sqemewrg0uv
+#EXTINF:-1,🌍 [FR] 100% Radio Hit
+http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3
+#EXTINF:-1,🌍 [FR] Latina Salsa
+http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3
+#EXTINF:-1,🌍 [IT] Margherita Giovane
+https://streaming.radiomargherita.com/stream/radiomargheritagiovane
+#EXTINF:-1,🌍 [US] Chilltrax
+http://server1.chilltrax.com:9000/
+#EXTINF:-1,🌍 [DE] NDR 1 Niedersachsen (OL)
+https://icecast.ndr.de/ndr/ndr1niedersachsen/oldenburg/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [AU] 4BC - Brisbane - 882 AM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3
+#EXTINF:-1,🌍 [PH] DZMM Radyo Patrol 630
+http://209.126.124.126:8852/stream
+#EXTINF:-1,🌍 [PE] La Noventera
+https://host.gometri.com/proxy/lanoventera/stream/
+#EXTINF:-1,🌍 [IN] BIG 92.7 FM
+https://stream.zeno.fm/dbstwo3dvhhtv
+#EXTINF:-1,🌍 [GB] 1Mix Radio - Trance (UK) 320kb mp3
+http://fr2.1mix.co.uk:9000/320b
+#EXTINF:-1,🌍 [DE] Hirschmilch Radio - Chillout
+https://hirschmilch.de:7501/chillout.mp3
+#EXTINF:-1,🌍 [ES] Onda Cero Malaga
+https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8
+#EXTINF:-1,🌍 [AZ] Xezer FM
+https://s40.myradiostream.com/:22546/listen.mp3?
+#EXTINF:-1,🌍 [DE] TechnoBase.FM
+https://listener3.mp3.tb-group.fm/tb.mp3
+#EXTINF:-1,🌍 [GB] Smooth Radio (London, UK) 48k aac+
+http://media-the.musicradio.com/SmoothLondon
+#EXTINF:-1,🌍 [SI] Radio KRka
+https://live.radio.si/Krka
+#EXTINF:-1,🌍 [BG] Energy NRJ Bulgaria
+http://play.global.audio/nrj128
+#EXTINF:-1,🌍 [MA] Medina FM Amazigh (128 kbps)
+https://medinaamazigh.ice.infomaniak.ch/medinaamazigh-128.mp3
+#EXTINF:-1,🌍 [CO] Candela Estéreo Bogotá (HJPU 101.9)
+http://24483.live.streamtheworld.com/CANDELAESTEREO_SC
+#EXTINF:-1,🌍 [NL] Sky Radio Christmas
+http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR08.mp3
+#EXTINF:-1,🌍 [GE] არ დაიდარდო (Ar Daidardo)
+https://tv.cdn.xsg.ge/cld9-0386/ardaidardo/tracks-a1/mono.m3u8
+#EXTINF:-1,🌍 [CU] Radio Caribe 101.7 MHz
+https://theonestopradio.com/stream?url=https://icecast.teveo.cu/dXhtHs4P
+#EXTINF:-1,🌍 [IR] Radio ZZA (Zan Zendegi Azadi)
+https://listen.radioking.com/radio/526993/stream/585379
+#EXTINF:-1,🌍 [BR] Positividade FM
+https://27573.live.streamtheworld.com/POSITIVIDADE_FM_SC
+#EXTINF:-1,🌍 [CA] SMOOTH JAZZ DELUXE
+https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
+#EXTINF:-1,🌍 [GB] BBC Radio 6 Music (128k)
+http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [ES] Ibiza Global Radio
+http://ibizaglobalradio.streaming-pro.com:8024/
+#EXTINF:-1,🌍 [IN] Radio Udaan
+https://stream.radioudaan.com/listen/radio_udaan/radio.mp3
+#EXTINF:-1,🌍 [PE] Radio Exitosa
+https://neptuno-2-audio.mediaserver.digital/79525baf-b0f5-4013-a8bd-3c5c293c6561
+#EXTINF:-1,🌍 [ES] LOS40
+https://20103.live.streamtheworld.com/LOS40_SC
+#EXTINF:-1,🌍 [DE] Deutschlandfunk | DLF | AAC 192k
+https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac?aggregator=web
+#EXTINF:-1,🌍 [US] HD Radio - The Blues
+https://haradioblues-rfritschka.radioca.st/
+#EXTINF:-1,🌍 [IN] bombaybeats
+https://strmreg.1.fm/bombaybeats_mobile_mp3
+#EXTINF:-1,🌍 [PL] RMF Swieta
+http://195.150.20.7/SWIETA
+#EXTINF:-1,🌍 [GR] Radio Art - Chillout
+http://air.radioart.com/fChillout.mp3
+#EXTINF:-1,🌍 [CA] # RdMix DJSET 70s 80s 90s
+https://cast1.torontocast.com:4560/stream
+#EXTINF:-1,🌍 [MU] Radio Plus Mauritius
+https://stream.radioplus.mu:8000/radio.mp3
+#EXTINF:-1,🌍 [US] Radio Love Live New York
+https://streaming.radiostreamlive.com/radiolovelive_devices
+#EXTINF:-1,🌍 [DE] SWR1
+https://dispatcher.rndfnk.com/swr/swr1/bw/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [FO] Kringvarp Føroya (KVF)
+http://netvarp.kringvarp.fo:443/uvhm
+#EXTINF:-1,🌍 [DE] 1000 2000er - laut.fm
+https://10002000er.stream.laut.fm/10002000er
+#EXTINF:-1,🌍 [IN] Hits Of Kishor Kumar
+http://stream.zeno.fm/pg6rqp8ztm0uv
+#EXTINF:-1,🌍 [PL] RadioFEST
+https://play.radiofest.pl:8443/fest
+#EXTINF:-1,🌍 [RO] Radio Pro Manele
+http://radiopromanele.zapto.org:8000/;
+#EXTINF:-1,🌍 [CA] A MISSISSIPPI BLUES
+https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
+#EXTINF:-1,🌍 [EG] Amr Diab Radio
+https://stream-40.zeno.fm/xa4yhh4k838uv?zs=gojgaFRaRrK1wgGIwdv6xA
+#EXTINF:-1,🌍 [JO] Rotana Radio 99.9 FM Jordan
+http://45.63.116.205:8000/stream
+#EXTINF:-1,🌍 [RU] Comedy radio
+http://23.105.238.4/gpm-comedyradio495.aacp
+#EXTINF:-1,🌍 [PL] ESKA - Gorąca 20
+https://waw.ic.smcdn.pl/6130-1.mp3
+#EXTINF:-1,🌍 [FR] Jazz Radio Piano Jazz
+http://jzr-piano.ice.infomaniak.ch/jzr-piano.mp3
+#EXTINF:-1,🌍 [RU] Радио России (Radio Russia)
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
+#EXTINF:-1,🌍 [TZ] Capital Radio
+https://capitalradio.radioca.st/stream
+#EXTINF:-1,🌍 [DE] Radio Arabella München
+https://edge12.stream.radioarabella.de/radioarabella-muenchen?aggregator=RDs24_live_radioarabella_de-stream-aac
+#EXTINF:-1,🌍 [FR] Skyrock
+http://icecast.skyrock.net/s/natio_mp3_128k
+#EXTINF:-1,🌍 [DE] hr3 Rhein-Main
+https://hlshr3.akamaized.net/hls/live/2016536/hr3rheinmain/master.m3u8
+#EXTINF:-1,🌍 [HR] Radio Banovina
+http://stream1.radio-banovina.hr:8008/;
+#EXTINF:-1,🌍 [UA] Kiss FM Ukraine HD
+https://online.kissfm.ua/KissFM_Ukr_HD
+#EXTINF:-1,🌍 [BR] Rádio Band FM 96.1 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC
+#EXTINF:-1,🌍 [DE] DIE NEUE 107.7
+https://dieneue1077.stream33.radiohost.de/dieneue1077-besterrockundpop_aac-64?aw_0_1st.rms_incar=%7EIN_CAR%7E&rp_source=1&ar-distributor=f0b7&upd-meta&upd-scheme=https&ref=f0b7&amsparams=f0b7&_art=dD0xNzc2NDE0NDg1JmQ9OTYxNGI0OGNmMDE2ZjVlZTQ1MWE
+#EXTINF:-1,🌍 [DE] 90s90s Dance
+http://streams.90s90s.de/eurodance/mp3-128/radiode/
+#EXTINF:-1,🌍 [TR] KRAL POP ALTERNATİF 2
+https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+#EXTINF:-1,🌍 [DE] Hit Radio FFH - Weihnachtsradio
+http://mp3.ffh.de/ffhchannels/hqspezial1.mp3
+#EXTINF:-1,🌍 [ID] Rama FM Bandung 104.7 FM
+https://i.klikhost.com/8330/;
+#EXTINF:-1,🌍 [PL] Radio Dwójka (AAC)
+http://mp3.polskieradio.pl:8952/
+#EXTINF:-1,🌍 [MX] Cumbia Total (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR40_S01AAC.aac
+#EXTINF:-1,🌍 [DE] - 0 N - 90s on Radio
+https://0n-90s.radionetz.de/0n-90s.mp3
+#EXTINF:-1,🌍 [SK] RÁDIO EXPRES
+https://stream.bauermedia.sk/128.mp3
+#EXTINF:-1,🌍 [TR] Çağrı FM Diyarbakır
+https://anadolu.liderhost.com.tr/8002/stream?/;stream.mp3
+#EXTINF:-1,🌍 [LV] Ретро FM Рига (Retro FM)
+https://live.retrofm.lv/retrofmlatvia
+#EXTINF:-1,🌍 [RU] Русский Рок
+https://rr-russkijrok.hostingradio.ru/russkijrok96.aacp
+#EXTINF:-1,🌍 [AR] La 100 - 99.9 FM - Grupo Clarín - Buenos Aires, Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3
+#EXTINF:-1,🌍 [PL] Radioparty.pl Trance Party
+http://trance.radioparty.pl:8015/
+#EXTINF:-1,🌍 [RO] Radio Romania Actualități
+http://89.238.227.6:8006/;
+#EXTINF:-1,🌍 [US] Christmas 365 - Santa's Radio (MP3)
+http://us3.streamingpulse.com/ssl/7038
+#EXTINF:-1,🌍 [AU] Kiss FM 87.6, 87.8 & 88.0 Melbourne, VIC
+http://cc.net2streams.com:8565/kissfm.mp3
+#EXTINF:-1,🌍 [PL] RMF Classic
+http://rmfstream1.interia.pl:8000/rmf_classic
+#EXTINF:-1,🌍 [DE] Radio Paloma - 100% Deutscher Schlager!
+https://stream.silvacast.com/RPLive/mp3-128/RadioPaloma_Homepage
+#EXTINF:-1,🌍 [PK] FM 100 Pakistan Karachi
+http://162.244.80.118:3024/stream.mp3?ver=349829
+#EXTINF:-1,🌍 [US] SomaFM Groove Salad (128k MP3)
+https://ice4.somafm.com/groovesalad-128-mp3
+#EXTINF:-1,🌍 [FR] Europe 1
+https://europe1.lmn.fm/europe1.mp3
+#EXTINF:-1,🌍 [DE] Radio Eins
+http://radioeins.de/stream
+#EXTINF:-1,🌍 [ES] esRadio Madrid
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac
+#EXTINF:-1,🌍 [RU] DFM Дискач 90-х
+https://dfm-disc90.hostingradio.ru/disc9096.aacp
+#EXTINF:-1,🌍 [TN] AlHayet FM
+https://manager8.streamradio.fr:2885/stream
+#EXTINF:-1,🌍 [TG] Radio Victoire 96.3 Lomé
+https://stream.zeno.fm/vkhv6gl43g5tv
+#EXTINF:-1,🌍 [KH] National Radio of Kampuchea
+http://119.82.252.6:8080/broadwave.mp3
+#EXTINF:-1,🌍 [PL] Radio Nowy Świat
+https://stream.nowyswiat.online/mp3
+#EXTINF:-1,🌍 [MA] Aswat FM
+https://broadcast.ice.infomaniak.ch/aswat-high.mp3
+#EXTINF:-1,🌍 [TN] Radio Misk
+https://live.misk.art/stream
+#EXTINF:-1,🌍 [IN] MixiFy Evergreen Hits
+https://server.mixify.in:8010/
+#EXTINF:-1,🌍 [MA] bldi
+http://beldifm.hf.ma/radio/8000/radio.mp3
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Yasser AlDosari - ياسر الدوسري
+https://radio.mp3islam.com/listen/yaser/radio.mp3
+#EXTINF:-1,🌍 [UA] Радіо Смак
+https://ipradio.net:8443/radiosmak
+#EXTINF:-1,🌍 [MX] Radio Metrópoli 1150 AM Guadalajara
+https://s2.yesstreaming.net:9088/stream?1730862902633
+#EXTINF:-1,🌍 [ID] Voks Radio Jakarta
+http://svara-stream.radioddns.net:8900/voksradiojakarta1
+#EXTINF:-1,🌍 [MD] Dance Fm Moldova
+http://37.233.41.76:8000/dancefm
+#EXTINF:-1,🌍 [IR] hamsafar
+http://n02.radiojar.com/pyea7q9h5ehvv
+#EXTINF:-1,🌍 [FR] Chérie FM
+https://cdnradio.streamakaci.com/cheriefm1.mp3
+#EXTINF:-1,🌍 [PL] Polskie Radio Jedynka AAC
+http://stream3.polskieradio.pl:8950/;.mp3
+#EXTINF:-1,🌍 [PE] Radio Retro
+https://stream2.eistreaming.com/7068/stream
+#EXTINF:-1,🌍 [RS] naxi radio - rock
+http://naxidigital-rock128.streaming.rs:8180/;stream.nsv
+#EXTINF:-1,🌍 [AR] Aspen 102.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/ASPEN.mp3
+#EXTINF:-1,🌍 [PL] ESKA GORĄCA 100
+http://ic1.smcdn.pl/6120-1.mp3
+#EXTINF:-1,🌍 [MD] Retro FM Moldova
+https://efir.retrofm.md:8000/retro
+#EXTINF:-1,🌍 [ID] RRI Pro 3 KBRN
+https://stream-node0.rri.co.id/streaming/14/9014/kbrn.mp3
+#EXTINF:-1,🌍 [DE] WDR2 - Ruhrgebiet
+http://wdr-wdr2-ruhrgebiet.icecast.wdr.de/wdr/wdr2/ruhrgebiet/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [CO] Blu Radio, señal nacional (HJCK, 89.9 MHz FM, Bogotá / HJN42, 96.3 MHz, San Martín, Meta / HJH87, 103.1 MHz, Paipa, Boyacá / HJOM, 1090 KHz, Cartagena de Indias / HJM47 103.1 MHz, Algeciras, Huila / HJQ43, 94.1 MHz, Bugalagrande, Valle del Cauca)
+http://27383.live.streamtheworld.com/BLURADIO_SC
+#EXTINF:-1,🌍 [PL] Antyradio
+https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx
+#EXTINF:-1,🌍 [IQ] Alseraj Radio Quran
+http://192.99.170.8:5550/stream
+#EXTINF:-1,🌍 [IN] Kumar Sanu Radio
+https://stream-164.zeno.fm/shxt7qxapy8uv
+#EXTINF:-1,🌍 [GB] LBC London News
+http://media-ice.musicradio.com/LBC1152
+#EXTINF:-1,🌍 [TR] Radyo Şiran
+https://live.radyositesihazir.com/8078/stream
+#EXTINF:-1,🌍 [MA] MA:-Radio Sawt Alamal
+https://stream.zeno.fm/d4u7zbqh5qruv
+#EXTINF:-1,🌍 [TN] Sabra FM
+https://manager5.streamradio.fr:1905/stream
+#EXTINF:-1,🌍 [IN] bollywoodandbeyond
+https://s6.yesstreaming.net/proxy/john1237?mp=/live
+#EXTINF:-1,🌍 [US] Old School Hip Hop - Urbanradio.com
+http://hydra.cdnstream.com/1540_128
+#EXTINF:-1,🌍 [DE] i love radio - hip hop turnup
+http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll
+#EXTINF:-1,🌍 [IR] shabro
+http://sptt.ir:8000/radio.ogg.
+#EXTINF:-1,🌍 [EG] إذاعة مشاري العفاسي
+https://qurango.net/radio/mishary_alafasi
+#EXTINF:-1,🌍 [DE] 90s90s Trance
+https://regiocast.streamabc.net/regc-90s90strance-mp3-192-2383645
+#EXTINF:-1,🌍 [MX] 88.1 Universal (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac
+#EXTINF:-1,🌍 [MA] MRC:-Radio Adwaa FM 2
+https://stream.zeno.fm/5bxh2nh0x1zuv
+#EXTINF:-1,🌍 [PL] Radioparty.pl House Party
+http://house.radioparty.pl:8010/
+#EXTINF:-1,🌍 [TN] الشيخ فارس عباد
+https://qurango.net/radio/fares_abbad
+#EXTINF:-1,🌍 [IT] RTL 102.5
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
+#EXTINF:-1,🌍 [MA] Radio Atbir
+https://stream-156.zeno.fm/bqdbb6hd0neuv?zs=VGAZo-zKSX-08bLa8RiUVg
+#EXTINF:-1,🌍 [PL] Radio ZET
+https://hub.radiostream.pl/stream.pls?radio=8400&type=none&dist=zet&app=none&coding=aac&redirect=true
+#EXTINF:-1,🌍 [HR] Radio Kaj
+http://s8.iqstreaming.com:8050/stream
+#EXTINF:-1,🌍 [PL] RMF Dance
+http://195.150.20.5/rmf_dance
+#EXTINF:-1,🌍 [DE] WDR 5
+http://wdr-wdr5-live.icecast.wdr.de/wdr/wdr5/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [PE] Radio Moda 97.3 FM
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd
+#EXTINF:-1,🌍 [PE] Radio RPP Noticias
+https://mdstrm.com/audio/5fab3416b5f9ef165cfab6e9/icecast.audio
+#EXTINF:-1,🌍 [UA] Наше Радіо 107.9
+http://online.nasheradio.ua/NasheRadio
+#EXTINF:-1,🌍 [BG] Radio 1 Rock
+http://play.global.audio/radio1rockhi.aac
+#EXTINF:-1,🌍 [IN] Mohammed Rafi
+https://stream.zeno.fm/6yqvumgfxtzuv
+#EXTINF:-1,🌍 [DZ] Beur FM
+https://beurfm.ice.infomaniak.ch/beurfm-high.mp3
+#EXTINF:-1,🌍 [BY] Новое радио - Fresh
+https://live.novoeradio.by:444/live/novoeradio_fresh_aac128/icecast.audio
+#EXTINF:-1,🌍 [TT] LIT 102.3FM
+https://s8.yesstreaming.net:17106/stream
+#EXTINF:-1,🌍 [FR] France Inter
+https://icecast.radiofrance.fr/franceinter-hifi.aac
+#EXTINF:-1,🌍 [GR] Skai 100.3
+http://netradio.live24.gr/skai1003
+#EXTINF:-1,🌍 [GR] BluesWave Radio
+https://blueswave.radio:8100/hifiblues
+#EXTINF:-1,🌍 [ES] COPE Málaga
+http://flucast05-h-cloud.flumotion.com/cope/net1.mp3
+#EXTINF:-1,🌍 [CO] Bésame (Medellín) 94.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/BESAME_MEDELLINAAC.aac
+#EXTINF:-1,🌍 [MX] La Poderosa (Aguascalientes) - 107.7 FM - XHYZ-FM - Radiogrupo - Aguascalientes, AG
+http://201.159.48.105:2871/
+#EXTINF:-1,🌍 [ES] Remember Radio
+https://sm1.streamingmovil.com:2199/proxy/webrr?mp=/WEB
+#EXTINF:-1,🌍 [RU] Шансон Радио
+http://chanson.hostingradio.ru:8041/chanson128.mp3
+#EXTINF:-1,🌍 [GB] BBC Arabic
+https://stream.live.vc.bbcmedia.co.uk/bbc_arabic_radio
+#EXTINF:-1,🌍 [US] SomaFM Christmas Lounge 256k
+https://ice4.somafm.com/christmas-256-mp3
+#EXTINF:-1,🌍 [UA] Громадське радіо
+http://91.218.212.67:8000/stream-ps-hi
+#EXTINF:-1,🌍 [GB] Linn Jazz
+http://radio.linn.co.uk:8000/autodj
+#EXTINF:-1,🌍 [PE] Panamericana Salsa Power
+https://mdstrm.com/audio/6598b751261d9e088a6deadd/icecast.audio
+#EXTINF:-1,🌍 [DE] Deutschlandfunk Nova | DLF | AAC 192k
+https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac?aggregator=web
+#EXTINF:-1,🌍 [PL] Anty Radio
+https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361
+#EXTINF:-1,🌍 [CN] CNR-1 中国之声
+https://lhttp.qtfm.cn/live/15318317/64k.mp3
+#EXTINF:-1,🌍 [PE] Trotamundos
+https://listen.radioking.com/radio/213811/stream/256930
+#EXTINF:-1,🌍 [DE] Radio Schlagerparadies
+https://webstream.schlagerparadies.de/schlagerparadies128.mp3
+#EXTINF:-1,🌍 [UA] Radio NV
+https://online-radio.nv.ua/radionv.mp3
+#EXTINF:-1,🌍 [RU] Радио Рекорд Trancemission
+http://radiorecord.hostingradio.ru/tm96.aacp
+#EXTINF:-1,🌍 [HR] Bravo
+http://c5.hostingcentar.com:8059/stream
+#EXTINF:-1,🌍 [DE] Deutschlandfunk Kultur | DLF | AAC 192k
+https://st02.sslstream.dlf.de/dlf/02/high/aac/stream.aac?aggregator=web
+#EXTINF:-1,🌍 [FR] FIP
+https://stream.radiofrance.fr/fip/fip.m3u8
+#EXTINF:-1,🌍 [LB] Beirut Nights
+https://byblosnights.com:8443/relay
+#EXTINF:-1,🌍 [SI] Radio Capris Dalmacija
+http://stream02.exit.si:8000/DALMACIJA?
+#EXTINF:-1,🌍 [FR] FIP
+https://stream.radiofrance.fr/fip/fip_hifi.m3u8?id=radiofrance
+#EXTINF:-1,🌍 [US] Classical King FM - Evergreen Channel
+https://classicalking.streamguys1.com/evergreen-aac-128k
+#EXTINF:-1,🌍 [PE] Radio A la radio del amor
+https://stream-288.zeno.fm/qxsaiqu7pn4tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJxeHNhaXF1N3BuNHR2IiwiaG9zdCI6InN0cmVhbS0yODguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImxqcElNWWxnVDZtYXZnbzV3aGZvTVEiLCJpYXQiOjE3Nzk0OTQ4MjksImV4cCI6MTc3OTQ5NDg4OX0.9X5_UkeAynh7irQeCXVCFUSmMddqNXjgAJMsLyQiMTk
+#EXTINF:-1,🌍 [PT] 4Drive Jazz
+http://radio.streemlion.com:1150/stream
+#EXTINF:-1,🌍 [AR] Rock And Pop FM 95.9 (Rock & Pop) Ciudad de Buenos Aires
+https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac
+#EXTINF:-1,🌍 [US] Seeburg 1000
+https://psn3.prostreaming.net/proxy/seeburg/stream/
+#EXTINF:-1,🌍 [BR] MIX São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac?dist=mix-web-player-radio-ao-vivo&934992.6600449783
+#EXTINF:-1,🌍 [IT] Cafe Roma Lounge | Music Jazz, Ambient, Lounge and Chillout 24/7 From Rome
+https://cafe-roma-lounge.stream.laut.fm/cafe-roma-lounge
+#EXTINF:-1,🌍 [IN] Rangeela Radio
+https://rangeelaradio.radioca.st/;
+#EXTINF:-1,🌍 [CR] Classics Pop & Rock
+http://c9.radioboss.fm:8035/stream
+#EXTINF:-1,🌍 [GB] Classic FM Christmas
+https://media-ssl.musicradio.com/ClassicFMXmasMP3
+#EXTINF:-1,🌍 [RU] Sputnik Arabic
+https://icecast-rian.cdnvideo.ru/voicearb
+#EXTINF:-1,🌍 [EG] القران الكريم من القاهره1
+http://n0e.radiojar.com/8s5u5tpdtwzuv?rj=&rj-tok=AAABg5BDP0EA2ElNLJYUJTsVcg&rj-ttl=5
+#EXTINF:-1,🌍 [PR] AZ Rock
+http://cassini.shoutca.st:9300/stream
+#EXTINF:-1,🌍 [RU] Atmosfera
+http://185.64.76.49:8000/128
+#EXTINF:-1,🌍 [AT] Ö1 | ORF | HQ
+http://orf-live.ors-shoutcast.at/oe1-q2a
+#EXTINF:-1,🌍 [RU] seva ru
+https://seva.ru/radio/stream
+#EXTINF:-1,🌍 [FR] Generations Rap FR Gold
+http://gene-wr06.ice.infomaniak.ch/gene-wr06.mp3
+#EXTINF:-1,🌍 [FR] Jazz Radio Latin Jazz
+http://jazz-wr09.ice.infomaniak.ch/jazz-wr09-128.mp3
+#EXTINF:-1,🌍 [GR] KISS FM 100.6
+http://live.radiokiss.gr/kissfm1006hq.mp3
+#EXTINF:-1,🌍 [DE] Bayern 1 Oberbayern
+https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid
+#EXTINF:-1,🌍 [FR] Radio Meuh
+http://radiomeuh.ice.infomaniak.ch/radiomeuh-128.mp3
+#EXTINF:-1,🌍 [RO] Dance FM
+https://edge126.rcs-rds.ro/profm/dancefm.mp3
+#EXTINF:-1,🌍 [AR] Radio Con Vos 89.9
+https://server1.stweb.tv/rcvos/live/playlist.m3u8
+#EXTINF:-1,🌍 [ES] Vuelve el Remember
+https://cast1.asurahosting.com/proxy/javier1/stream
+#EXTINF:-1,🌍 [BA] Narodni Radio - Sarajevo
+http://server1.tnt.ba:8010/
+#EXTINF:-1,🌍 [IQ] SumerFm Iraq
+https://l3.itworkscdn.net/itwaudio/9012/stream
+#EXTINF:-1,🌍 [GB] PLANET ROCK: Where Rock Lives
+https://stream-mz.hellorayo.co.uk/planetrock.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
+#EXTINF:-1,🌍 [LV] Retro FM 70s 80s 90s
+https://25443.live.streamtheworld.com/RETRO_LATVIJA_FM_70_80_90S.mp3
+#EXTINF:-1,🌍 [FR] La Grosse Radio Métal
+http://hd.lagrosseradio.info/lagrosseradio-metal-192.mp3
+#EXTINF:-1,🌍 [US] ROCK FM Classic Rock
+https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?
+#EXTINF:-1,🌍 [PE] Top Latino Radio
+https://online.radiodifusion.net:8028/stream
+#EXTINF:-1,🌍 [DE] Radio BOB! Live
+http://streams.radiobob.de/bob-live/aac-64/mediaplayer
+#EXTINF:-1,🌍 [CA] Happy Christmas Radio
+https://stream.halloweenradio.net/listen/happy_christmas_radio/mp3
+#EXTINF:-1,🌍 [IN] Radio Retro Bollywood 90s
+https://stream-143.zeno.fm/fdgs82xkzhhvv
+#EXTINF:-1,🌍 [SI] ROCK RADIO SI
+http://stream.rockradio.si:9034/;
+#EXTINF:-1,🌍 Times Radio
+https://timesradio.wireless.radio/stream
+#EXTINF:-1,🌍 [CO] Viejitas Pero Bonitas Radio
+https://stream.zeno.fm/t4pj1qaktrwtv
+#EXTINF:-1,🌍 [IT] Radio 80
+http://str01.fluidstream.net:7020/;stream.mp3
+#EXTINF:-1,🌍 [HR] HRT HR 2 - Drugi program
+http://27783.live.streamtheworld.com/PROGRAM2AAC_SC
+#EXTINF:-1,🌍 [IT] RTR 99 Canale Pooh
+https://rtr99.fluidstream.eu/rtr99_pooh.mp3
+#EXTINF:-1,🌍 [US] The Jazz Groove (West)
+http://west-aac-64.streamthejazzgroove.com/stream
+#EXTINF:-1,🌍 [DE] BR24
+https://dispatcher.rndfnk.com/br/br24/live/mp3/mid
+#EXTINF:-1,🌍 [HN] RADIO GLOBO 88.5 MHZ
+https://api.condoristream.com/stream/radioglobo
+#EXTINF:-1,🌍 [ES] Radio Remember Last
+https://node-25.zeno.fm/5nvz43btqg8uv?rj-ttl=5&rj-tok=AAABd24dwXQAYQSRcz9whBAeXA
+#EXTINF:-1,🌍 [FR] Generations Funk
+http://gene-wr05.ice.infomaniak.ch/gene-wr05.mp3
+#EXTINF:-1,🌍 [IN] Agra Radio
+https://stream.zeno.fm/m1krtxpk11zuv
+#EXTINF:-1,🌍 [TG] RADIO MARIA TOGO
+http://dreamsiteradiocp.com:8050/stream
+#EXTINF:-1,🌍 [DE] NDR 1 Radio MV (HGW)
+http://icecast.ndr.de/ndr/ndr1radiomv/greifswald/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [PK] FM 100 Pakistan
+http://162.244.80.118:4900/;stream.mp3
+#EXTINF:-1,🌍 [DE] radioeins
+http://dispatcher.rndfnk.com/rbb/radioeins/live/mp3/mid
+#EXTINF:-1,🌍 [EC] Radio Zaracay 100.5 FM
+http://stream-36.zeno.fm/as3xhhc0ts8uv?_=1
+#EXTINF:-1,🌍 [GN] Bonheur FM Guinée
+https://stream.zeno.fm/czwe09nqyeruv
+#EXTINF:-1,🌍 [PE] La Salsa Maestra
+https://stream.zeno.fm/c1skkw28pfeuv
+#EXTINF:-1,🌍 [MX] La Ke Buena Ciudad de México 92.9 FM (Stream alternativo)
+https://streaming.servicioswebmx.com/8218/stream
+#EXTINF:-1,🌍 [CL] Radio Club Retro — Chile
+https://stream.radioclub80.cl:8022/retro80.flac24?utm_source=chatgpt.com
+#EXTINF:-1,🌍 [NL] NPO BLEND
+https://icecast.omroep.nl/npoblend-bb-mp3
+#EXTINF:-1,🌍 [CH] 1.FM - Alternative Rock X Hits Radio
+http://strm112.1.fm/x_mobile_mp3
+#EXTINF:-1,🌍 [DE] - 0 N - 60s on Radio
+https://0n-60s.radionetz.de/0n-60s.mp3
+#EXTINF:-1,🌍 [NG] 1Radio International
+https://fm.imediaport.com/1radio
+#EXTINF:-1,🌍 [VE] Mastermix Eurodance 90s
+https://stream.zeno.fm/fttnyrzpujjtv
+#EXTINF:-1,🌍 [US] iHeartRadio Christmas
+http://stream.revma.ihrhls.com/zc4596/hls.m3u8
+#EXTINF:-1,🌍 [TZ] Clouds FM
+http://eu6.fastcast4u.com:5306/;
+#EXTINF:-1,🌍 [MY] Slow Rock 90'
+https://stream.zeno.fm/hiut6cwfoneuv
+#EXTINF:-1,🌍 [DE] 90s90s Grunge
+http://streams.90s90s.de/grunge/mp3-192/
+#EXTINF:-1,🌍 [TN] Radio Elyssa - راديو عليسة
+https://tv.elyssatv.com/radio/live.mp3
+#EXTINF:-1,🌍 [DE] - 0 N - Christmas on Radio
+https://0n-christmas.radionetz.de/0n-christmas.mp3
+#EXTINF:-1,🌍 [PL] Antyradio Hard
+https://an05.cdn.eurozet.pl/ANTHAR.mp3
+#EXTINF:-1,🌍 [SA] Al Arabiya FM
+https://fm.alarabiya.net/fm/myStream/playlist.m3u8
+#EXTINF:-1,🌍 [CH] 1.FM - Always-Christmas Radio
+http://strm112.1.fm/christmas_mobile_mp3
+#EXTINF:-1,🌍 [AF] BBC UNHCR
+http://stream.live.vc.bbcmedia.co.uk/bbc_pashto_radio
+#EXTINF:-1,🌍 [DE] 90s90s Techno HQ
+http://streams.90s90s.de/techno/mp3-192/radiode/
+#EXTINF:-1,🌍 [BR] Rádio Mix 106.3 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac
+#EXTINF:-1,🌍 [DE] Radio Teddy - Kinder Disco
+http://streamtdy.ir-media-tec.com/disco/mp3-128/web/play.mp3
+#EXTINF:-1,🌍 [UA] Радіо Київстар Made in Ukraine
+https://radio.kyivstar.ua/stream/ukraine/master.m3u8
+#EXTINF:-1,🌍 [CN] KBS韩国国际广播电台
+https://api.xmgspace.me/api/kbs-stream/
+#EXTINF:-1,🌍 [PT] SmoothFM Soul
+https://stream-icy.bauermedia.pt/smoothsoul.aac
+#EXTINF:-1,🌍 [DE] WDR 3
+http://wdr-wdr3-live.icecast.wdr.de/wdr/wdr3/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [RU] Radio Record Trancehouse
+https://radiorecord.hostingradio.ru/trancehouse96.aacp
+#EXTINF:-1,🌍 [IT] RDS relax
+http://icstream.rds.radio/rdsrelax
+#EXTINF:-1,🌍 [IT] Radio 105 - HipHop & RnB
+http://icy.unitedradio.it/105HipHopRnB.mp3
+#EXTINF:-1,🌍 [DZ] Chaine 2 القناة الثانية
+https://webradio2.tda.dz:8001/Chaine2_64K.mp3
+#EXTINF:-1,🌍 [IT] R101 Made in Italy
+http://icy.unitedradio.it/R101MadeInItaly.aac
+#EXTINF:-1,🌍 [NL] SoulRadio
+https://22323.live.streamtheworld.com/SOULRADIOAAC_SC
+#EXTINF:-1,🌍 [DE] NDR 1 Niedersachsen
+https://icecast.ndr.de/ndr/ndr1niedersachsen/hannover/mp3/128/stream.mp3?1728424471708&aggregator=web
+#EXTINF:-1,🌍 [DE] 90s90s
+https://streams.90s90s.de/90s00s/mp3-192/streams.90s90s.de/
+#EXTINF:-1,🌍 [ML] Radio Yélé Sagabali La Voix Du Beledougou
+https://stream.zeno.fm/au9gskurq0hvv
+#EXTINF:-1,🌍 [RU] Ностальгия - Дорожное радио
+http://stream1.hostingradio.ru:8010/19_mp3_128
+#EXTINF:-1,🌍 [ID] M-Stream Indo
+https://stream.zeno.fm/iln4upodbvuuv
+#EXTINF:-1,🌍 [MA] Yabiladi Azawan Amazigh
+https://radio.yabiladi.com:9002/;stream.mp3
+#EXTINF:-1,🌍 [UA] Radio Relax
+https://online.radiorelax.ua/RadioRelax
+#EXTINF:-1,🌍 [DE] N-JOY
+https://icecast.ndr.de/ndr/njoy/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [IN] Goldy Cool
+https://stream.zeno.fm/3k1fb86tfm8uv
+#EXTINF:-1,🌍 [GB] 1Mix Radio - Trance #1 (UK) 320kb mp3
+http://fr2.1mix.co.uk:9000/320
+#EXTINF:-1,🌍 [KR] KBS Classic FM
+https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTgwNjMxMzN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=HBk1-ykEVMwm~tRuAAABUeGEgy1dr5HV1ZZqBJcP9kFcxG8yO505Yf17xfKgLPKU2rPU1AsSHkqagakIXuOtgz3WzfKCheA4mMT8Qq-DOUhErEy35XGyxcEjKIJaOwyn6ZQmPYRJJQFTUg59I5Zn0kH~GOYKdfETF2y2uY7lYRzWvTeQogyod6TJBcKPw75TttUcAQog5pHEhzaz~p6NrRzp3vUjoupwU6vw3zXgEE6cvKrkrDAlzCvtZhFMVuEtl7lW-xEdMS1KouTnc1VYFcU6RVoASJa2BQmWIFb9Z3IzdhNLpWDwdYEhuhIxizcizDz6tYfstUYiPRN0471Qdg__
+#EXTINF:-1,🌍 [CO] Olímpica Stereo(Bogotá)
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_BOGOTAAAC.aac
+#EXTINF:-1,🌍 [LV] European Hit Radio - Dance
+http://stream.europeanhitradio.com:8000/Stream_24.aac
+#EXTINF:-1,🌍 [DE] Antenne niedersachsen
+https://stream.antenne.com/reg01/mp3-192/Web/
+#EXTINF:-1,🌍 [DE] TranceBase.FM - AAC 96k
+http://listen.trancebase.fm/tunein-aacplus-pls
+#EXTINF:-1,🌍 [PL] RMF 90s
+http://31.192.216.7/90S
+#EXTINF:-1,🌍 [UA] Kyiv 98 FM
+https://cdn.vsnw.net:8943/kyiv_fm_128k
+#EXTINF:-1,🌍 [PL] Radio RMF FM
+http://31.192.216.3/rmf_fm
+#EXTINF:-1,🌍 [BR] CBN São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+#EXTINF:-1,🌍 [PL] Polskie Radio - Czwórka (Program 4) (AAC+)
+http://stream3.polskieradio.pl:8956/;
+#EXTINF:-1,🌍 [US] M31 Transport Radio
+https://m31transport.com/radio/stream
+#EXTINF:-1,🌍 [BD] Mellow Bangla
+https://radio.mellowbangla.com/stream
+#EXTINF:-1,🌍 [IR] Radio Faaz
+https://free.rcast.net/230792
+#EXTINF:-1,🌍 [IN] Gazal Radio London
+https://streaming.webhostnepal.com/8018/stream
+#EXTINF:-1,🌍 [RU] Радио Ретроклуб
+http://retroclub.hostingradio.ru/retroclub128.aacp
+#EXTINF:-1,🌍 [GR] Libero FM 107.4
+https://radio.libero.fm:10750/live?1697856170939
+#EXTINF:-1,🌍 [AR] La Popu 92.3
+https://playerservices.streamtheworld.com/api/livestream-redirect/lapopu.mp3?dist=c3-web
+#EXTINF:-1,🌍 [CU] Radio Habana Cuba 102.5 MHz
+https://theonestopradio.com/stream?url=https://icecast.teveo.cu/McW3fLhs
+#EXTINF:-1,🌍 [GB] Like Radio - POP (MP3)
+http://likeradiostream.com/likepop
+#EXTINF:-1,🌍 [ES] Cadena Dial Andalucía Este
+http://streaming5.elitecomunicacion.es:8226/stream
+#EXTINF:-1,🌍 [ES] RNE Radio Nacional
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r1_main.m3u8
+#EXTINF:-1,🌍 [UY] Aire FM 100.3
+https://streaming3.hostingmontevideo.com/8064/stream
+#EXTINF:-1,🌍 [ZA] Lesedi
+https://playerservices.streamtheworld.com/api/livestream-redirect/LESEDIAAC_SC
+#EXTINF:-1,🌍 [MA] Skyrock Casablanca
+https://icecast.skyrock.net/s/casa_aac_64k
+#EXTINF:-1,🌍 [TZ] East Africa Radio FM
+https://eatv.radioca.st/stream
+#EXTINF:-1,🌍 [US] KEXP: The greatest radio station in the galaxy
+https://kexp.streamguys1.com/kexp160.aac
+#EXTINF:-1,🌍 [BY] Радио витебск
+https://stream2.datacenter.by/vtvby
+#EXTINF:-1,🌍 [PE] Ritmo Romantica
+https://mdstrm.com/audio/6839e2376607bdf6b2fcde27/live.m3u8?property=aiir&_=548005
+#EXTINF:-1,🌍 [CZ] Radio ROCK
+http://ice.abradio.cz/rockradio128.mp3
+#EXTINF:-1,🌍 [CO] BLU Radio Bogotá
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLURADIO_ADP_SC
+#EXTINF:-1,🌍 [EG] Hawaha Betary - راديو هواها بيطري
+https://s44.myradiostream.com/9204/listen.mp3
+#EXTINF:-1,🌍 [US] RaveTrax Trance Anthems
+https://stream.ravetrax.com/trance
+#EXTINF:-1,🌍 [AR] planeta cuarteto, Villa Carlos Paz 100.3 FM
+https://streaming.radiosenlinea.com.ar:10763/live
+#EXTINF:-1,🌍 [DE] Harmonyfm.de
+http://mp3.harmonyfm.de/hrmchannels/hqndw.mp3
+#EXTINF:-1,🌍 [DE] ANTENNE BAYERN 80er-Kulthits
+http://stream.antenne.de/80er-kulthits.aac
+#EXTINF:-1,🌍 [IN] Hindi Retro Hits Radio
+https://stream-006.zeno.fm/v2zfmxef798uv
+#EXTINF:-1,🌍 [TR] Süper FM
+http://25603.live.streamtheworld.com/SUPER_FMAAC_SC
+#EXTINF:-1,🌍 [MY] Jazz Lounge
+http://eu8.fastcast4u.com:5068/;
+#EXTINF:-1,🌍 [DE] Hit Radio FFH - 80er
+http://mp3.ffh.de/ffhchannels/hq80er.mp3
+#EXTINF:-1,🌍 [CO] La FM Bogotá
+https://mdstrm.com/audio/632c9b23d1dcd7027f32f7fe/live.m3u8
+#EXTINF:-1,🌍 [DE] NCR RAW FM
+https://stream.laut.fm/oldschool-hiphop
+#EXTINF:-1,🌍 [IT] Radio Italia
+https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/master.m3u8
+#EXTINF:-1,🌍 [SV] 102.9 Radio Astral
+https://free.rcast.net/74066
+#EXTINF:-1,🌍 [RU] Михаил Круг Радио
+https://stream.pcradio.ru/Michail_Krug-hi
+#EXTINF:-1,🌍 [NL] 100% NL
+http://stream.100p.nl/100pctnl.mp3
+#EXTINF:-1,🌍 [IN] Radio Retro Bollywood
+https://stream.zeno.fm/v2zfmxef798uv
+#EXTINF:-1,🌍 [US] WBUR 90.9 FM Boston [MP3]
+http://wbur-sc.streamguys.com/wbur
+#EXTINF:-1,🌍 [SI] Best FM Ljubljana
+https://live.radio.si/BestFM
+#EXTINF:-1,🌍 [YE] Mareb Radio
+https://radio.al7eah.net/8034/stream
+#EXTINF:-1,🌍 [IR] Radio Mojdeh
+http://ic2326.c1261.fast-serv.com/rm128
+#EXTINF:-1,🌍 [TN] Mosaique FM DJ
+https://radio.mosaiquefm.net/mosadj
+#EXTINF:-1,🌍 [AE] Quran Radio From Sharjah
+https://l3.itworkscdn.net/smcquranlive/quranradiolive/icecast.audio
+#EXTINF:-1,🌍 [IE] Christmas FM Ireland
+https://christmasfm.cdnstream1.com/2547_128.mp3?listenerId=esTrackblock097016&aw_0_1st.playerid=esPlayer&aw_0_1st.skey=1692448019
+#EXTINF:-1,🌍 [UA] Radio Kyiv
+http://cdn.vsnw.net:8090/kyiv_fm_64k_aac
+#EXTINF:-1,🌍 [DE] TranceBase.FM - AAC+ 40k
+http://listen.trancebase.fm/tunein-aacisdn-pls
+#EXTINF:-1,🌍 [AR] Futurock FM
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio/5942a3a05fa68cca2efb4264/5d9d019112cbbb45d6a50960/chunks.m3u8
+#EXTINF:-1,🌍 [SN] Radio Fulbe FM 102.6 Dakar
+https://stream.zeno.fm/e0grbn8e3rquv
+#EXTINF:-1,🌍 [IL] #joint radio Beat Trance
+https://jointil.com/stream-beat
+#EXTINF:-1,🌍 [AU] 666 ABC Canberra
+https://streaming.abc-cdn.net.au/audio/hls/localcanberra.m3u8?source=web
+#EXTINF:-1,🌍 [TN] RTCI
+http://rtstream.tanitweb.com/rtci
+#EXTINF:-1,🌍 [IN] radiobadal
+https://stream.zeno.fm/nhrtcxg09u8uv
+#EXTINF:-1,🌍 [UG] Radio Simba
+https://radiosimba-atunwadigital.streamguys1.com/radiosimba
+#EXTINF:-1,🌍 [PL] JEDYNKA
+http://stream3.polskieradio.pl:8900/;
+#EXTINF:-1,🌍 [GR] Best 92.6
+http://best.live24.gr/best1222
+#EXTINF:-1,🌍 [BE] Radio 4910
+https://radio7.pro-fhi.net:19073/stream.mp3
+#EXTINF:-1,🌍 [NL] NPO 3FM
+https://icecast.omroep.nl/3fm-bb-mp3
+#EXTINF:-1,🌍 [IN] JN FM TAMIL CLASSIC
+http://stream.zeno.fm/qkdmq6d7kfhvv
+#EXTINF:-1,🌍 [PL] Radio ZET na Święta
+https://zt06.cdn.eurozet.pl/ZETSWI.mp3
+#EXTINF:-1,🌍 [CO] Mix (Medellín) 89.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIX_MEDELLINAAC.aac
+#EXTINF:-1,🌍 [PE] Radio Flashback
+https://stream.zeno.fm/3n0n8dqkq18uv
+#EXTINF:-1,🌍 [ES] RTVE 24h
+https://ztnr.rtve.es/ztnr/1694255.m3u8
+#EXTINF:-1,🌍 [US] St Louis Classic Rock
+http://74.208.89.18:8000/SLCR_highdef.mp3;
+#EXTINF:-1,🌍 [RS] OK radio
+https://sslstream.okradio.net/;?type=http&nocache=8804
+#EXTINF:-1,🌍 [DE] MDR Sachsen Chemnitz
+https://mdr-284280-1.sslcast.mdr.de/mdr/284280/1/mp3/high/stream.mp3
+#EXTINF:-1,🌍 [GR] Psyndora Psytrance
+https://cast.magicstreams.gr/sc/psyndora/stream
+#EXTINF:-1,🌍 [AR] El Destape Radio
+https://live-ar1.cdnrad.com/hls/radio-2123/live.m3u8
+#EXTINF:-1,🌍 [US] WBBR 1130 "Bloomberg Radio" New York, NY
+http://15313.live.streamtheworld.com/WBBRAMAAC_SC
+#EXTINF:-1,🌍 [FR] RFM POP-ROCK
+https://stream.rfm.fr/rfm-wr10.aac
+#EXTINF:-1,🌍 [ES] RadioBlues-Flac
+https://streams.radiomast.io/radioblues-flac
+#EXTINF:-1,🌍 [US] WeRave Music Radio 01 - Dark and Underground
+https://stream.zeno.fm/pjktyby8dn5tv
+#EXTINF:-1,🌍 [ES] COPE Guadix
+https://wecast-bl01.flumotion.com/copesedes/guadix.mp3
+#EXTINF:-1,🌍 [PE] Radio del Amor
+https://stream.zeno.fm/z7re4u64gd0uv
+#EXTINF:-1,🌍 [BR] 80 Hits Brasil
+https://stm5.painelcast.com:7662/stream
+#EXTINF:-1,🌍 [CA] 70 80 90 Vibrazioni Rock Radio
+https://maggie.torontocast.com:2020/stream/vibrazionirockradio
+#EXTINF:-1,🌍 [FR] FM 80 FUNKY MUSIC
+https://play.radioking.io/fm80funkymusic/523739
+#EXTINF:-1,🌍 [CN] CNR-3 音乐之声
+https://ngcdn001.cnr.cn/live/yyzs/index.m3u8
+#EXTINF:-1,🌍 [FR] Yoga Chill
+http://178.32.111.41:8027/stream-128kmp3-YogaChill
+#EXTINF:-1,🌍 [PL] Radio Party - Kanał Główny
+https://s2.radioparty.pl:8015/stream?nocache=4171
+#EXTINF:-1,🌍 Kafa Radyo
+https://moondigitaledge2.radyotvonline.net/kafaradyo/playlist.m3u8
+#EXTINF:-1,🌍 [PE] Radio Mágica 88.3 FM
+https://pe-p1-p-e-xm2-audio.cdn.mdstrm.com/live-audio-aw/6839e28eb3fdc597ac2e2e43?aid=68386a6e44ba64f6064b25c9&amp;pid=feTbRIuYIYCrMwO4fNUTwX6cqyUl3MUo&amp;sid=JkMZvIkbbH8f017OQm8BN32kAZ8TPYUI&amp;uid=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u&amp;es=pe-p1-p-e-xm2-audio.cdn.mdstrm.com&amp;ote=1767062598351&amp;ot=f8MpWy_qc1rzl0h33cbq6g&amp;proto=https&amp;pz=us&amp;cP=128000&amp;awCollectionId=68386a6e44ba64f6064b25c9&amp;liveId=6839e28eb3fdc597ac2e2e43&amp;listenerId=HGunCsyBd0aMB34Mc7RhEkRXBlaSib3u
+#EXTINF:-1,🌍 [ES] Chocolate FM [calidad móvil-low bandwidth]
+http://streaming5.elitecomunicacion.es:8082/live32.aac
+#EXTINF:-1,🌍 [PT] Rádio Comercial
+https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+#EXTINF:-1,🌍 [PL] Chilli ZET
+https://n-4-1.dcs.redcdn.pl/sc/o2/Eurozet/live/chillizet.livx
+#EXTINF:-1,🌍 [PL] Radio RMF24.pl
+https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true
+#EXTINF:-1,🌍 [PL] Zloteprzeboje
+https://radiostream.pl/tuba8904-1.mp3
+#EXTINF:-1,🌍 [CU] AFN 360 Guantanamo Bay
+http://20103.live.streamtheworld.com/AFNE_GMO_SC
+#EXTINF:-1,🌍 [TR] KRAL FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1,🌍 [IT] Radio Olympia
+https://sr6.inmystream.it/proxy/radiosonica2?mp=/stream
+#EXTINF:-1,🌍 [ES] RNE - Radio Clásica
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r2_main.m3u8
+#EXTINF:-1,🌍 [IN] Radio wow bollywood
+https://stream.zeno.fm/d22wrdbst5quv.mp3
+#EXTINF:-1,🌍 [US] 101 SMOOTH JAZZ MELLOW MIX
+http://streaming.live365.com/b48071_128mp3
+#EXTINF:-1,🌍 [BR] Mix Rio 102.1 Rio de Janeiro, RJ
+http://24233.live.streamtheworld.com/MIXRIOAAC_SC
+#EXTINF:-1,🌍 [CH] IP Music Slow
+http://live7.avf.ch:8000/ipmusicslow256
+#EXTINF:-1,🌍 [GB] ROKit Radio : Classic Old Time Radio Shows
+https://streaming04.liveboxstream.uk/proxy/roksta18/stream
+#EXTINF:-1,🌍 [TR] NTV Radyo
+http://46.20.3.207/listen.pls
+#EXTINF:-1,🌍 [CH] Radio Swiss Jazz (AAC 192)
+https://stream.srg-ssr.ch/srgssr/rsj/aac/192
+#EXTINF:-1,🌍 [RU] Relax FM Instrumental
+https://pub0201.101.ru/stream/pro/aac/64/28?
+#EXTINF:-1,🌍 [UY] Del Sol FM
+http://radio.dl.uy:9950/radio
+#EXTINF:-1,🌍 [BG] Hot Dance
+http://listen.hotget.net:810/
+#EXTINF:-1,🌍 [PL] RMF Hip Hop
+http://195.150.20.8/HIPHOP
+#EXTINF:-1,🌍 [SA] إذاعة الأخبار كل 5 دقائق   REPLAY NEWS - العربية
+https://replaynewsar.ice.infomaniak.ch/replaynewsar-128.mp3
+#EXTINF:-1,🌍 [CO] Tropicana Bogotá (HJRX 102.9) Caracol Radio
+http://26503.live.streamtheworld.com/TROPICANA_SC
+#EXTINF:-1,🌍 [FR] Sud Radio
+https://ice.creacast.com/sudradio_aac
+#EXTINF:-1,🌍 [VE] DJ Shaggy Venezuela Radio
+https://laradiossl.online:9226/;
+#EXTINF:-1,🌍 [FR] Generations Soul
+http://gene-wr07.ice.infomaniak.ch/gene-wr07.mp3
+#EXTINF:-1,🌍 [DE] Rock Antenne Heavy Metal
+https://mp3channels.webradio.rockantenne.de/heavy-metal
+#EXTINF:-1,🌍 [TR] A spor
+https://trkvz-radyolar.ercdn.net/asporradyo/chunklist.m3u8
+#EXTINF:-1,🌍 [CL] FM Dos
+http://27323.live.streamtheworld.com/FMDOSAAC_SC
+#EXTINF:-1,🌍 [IQ] Ahmet Kaya - Anne Bul Beni Anne
+https://stream.zeno.fm/mk6qxx8hpm0uv
+#EXTINF:-1,🌍 [DE] Schwarzwaldradio
+https://edge67.streamonkey.net/fho-schwarzwaldradiolive/stream/mp3?aggregator=smk-m3u-mp3
+#EXTINF:-1,🌍 [GR] Viva FM 95.3
+http://s17.myradiostream.com:8742/;listen.pls
+#EXTINF:-1,🌍 [LB] Voice of Lebanon (Sawtlebnan) Radio
+https://l3.itworkscdn.net/itwaudio/9054/stream
+#EXTINF:-1,🌍 [GB] Classic FM Music For Pets
+https://media-ssl.musicradio.com/ClassicFM-M-Pets
+#EXTINF:-1,🌍 [SK] Rádio Maria Slovensko
+http://dreamsiteradiocp5.com:8012/streaming.mp3
+#EXTINF:-1,🌍 [MX] Radio Universidad de Sonora (XHUSH-FM, 107.5 MHz FM, Hermosillo) Universidad de Sonora
+http://148.225.54.10/broadwavehigh.mp3
+#EXTINF:-1,🌍 [NL] Radio 538
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538.mp3
+#EXTINF:-1,🌍 [DZ] Annaba عنابة
+https://webradio1.tda.dz:8001/Annaba_64K.mp3
+#EXTINF:-1,🌍 [IN] Bollywood classic songs
+https://node-12.zeno.fm/60ef4p33vxquv?rj-ttl=5&rj-tok=AAABc-OCFngAs_AvDsY_StEpMg
+#EXTINF:-1,🌍 [MA] Fayroz
+https://stream.zeno.fm/zv3e5wykprhvv.mp3
+#EXTINF:-1,🌍 [FR] FG Mix Trance
+https://stream.rcs.revma.com/v025nezpey3vv
+#EXTINF:-1,🌍 [SN] FM Sénégal 103.1 Dakar
+https://stream-154.zeno.fm/t8gcyq6ts0quv
+#EXTINF:-1,🌍 [IE] Christmas FM Classical & Carols
+https://christmasfm.cdnstream1.com/2549_64.aac
+#EXTINF:-1,🌍 Rastapuls Reggae Music
+http://radio.rastapuls.com:8000/rastapuls
+#EXTINF:-1,🌍 [ES] 80 Hits Barcelona
+https://80sexitos.stream.laut.fm/80sexitos?t302=2026-11-14_16-05-22&uuid=99b772f6-e878-453b-39dc-8d9a8ef3405a
+#EXTINF:-1,🌍 [ES] LOCAFM REMEMBER
+http://s02.fjperezdj.com:8035/live
+#EXTINF:-1,🌍 [DE] Energy Nrj XMAS
+http://nrj.de/xmas
+#EXTINF:-1,🌍 [RU] Звезда
+https://icecast-zvezda.mediacdn.ru/radio/zvezda/zvezda_128
+#EXTINF:-1,🌍 [MX] W Radio Ciudad de México (XEW-AM 900 kHz, XEW-FM 96.9 MHz) Televisa Radio
+http://15693.live.streamtheworld.com/W_RADIOAAC_SC
+#EXTINF:-1,🌍 [DE] 80s80s Funk & Soul
+http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/
+#EXTINF:-1,🌍 [IN] Radio Madhoshi
+https://stream.zeno.fm/7rsl8fsccf8uv
+#EXTINF:-1,🌍 [PL] RMF Gold
+http://195.150.20.9/GOLD
+#EXTINF:-1,🌍 [ML] Radio Kassara Barikama 107.4 Kayes
+https://stream.zeno.fm/0ef19uaxh4duv
+#EXTINF:-1,🌍 [GB] BBC Radio 2 (128k)
+http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [CL] BioBio Chile
+https://unlimited3-cl.dps.live/biobiosantiago/aac/icecast.audio
+#EXTINF:-1,🌍 [DE] MDR JUMP - Im Osten zu Hause und immer deine Lieblingshits!
+https://mdr-radio-hls.akamaized.net/hls/live/2112904/mdr-284320-0-hls/index.m3u8
+#EXTINF:-1,🌍 [PL] RMF 80s Disco
+http://195.150.20.9/80SDISCO
+#EXTINF:-1,🌍 [DE] Sunshine Live
+http://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1,🌍 [AE] Exclusively Bob Marley
+http://streaming.exclusive.radio/er/bobmarley/icecast.audio
+#EXTINF:-1,🌍 [LT] Radio Lietus
+https://stream.m-1.fm/lietus/mp3
+#EXTINF:-1,🌍 [FR] Generations R&B
+http://generationfm-slowjam.ice.infomaniak.ch/generationfm-slowjam-high.mp3
+#EXTINF:-1,🌍 [LV] Divu Krastu Radio
+https://live.dkradio.lv/01
+#EXTINF:-1,🌍 [NL] Qmusic
+https://stream.qmusic.nl/qmusic/aac
+#EXTINF:-1,🌍 [TN] Babnet Tunisie
+https://radio.babnet.net/?type=https
+#EXTINF:-1,🌍 [DE] Antenne Bayern Happy Hits
+https://stream.antenne.de/happy-hits/stream/mp3
+#EXTINF:-1,🌍 98.8 Kiss FM Classics
+http://stream.kissfm.de/kissfm-classics/mp3-128
+#EXTINF:-1,🌍 [DE] NDR Info (Mecklenburg-Vorpommern)
+http://icecast.ndr.de/ndr/ndrinfo/mecklenburgvorpommern/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [CN] 广东珠江经济台（HLS）
+https://ls-hw.qtfm.cn/live/1259/64k.m3u8?format=aac
+#EXTINF:-1,🌍 [FR] Jazz Radio Only Women
+http://jazz-wr16.ice.infomaniak.ch/jazz-wr16-128.mp3
+#EXTINF:-1,🌍 [BB] HOTT 95.3FM
+https://ice64.securenetsystems.net/HOTT953
+#EXTINF:-1,🌍 [RO] Tranquila Manele România
+https://live.radiotranquila.net:8032/stream
+#EXTINF:-1,🌍 [ES] Gaymas Maspalomas
+https://escucha.calima.fm/cero
+#EXTINF:-1,🌍 [BE] Radio Campus BXL 92.1 [Ogg HQ]
+https://www.radiocampus.be/stream/stream_hi.ogg
+#EXTINF:-1,🌍 [TR] baba radyo
+http://officialbabaradyo.radyotvonline.net/babaofficial
+#EXTINF:-1,🌍 [FR] France Musique | Classique Easy
+http://direct.francemusique.fr/live/francemusiqueeasyclassique-hifi.mp3
+#EXTINF:-1,🌍 [IT] Virgin Radio Rock '70
+http://icy.unitedradio.it/VirginRock70.mp3
+#EXTINF:-1,🌍 [IT] RMC 80
+http://edge.radiomontecarlo.net/rmcweb008
+#EXTINF:-1,🌍 [UG] 91.2 Crooze FM
+https://stream-159.zeno.fm/vyxwdk08apxtv
+#EXTINF:-1,🌍 [HU] Hír FM
+https://n34a-eu.rcs.revma.com/wevb267khf9uv?rj-ttl=5&rj-tok=AAABnZd5-KEAvca0veOvcEeJDw
+#EXTINF:-1,🌍 [LT] M-1 Plius
+http://radio.m-1.fm/m1plius/mp3
+#EXTINF:-1,🌍 [GB] BBC Radio 1 (320kbps)
+http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d320000.norewind.m3u8
+#EXTINF:-1,🌍 [NL] NPO Radio 1
+http://icecast.omroep.nl/radio1-sb-aac
+#EXTINF:-1,🌍 [EC] JC La Bruja
+http://s7.yesstreaming.net:8040/stream?1655753305283
+#EXTINF:-1,🌍 [FR] Jazz Radio Soul Food by DJ Philgood
+http://jazz-wr12.ice.infomaniak.ch/jazz-wr12-128.mp3
+#EXTINF:-1,🌍 [FR] REPLAY NEWS - Story (Français)
+https://replaynewsstory.ice.infomaniak.ch/replaynewsstory-128.mp3
+#EXTINF:-1,🌍 [GR] Radio Art - Relaxing (Violin, Piano & Cello)
+http://air.radioart.com/fRelaxing.mp3
+#EXTINF:-1,🌍 [FR] RCI Guadeloupe
+https://stream.rcs.revma.com/v4hf7bwspwzuv
+#EXTINF:-1,🌍 [IN] Goldy Blast
+https://stream.zeno.fm/d0rwvvwa6p8uv
+#EXTINF:-1,🌍 [HU] Oxygen The 90s Hits
+https://oxygenmusic.hu:8443/oxygenthe90shits
+#EXTINF:-1,🌍 [CO] La FM Noticias Medellín
+https://co-e1-p-e-aa1-audio.cdn.mdstrm.com/live-audio-aw/632c9d81bc02c60329991f25
+#EXTINF:-1,🌍 [ID] Prambors Semarang
+https://stream.tujuhcahaya.com/radio/8020/radio.mp3
+#EXTINF:-1,🌍 [DE] radio ffn
+https://player.ffn.de/radioffn.mp3
+#EXTINF:-1,🌍 [AE] Love radio bollywood
+https://drive.uber.radio/uber/lrbollywood/icecast.audio
+#EXTINF:-1,🌍 [PL] Radio HIT 107.6 FM
+https://mpc.my-control-panel.eu/stream/radiohit
+#EXTINF:-1,🌍 [GB] ROKit Radio : British Comedy 1
+https://streaming04.liveboxstream.uk/proxy/roksta14/stream
+#EXTINF:-1,🌍 [SA] 96.6 SKY ABC RADIO
+https://cast.skyradio105.com/proxy/skyradio105/stream
+#EXTINF:-1,🌍 [LV] Nordic Chillout Radio
+https://play.radioking.io/nordic-chillout-radio/736489
+#EXTINF:-1,🌍 [DE] MDR Kultur (AAC, high)
+http://mdr-284310-0.sslcast.mdr.de/mdr/284310/0/mp3/high/stream.mp3
+#EXTINF:-1,🌍 [CN] 国际新闻
+https://lhttp.qtfm.cn/live/20500172/64k.mp3
+#EXTINF:-1,🌍 [LV] Авторадио Латвия
+https://live.relaxfm.lv/03
+#EXTINF:-1,🌍 [AE] Sportify bollywood workout
+https://2.mystreaming.net/uber/sportifybollywood/icecast.audio
+#EXTINF:-1,🌍 [HU] Kossuth
+https://icast.connectmedia.hu/4736/mr1.mp3
+#EXTINF:-1,🌍 [FR] RFI Portugais
+https://rfienportugais64k.ice.infomaniak.ch/rfienportugais-64.mp3
+#EXTINF:-1,🌍 [DE] ROCK ANTENNE Xmas Rock
+https://stream.rockantenne.de/xmas-rock/stream/aacp
+#EXTINF:-1,🌍 [CA] Power Pop Rock Radio
+https://cheetah.streemlion.com:3430/stream
+#EXTINF:-1,🌍 [TR] Radyo Spor
+https://moondigitaledge.radyotvonline.net/radyospor/playlist.m3u8
+#EXTINF:-1,🌍 [PE] Radio Nova peru
+https://panel.innovatestream.pe:10990/undefined
+#EXTINF:-1,🌍 [SN] Radio Thiossane
+https://stream.radiothiossane.com/
+#EXTINF:-1,🌍 [CL] RADIO CAROLINA cl
+http://stream.zeno.fm/sri2de2qdlivv
+#EXTINF:-1,🌍 [IN] Radio Masti
+https://stream.zeno.fm/88thk459f0hvv
+#EXTINF:-1,🌍 [SN] Radio Coran Afrique
+https://stream.zeno.fm/hnp45knerm0uv
+#EXTINF:-1,🌍 [BG] Veronika
+http://stream.metacast.eu/veronika.ogg
+#EXTINF:-1,🌍 [UY] Fm Inolvidable 93.1
+https://inolvidable-2.nty.uy/
+#EXTINF:-1,🌍 [DZ] A ntinea Radio
+https://listen.radioking.com/radio/6640/stream/347
+#EXTINF:-1,🌍 [US] 181.FM - Power 181 (Top 40)
+https://listen.181fm.com/181-power_128k.mp3
+#EXTINF:-1,🌍 [DE] WDR 2 Ostwestfalen-Lippe
+https://wdrhf.akamaized.net/hls/live/2027967/wdr2ostwestfalenlippe/192/seglist.m3u8
+#EXTINF:-1,🌍 [SE] Retro FM Sverige
+https://stream.rcs.revma.com/25knctp5vepwv
+#EXTINF:-1,🌍 [RU] Радио Рекорд Remix
+http://radiorecord.hostingradio.ru/rmx96.aacp
+#EXTINF:-1,🌍 [DE] Deutschlandfunk | DLF | OPUS 24k
+https://st01.sslstream.dlf.de/dlf/01/low/opus/stream.opus?aggregator=web
+#EXTINF:-1,🌍 [MX] 91.3 Alfa (CDMX) - 91.3 FM - XHFAJ-FM - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHFAJ_FMAAC.aac
+#EXTINF:-1,🌍 [IN] Radio Afsana
+http://us9.streamingpulse.com:7058/stream
+#EXTINF:-1,🌍 [TN] Mosaique FM Tounsi
+https://radio.mosaiquefm.net/mosatounsi
+#EXTINF:-1,🌍 [DE] Charivari Regensburg
+https://play.charivari.com/regensburg/webmp3/
+#EXTINF:-1,🌍 [IN] Radio Rimjhim
+https://streamasiacdn.atc-labs.com/radiorimjhim.aac
+#EXTINF:-1,🌍 [US] WALM - Old Time Radio Opus
+https://icecast.walmradio.com:8443/otr_opus
+#EXTINF:-1,🌍 [DE] Hirschmilch Radio - Electronic
+https://hirschmilch.de:7501/electronic.mp3
+#EXTINF:-1,🌍 [DE] SWR1 – Rheinland-Pfalz | 48k aac
+https://liveradio.swr.de/sw890cl/swr1rp/
+#EXTINF:-1,🌍 [IN] Nostalgic Bollywood 90s
+https://www.desizoneradio.com/relay3
+#EXTINF:-1,🌍 [BR] Tropical Smooth Jazz
+https://servidor32-3.brlogic.com:8230/live
+#EXTINF:-1,🌍 [ZA] 947
+http://27753.live.streamtheworld.com/FM947_SC
+#EXTINF:-1,🌍 [RS] Naxi ExYu Radio
+https://naxidigital-exyu128ssl.streaming.rs:8242/;stream.nsv
+#EXTINF:-1,🌍 [DZ] Zaman FM زمان
+https://webradio2.tda.dz:8001/Zamen_64K.mp3
+#EXTINF:-1,🌍 [EG] El Gouna Radio
+http://82.201.132.237:8000/;
+#EXTINF:-1,🌍 [BG] BG Radio
+http://stream.radioreklama.bg/bgradio128
+#EXTINF:-1,🌍 [IN] Kishore Kumar Radio
+https://stream-48.zeno.fm/0ghtfp8ztm0uv?zs=Kr_rJK1kSsKPKeUo9zgTxw&rj-ttl=5&rj-tok=AAABefQSIpIAGxcgV3Wv5gK8Kg
+#EXTINF:-1,🌍 [ZA] Fine Music Radio
+http://edge.iono.fm/xhls/fmr_live_medium.m3u8
+#EXTINF:-1,🌍 [GB] BBC Radio 1 (128k)
+http://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio%3d128000.norewind.m3u8
+#EXTINF:-1,🌍 [GB] Classic FM HD
+https://ice-sov.musicradio.com/ClassicFMHD?hdauth=:2000000000:a290d4b39a16153061d4c743008b9fe8d424a7e5ec6469d40acf51fdcd336e80
+#EXTINF:-1,🌍 [US] Radio Televisión Martí
+https://ocb01.akacast.akamaistream.net/7/365/437903/v1/ibb.akacast.akamaistream.net/ocb01
+#EXTINF:-1,🌍 [SK] RÁDIO VLNA Classic Rock
+http://stream.radiovlna.sk:8000/rock-hi.mp3
+#EXTINF:-1,🌍 [FR] Radio Classique
+https://radioclassique.ice.infomaniak.ch/radioclassique-high.mp3
+#EXTINF:-1,🌍 [ID] Radio Music Indonesia
+https://stream.zeno.fm/wvq442iwm6ztv
+#EXTINF:-1,🌍 [CH] 1.fm Otto's Classical music
+https://strm112.1.fm/classical_mobile_aac
+#EXTINF:-1,🌍 [TN] Radio Med Tunisie
+http://stream6.tanitweb.com/radiomed
+#EXTINF:-1,🌍 [PL] RMF Disco polo
+http://195.150.20.3/rmf_disco_polo
+#EXTINF:-1,🌍 [EC] Radio Canela Azuay 107.3 FM
+https://canelaradio.makrodigital.com/stream/canelaradiocuenca
+#EXTINF:-1,🌍 [RO] RelaxRO
+https://stream.zeno.fm/ubbhw7w46mhuv
+#EXTINF:-1,🌍 [DE] Sunshine Live - Ibiza
+http://sunsl.streamabc.net/sunsl-ibiza-mp3-192-7872628?sABC=5nr16r6p%230%23q40266oo6p321s1695o82262nq851ppo%23Jroenqvb-Cynlre&amsparams=playerid:Webradio-Player;skey:1524723308
+#EXTINF:-1,🌍 [AZ] Araz fm 103.3
+http://s39.myradiostream.com/5458/listen.mp3
+#EXTINF:-1,🌍 [TR] Ankara Havalari
+http://37.247.98.8/stream/30/;
+#EXTINF:-1,🌍 [PL] Minimal Mix Radio
+http://orion.shoutca.st:8750/
+#EXTINF:-1,🌍 [BR] Bons Tempos FM
+https://server02.ouvir.radio.br:8050/stream?1609720768800
+#EXTINF:-1,🌍 [BG] Radio Dance With Me
+http://g5.turbohost.eu:8002/stream128
+#EXTINF:-1,🌍 [TW] 中廣新聞網
+https://n03.rcs.revma.com/78fm9wyy2tzuv
+#EXTINF:-1,🌍 [NL] Sky Radio 90's Hits
+http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR05.mp3
+#EXTINF:-1,🌍 [BE] Nostalgie 80's
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAF80.mp3
+#EXTINF:-1,🌍 [ES] Remember VIP Radio
+http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417
+#EXTINF:-1,🌍 [ES] Loca FM Remember
+https://s2.we4stream.com/listen/loca_remember/live
+#EXTINF:-1,🌍 [TG] Radio Lomé
+https://stream.zeno.fm/umeg0b00hyduv
+#EXTINF:-1,🌍 [SN] Zig FM 100.3 Kolda
+https://stream.zeno.fm/akh0t25nc18uv
+#EXTINF:-1,🌍 [BR] Rádio Clube FM 99.1 - Recife (Oficial)
+https://radio.saopaulo01.com.br/8016/stream
+#EXTINF:-1,🌍 [UA] Мелодія FM
+https://online.melodiafm.ua/MelodiaFM
+#EXTINF:-1,🌍 [US] CNN International
+https://tunein.cdnstream1.com/3519_96.aac
+#EXTINF:-1,🌍 [RO] EuropaFM
+http://astreaming.edi.ro:8000/EuropaFM_aac
+#EXTINF:-1,🌍 [ID] Voks Radio Bandung
+http://a7.alhastream.com:4000/radio
+#EXTINF:-1,🌍 [NL] Radio Time Out Trance
+https://s3.slotex.pl/shoutcast/7056/stream
+#EXTINF:-1,🌍 [RO] Tequila România -Radio Manele
+http://asculta.radiotequila.ro:7000/
+#EXTINF:-1,🌍 [RU] Радио Sputnik (Россия) 256 кбит/с
+https://icecast-rian.cdnvideo.ru/voicerushi
+#EXTINF:-1,🌍 [ES] Onda Cero Bilbao
+https://atres-live.ondacero.es/live/delegaciones/oc/bilbao/bitrate_1.m3u8
+#EXTINF:-1,🌍 [ES] Kiss FM España
+https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3
+#EXTINF:-1,🌍 [RO] Radio Folclor
+https://ssl.omegahost.ro/8092/stream
+#EXTINF:-1,🌍 [TR] Energy 2000
+https://free.rcast.net/73238
+#EXTINF:-1,🌍 [PL] Radio Szczecin (128K MP3)
+http://stream4.nadaje.com:11986/prs
+#EXTINF:-1,🌍 [UA] RadioRelax_Instrumental_HD
+https://online.radiorelax.ua/RadioRelax_Instrumental_HD
+#EXTINF:-1,🌍 [TN] راديو جنجر للاطفال
+https://arabkidsradio.art/radio/8000/radio.mp3
+#EXTINF:-1,🌍 [DE] 104.6 RTL 60er & 70er
+http://stream.104.6rtl.com/rtl-60er70er/mp3-128/radio-browser.info/
+#EXTINF:-1,🌍 [FR] Rire & Chansons
+https://streaming.nrjaudio.fm/ou8o8xgk7oiu
+#EXTINF:-1,🌍 [GB] BBC Radio 4
+http://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8
+#EXTINF:-1,🌍 [RO] Magic FM Gold
+https://live.kissfm.ro/magic.gold.hits
+#EXTINF:-1,🌍 Hirschmilch Radio Prog-House
+http://hirschmilch.de:7000/prog-house.aac
+#EXTINF:-1,🌍 [JO] TTU FM - Tafila Technical University
+http://fm.ttu.edu.jo:88/broadwavehigh.mp3
+#EXTINF:-1,🌍 [DE] Bayern 1 Niederbayern / Oberpfalz
+https://streams.br.de/bayern1nbopf_1.m3u
+#EXTINF:-1,🌍 [GB] BBC Radio One
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/aks/bbc_radio_one.m3u8
+#EXTINF:-1,🌍 [TT] Radio Tambrin 92.7 - Scarborough
+http://ice42.securenetsystems.net/TAMBRIN
+#EXTINF:-1,🌍 [RO] Magic FM 80s HIts
+https://live.kissfm.ro/Magic-80s
+#EXTINF:-1,🌍 [NL] NPO Radio 2
+http://icecast.omroep.nl/radio2-sb-aac
+#EXTINF:-1,🌍 [DE] Klassik Radio - Nature
+http://stream.klassikradio.de/nature/mp3-128/www.klassikradio.de/
+#EXTINF:-1,🌍 [PE] Clásicos del Techno
+https://stream.zeno.fm/maly3dozoulvv
+#EXTINF:-1,🌍 [ES] RAC105
+https://playerservices.streamtheworld.com/api/livestream-redirect/RAC105.mp3
+#EXTINF:-1,🌍 [DE] Welle Niederrhein
+http://mp3.wellenr.c.nmdn.net/wellenr/livestream.mp3
+#EXTINF:-1,🌍 [CA] CINA 1650 AM Mississauga, ON
+http://ice8.securenetsystems.net/CINA
+#EXTINF:-1,🌍 [GR] Sfera 102.2
+http://sfera.live24.gr/sfera4132
+#EXTINF:-1,🌍 [PE] Full TECHNO
+https://servistreampro.info:8320/
+#EXTINF:-1,🌍 [DE] deutschrap
+http://stream.laut.fm/deutschrap
+#EXTINF:-1,🌍 [ID] Suara Muslim Surabaya
+http://pu.klikhost.com:8052/
+#EXTINF:-1,🌍 [BE] JOE BE
+https://icecast-qmusicbe-cdp.triple-it.nl/joe.mp3
+#EXTINF:-1,🌍 [RU] 101.ru Trance
+http://pub0101.101.ru:8000/stream/trust/mp3/128/19?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpcCI6Ijc5LjI1My4xMy43MSIsInVzZXJhZ2VudCI6Ik1vemlsbGFcLzUuMCAoWDExOyBMaW51eCB4ODZfNjQ7IHJ2Ojk0LjApIEdlY2tvXC8yMDEwMDEwMSBGaXJlZm94XC85NC4wIiwidWlkX2NoYW5uZWwiOiIxOSIsInR5cGVfY2hhbm5lbCI6ImNoYW5uZWwiLCJleHAiOjE2MzY4ODYwMzJ9.0vfq2B5eNRtuEwE42pHUS9Sf_GosTmrQs0aHcPvbFj8
+#EXTINF:-1,🌍 [BG] Fresh!
+http://193.108.24.21:8000/fresh
+#EXTINF:-1,🌍 [JO] Nai FM 101.5
+https://naifm.radioca.st/;
+#EXTINF:-1,🌍 [KW] Kuwait General Radio
+https://kwtkrdota.cdn.mangomolo.com/k1rdo/k1rdo.stream_aac/chunklist.m3u8
+#EXTINF:-1,🌍 [BR] Casa dos Caipiras
+https://8758.brasilstream.com.br/stream
+#EXTINF:-1,🌍 [RO] Radio Manele Premium
+http://88.198.70.25:8894/;
+#EXTINF:-1,🌍 [BY] Чайная роза радио
+https://s05.volnorez.com/live-app/788219
+#EXTINF:-1,🌍 [ES] punk irratia
+https://punkirratia.net:8443/punk
+#EXTINF:-1,🌍 [BY] Новое радио - MegaMix
+https://live.novoeradio.by:444/live/novoeradio_megamix_aac128/icecast.audio
+#EXTINF:-1,🌍 [US] Radio Free Phoenix
+http://69.162.73.34:8124/;stream.nsv
+#EXTINF:-1,🌍 [ES] Gaztea Irratia
+http://mp3-eitb.stream.flumotion.com/eitb/gaztea.mp3
+#EXTINF:-1,🌍 [DE] 54 Funk Soul Dance (laut.fm)
+http://54-funk-soul-dance.stream.laut.fm/54-funk-soul-dance
+#EXTINF:-1,🌍 [DE] Deutschlandfunk Kultur | DLF | MP3 128k
+https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web
+#EXTINF:-1,🌍 [BG] Extreme Deep House Radio
+https://whsh4u-panel.com/proxy/yfryujzw/stream
+#EXTINF:-1,🌍 [UA] Top Radio FROM UKRAINE TO SPAIN
+https://laut.fm/topradio
+#EXTINF:-1,🌍 [US] 181.FM - Classical Guitar
+https://listen.181fm.com/181-classicalguitar_128k.mp3
+#EXTINF:-1,🌍 [DE] BR Heimat
+https://dispatcher.rndfnk.com/br/brheimat/live/mp3/mid
+#EXTINF:-1,🌍 [AU] Australian Digital Radio Network - 1930s (MP3)
+http://abm21.com.au:8000/CONTAINER99
+#EXTINF:-1,🌍 [UG] Akaboozi 87.9 FM
+http://162.244.80.52:8732/stream
+#EXTINF:-1,🌍 [RU] Russkoe Radio - Moskva 105.7 FM
+http://rusradio.hostingradio.ru/rusradio96.aacp
+#EXTINF:-1,🌍 [UA] Мелодія Int
+http://online.melodiafm.ua/MelodiaFM_Int_Live
+#EXTINF:-1,🌍 TOK FM
+https://radiostream.pl/tuba10-1.mp3
+#EXTINF:-1,🌍 [CL] Radio Club 80: Retro
+https://stream.radioclub80.cl:8022/retro80.flac
+#EXTINF:-1,🌍 [US] 181.FM - Highway 181
+https://listen.181fm.com/181-highway_128k.mp3
+#EXTINF:-1,🌍 [DE] Radio BOB - Nu Metal (mp3 192)
+https://streams.radiobob.de/numetal/mp3-192/
+#EXTINF:-1,🌍 [ID] Jak 101 FM
+http://103.246.184.62:1935/noice_jakfm/jakfm/chunklist_w1246572933.m3u8
+#EXTINF:-1,🌍 [CZ] Rock Rádio Šumava
+http://ice.abradio.cz/sumava128.mp3
+#EXTINF:-1,🌍 [PK] Radio Pakistan Lahore News and Current Affair AM 1332 KHZ
+https://whmsonic.radio.gov.pk:7004/stream?type=http&nocache=12
+#EXTINF:-1,🌍 [IN] Hits Of Mohammed Rafi
+http://stream.zeno.fm/0zkr7x8ztm0uv
+#EXTINF:-1,🌍 [IN] Chillax FM
+http://stream.zeno.fm/ohhsihm2byluv
+#EXTINF:-1,🌍 [NL] NPO 2
+http://icecast.omroep.nl/radio2-bb-mp3
+#EXTINF:-1,🌍 [BE] Studio Brussel
+http://icecast.vrtcdn.be/stubru-mid.mp3
+#EXTINF:-1,🌍 [BR] Jovem pan 95,9 FM
+https://cast4.audiostream.com.br:20004/jp95
+#EXTINF:-1,🌍 [RU] Enigmatic 3 - Magnetic Chillout
+http://radio.enigmatic.su:8050/radio
+#EXTINF:-1,🌍 [IN] Radio Bollywood Gaane Purane
+https://stream-145.zeno.fm/6n6ewddtad0uv?zs=Hc47dloSRx-vBgJnNOT8DA
+#EXTINF:-1,🌍 [MY] Gegar Musik FM
+http://167.114.131.90:5316/stream/1/
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Sa`d Al-Ghamidi
+https://serverkw.quran-uni.com:8026/;
+#EXTINF:-1,🌍 [ES] Radio Intercontinental - Madrid
+https://cast5.servcast.net/proxy/inter/stream
+#EXTINF:-1,🌍 [RO] Lautaru Populara
+http://live.radiolautaru.ro:9000/;stream.nsv
+#EXTINF:-1,🌍 [GR] Rainbow 89
+http://n0e.radiojar.com/083wqknmsuhvv?rj-ttl=5&rj-tok=AAABhHgFMdoAMjpYSw5BtqF9Zg
+#EXTINF:-1,🌍 [DE] RSA Sachsen
+https://streams.rsa-sachsen.de/rsa-live/mp3-128/streams.rsa-sachsen.de/
+#EXTINF:-1,🌍 [IT] Radio Manà Manà Sport Roma
+https://stream10.xdevel.com/audio2s975363-2142/stream/icecast.audio
+#EXTINF:-1,🌍 [ID] iSWARA JAKARTA
+https://stream.radiojar.com/4ywdgup3bnzuv
+#EXTINF:-1,🌍 [RO] Național FM
+http://live2.nationalfm.ro:8001/;
+#EXTINF:-1,🌍 [VE] Radio Tropical 990 AM
+https://stream.zeno.fm/ykvgcdko19btv
+#EXTINF:-1,🌍 [QA] Al Jazeera English (Live)
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+#EXTINF:-1,🌍 [RU] ДИСКОТЕКА 90-Х
+https://radiorecord.hostingradio.ru/sd9096.aacp?0968d4a7
+#EXTINF:-1,🌍 [DK] DR P1
+http://live-icy.gss.dr.dk/A/A03H.mp3
+#EXTINF:-1,🌍 [IN] Goldy Evergreen
+https://stream.zeno.fm/n2fd0edh9k8uv
+#EXTINF:-1,🌍 [NC] Radio Rythme Bleu
+https://webradio.lagoon.nc/rrb
+#EXTINF:-1,🌍 [CL] Radio Duna
+https://mdstrm.com/audio/67f42f96e464d19a6eda3c7d/icecast.audio
+#EXTINF:-1,🌍 [US] 181.FM - The Rock! (HardRock)
+https://listen.181fm.com/181-hardrock_128k.mp3
+#EXTINF:-1,🌍 [AU] 702 ABC Sydney
+https://streaming.abc-cdn.net.au/audio/hls/localsydney.m3u8?source=web
+#EXTINF:-1,🌍 [MA] HASHTAG RADIO MOROCCO
+https://listen.radioking.com/radio/592426/stream/653230
+#EXTINF:-1,🌍 [BR] Rádio Gaúcha 93.7 FM
+https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
+#EXTINF:-1,🌍 [RO] Radio ZU
+https://live14digi.antenaplay.ro/radiozu/radiozu-48000.m3u8
+#EXTINF:-1,🌍 [BG] Nova News
+http://stream.radioreklama.bg/novanews.aac
+#EXTINF:-1,🌍 [DE] - 0 N - Smooth Jazz on Radio
+https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3
+#EXTINF:-1,🌍 [NL] TRANCE 21
+http://mscp3.live-streams.nl:8020/live.mp3
+#EXTINF:-1,🌍 [DE] Absolut Relax
+https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3
+#EXTINF:-1,🌍 [AT] ORF Radio Wien (128k HLS)
+https://orf-live-wie.mdn.ors.at/out/u/wie/q3a/manifest.m3u8
+#EXTINF:-1,🌍 [DE] DASDING
+https://liveradio.swr.de/d245tgd/dasding/
+#EXTINF:-1,🌍 [RU] Вести FM (AAC)
+https://icecast-vgtrk.cdnvideo.ru/vestifm_aac_64kbps
+#EXTINF:-1,🌍 [RU] радио ретро сан ремо
+http://retroserver.streamr.ru:8043/retro256.mp3
+#EXTINF:-1,🌍 Louisiana/Swamp/New Orleans Blues - Radio Caprice
+http://213.141.131.10:8004/louisianablues
+#EXTINF:-1,🌍 [DE] - 0 N - 70s on Radio
+https://0n-70s.radionetz.de/0n-70s.mp3
+#EXTINF:-1,🌍 [ID] EL SHADDAI FM SOLO
+http://shaddai.onlivestreaming.net:9130/live
+#EXTINF:-1,🌍 [NO] Radio 3 Bodø
+https://stream.radio3.no/Radio3Bodo48?rp_source=1&=&&___cb=322377588283394
+#EXTINF:-1,🌍 [RU] Soloviev FM
+https://solovievfm.hostingradio.ru/solovievfm32.aacp
+#EXTINF:-1,🌍 [NL] Pure Lounge Radio FLAC
+https://mscp4.live-streams.nl:8142/lounge.ogg
+#EXTINF:-1,🌍 [IN] Rafi hit songs
+https://stream-143.zeno.fm/0zkr7x8ztm0uv?zs=WTPQx8TiQXSo11XU0iyTAQ
+#EXTINF:-1,🌍 [HR] Radio101
+http://live.radio101.hr:9531/
+#EXTINF:-1,🌍 [NL] Radio M Utrecht
+https://d18rwjdhpr8dcw.cloudfront.net/icecast/rtvutrecht/radiomutrecht-bb-mp3
+#EXTINF:-1,🌍 [CH] Radio Suisse Classique
+http://stream.srg-ssr.ch/m/rsc_fr/mp3_128
+#EXTINF:-1,🌍 [UA] Radio Roks HD
+http://online.radioroks.ua/RadioROKS_HD
+#EXTINF:-1,🌍 [UA] Rock Ballads
+http://online.radioroks.ua/RadioROKS_Ballads
+#EXTINF:-1,🌍 [PL] ESKA2 Kielce
+https://ic2.smcdn.pl/1050-1.mp3
+#EXTINF:-1,🌍 [IN] BOLLYWOOD SAD SONGS
+https://stream.zeno.fm/yvqymrxdxi7vv
+#EXTINF:-1,🌍 [SI] Val 202
+http://mp3.rtvslo.si/val202
+#EXTINF:-1,🌍 [DE] Rock Antenne - Melodic Rock
+http://stream.rockantenne.de/melodic-rock
+#EXTINF:-1,🌍 [FR] Europe1
+http://stream.europe1.fr/europe1.aac
+#EXTINF:-1,🌍 [RU] Best Deep FM
+http://myradio24.org/5129_320
+#EXTINF:-1,🌍 [TN] Radio fouedb Music
+https://streaming.live365.com/a82574
+#EXTINF:-1,🌍 [FR] Puls Radio - Trance
+https://icecastlb.pulsradio.com/pulstranceHD.mp3
+#EXTINF:-1,🌍 [ID] Delta FM Bandung
+https://stream-pd-bdg.dimasalfaridzi.my.id/delta
+#EXTINF:-1,🌍 [DE] WDR2 Rheinland
+https://wdr-radio.ard-mcdn.de/wdr/radio/wdr2rhld/hls/master.m3u8
+#EXTINF:-1,🌍 [GB] NTS Radio 2
+http://stream-relay-geo.ntslive.net/stream2
+#EXTINF:-1,🌍 [BR] FM O DIA 100.5
+http://streaming.livespanel.com:20000/live
+#EXTINF:-1,🌍 [BA] Balkan Hip-Hop Radio
+http://centova.dukahosting.com:2022/stream
+#EXTINF:-1,🌍 [AE] Radio Mirchi Dubai
+https://eu8.fastcast4u.com/proxy/clyedupq/?mp=/1
+#EXTINF:-1,🌍 [DE] SUNSHINE LIVE - Time Warp
+https://stream.sunshine-live.de/timewarp/aac-64/utm_source=radio.menu/
+#EXTINF:-1,🌍 [DE] WDR2 Münsterland
+https://wdr-radio.ard-mcdn.de/wdr/radio/wdr2mld/hls/master.m3u8
+#EXTINF:-1,🌍 [TN] Radio Monastir
+https://radio.radiotunisienne.tn/monastir
+#EXTINF:-1,🌍 [PL] Muzyczne Radio
+http://stream3.technologicznie.net/muzyczne_radio_192.mp3
+#EXTINF:-1,🌍 [ES] 华夏之声China FM·西班牙马德里FM92.9
+https://radioserver12.profesionalhosting.com/proxy/pkg152387/stream
+#EXTINF:-1,🌍 [DE] NDR2
+http://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [AT] radio 88.6
+http://radio886.at/streams/radio_88.6/mp3
+#EXTINF:-1,🌍 [MX] +La Fogonera (Matehuala) - Online - www.radiolafogonera.com - Matehuala, San Luis Potosí
+https://fogonera.b-cdn.net/stream
+#EXTINF:-1,🌍 [GB] The English 909 Radio
+https://www.radioking.com/play/the-english-909
+#EXTINF:-1,🌍 [IN] Filmy Mirchi
+https://stream-142.zeno.fm/6n6ewddtad0uv?zs=cKmM_ShzRUaR2AGnxhugOg
+#EXTINF:-1,🌍 [US] 181.FM - Christmas Mix
+https://listen.181fm.com/181-xmix_128k.mp3
+#EXTINF:-1,🌍 [TN] Ambiance FM
+https://stream.zeno.fm/0rehsamc9xxtv
+#EXTINF:-1,🌍 [PL] Radio Gdańsk
+https://stream.task.gda.pl:8443/rg1
+#EXTINF:-1,🌍 [ES] Radio Sierra Norte COPE
+https://sonic.mediatelekom.net/8096/stream
+#EXTINF:-1,🌍 [RU] DFM - Vocal Trance
+https://dfm-trance.hostingradio.ru/trance96.aacp
+#EXTINF:-1,🌍 [RU] DFM Russian Gold
+https://dfm-russiangold.hostingradio.ru/russiangold96.aacp
+#EXTINF:-1,🌍 [DE] 90s90s - Eurodance
+https://regiocast.streamabc.net/regc-90s90seurodance7558633-mp3-192-3419489?sABC=6o29q9rs%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.90f90f.qr&aw_0_1st.playerid=streams.90s90s.de&amsparams=playerid:streams.90s90s.de;skey:1797904879
+#EXTINF:-1,🌍 [CU] MIXIA FM Latinoamérica (MP3)
+https://www.mixiafm.com/_api/radio/mp3?ed=cu
+#EXTINF:-1,🌍 [XK] KLAN Kosova FM
+http://s4.radio.co/sd1d1904dc/listen
+#EXTINF:-1,🌍 [ID] PT. Radio Elshinta
+https://stream-ssl.arenastreaming.com:8000/jakarta
+#EXTINF:-1,🌍 [PK] SOUTUL QURAN PBC FM 93.4 ISLAMABAD
+https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+#EXTINF:-1,🌍 [PL] Meloradio Tarnobrzeg
+https://ml.cdn.eurozet.pl/mel-trb.mp3
+#EXTINF:-1,🌍 [RU] Старое радио - Old Radio 64
+http://195.91.237.50:8000/ices64
+#EXTINF:-1,🌍 [IN] Free FM Top 100 India
+https://stream.zeno.fm/a5h7vfret68uv
+#EXTINF:-1,🌍 [TR] FENOMEN KARISIK
+https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
+#EXTINF:-1,🌍 [ID] Suara Soneta
+https://a2.siar.us//listen//suarasoneta//radio.mp3
+#EXTINF:-1,🌍 [HK] 香港新城电台财经台
+https://1716664847.rsc.cdn77.org/1716664847/tracks-a1/mono.ts.m3u8
+#EXTINF:-1,🌍 [EC] La Nueva Unica
+https://streamingecuador.net:8035/stream
+#EXTINF:-1,🌍 [GR] ERA Deftero Programma
+http://radiostreaming.ert.gr/ert-deftero
+#EXTINF:-1,🌍 [BE] NRJ Belgique
+https://stream.rcs.revma.com/xh00fwuptg0uv
+#EXTINF:-1,🌍 [US] Horror Theatre
+http://ec4.yesstreaming.net:1230/stream
+#EXTINF:-1,🌍 [IT] Virgin Radio Rock '80
+http://icy.unitedradio.it/VirginRock80.mp3
+#EXTINF:-1,🌍 [US] 181.FM - Kickin' Country
+https://listen.181fm.com/181-kickincountry_128k.mp3
+#EXTINF:-1,🌍 [FR] Latina Reggaeton
+http://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3
+#EXTINF:-1,🌍 [PL] RMF MAXXX KIELCE
+http://rs6-krk2.rmfstream.pl/rmf_maxxx_kie
+#EXTINF:-1,🌍 [DE] 98.8 Kiss FM Sextime
+http://stream.kissfm.de/kissfm-sextime/mp3-128/internetradio/
+#EXTINF:-1,🌍 [DE] Rock Antenne Heavy Metal
+https://stream.rockantenne.de/heavy-metal/stream/aacp
+#EXTINF:-1,🌍 [DE] SUNSHINE LIVE - Simulcast
+https://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/
+#EXTINF:-1,🌍 [CA] 730 CKNW
+https://corus.leanstream.co/CKNWAM-MP3?type=.mp3&playertype=dplayer
+#EXTINF:-1,🌍 [PE] Radio Románticas Inolvidables (FMLima)
+https://stream.zeno.fm/6m1ba7yt3vduv
+#EXTINF:-1,🌍 [GR] Athens Radio Trance
+https://cast.streams.ovh:8008/;
+#EXTINF:-1,🌍 [CZ] Rádio Beat (128 AAC)
+https://icecast2.play.cz/beat128aac
+#EXTINF:-1,🌍 [RO] GoldFM
+http://80.86.106.110:8002/
+#EXTINF:-1,🌍 [SA] MBC FM
+https://radio-mbcfm.mbc.net/radio-mbcfm_1.m3u8
+#EXTINF:-1,🌍 [VE] Bella FM 96.9
+https://server6.globalhostla.com:9380/stream
+#EXTINF:-1,🌍 [PL] Radio Italo4you 64kbps
+http://s0.radiohost.pl:8018/Italo4you
+#EXTINF:-1,🌍 [IN] Mixify Hindi Hits
+https://server.mixify.in/listen/new_hits/radio.mp3
+#EXTINF:-1,🌍 [ES] Onda Cero, tu Radio
+https://server10.emitironline.com:8100/;
+#EXTINF:-1,🌍 [NI] Radio Estereo Música
+http://stream.zeno.fm/8mwf6ssgtceuv
+#EXTINF:-1,🌍 [US] 2000 FM - RnB & Hip-Hop
+http://bigrradio.cdnstream1.com/5105_128
+#EXTINF:-1,🌍 [RU] Радио Джаз 89,1FM
+http://jazz.streamr.ru/jazz-128.mp3
+#EXTINF:-1,🌍 [DE] 90s90s House HQ
+https://streams.90s90s.de/house/mp3-192/radiode/
+#EXTINF:-1,🌍 [CN] 晋城交通广播
+https://lhttp.qtfm.cn/live/1189/64k.mp3
+#EXTINF:-1,🌍 [BR] Jovem Pan FM - Belo Horizonte - MG - 99.1 Mhz
+https://8062.brasilstream.com.br/stream?origem=task_site
+#EXTINF:-1,🌍 [PK] Radio Pakistan Lahore
+https://whmsonic.radio.gov.pk:8026/relay?type=http&nocache=9
+#EXTINF:-1,🌍 [PL] PR KIEROWCÓW
+https://stream10.polskieradio.pl/prk/rdk.sdp/playlist.m3u8
+#EXTINF:-1,🌍 Cadena Dial
+http://25633.live.streamtheworld.com/CADENADIAL_SC
+#EXTINF:-1,🌍 [ID] RDI 97.1 FM Jakarta
+http://202.147.199.99:8000/stream
+#EXTINF:-1,🌍 [IT] RAI 2
+https://icestreaming.rai.it/2.mp3
+#EXTINF:-1,🌍 [RO] Radio ZU
+http://zuicast.digitalag.ro:9420/zu
+#EXTINF:-1,🌍 Radio Regenbogen - Musical und Filmhits
+http://streams.regenbogen.de/rr-musical-128-mp3
+#EXTINF:-1,🌍 [FR] Jazz Radio Blues
+http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
+#EXTINF:-1,🌍 [BG] BNR Horizont
+https://play.global.audio/testb.aac?dist=RADIOPLAY
+#EXTINF:-1,🌍 [GB] LBC News
+https://media-ssl.musicradio.com/LBCNewsUK
+#EXTINF:-1,🌍 [CO] Radioacktiva (Bogotá) - 97.9 FM - HJJK - PRISA Radio - Bogotá, Colombia
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ACTIVAAAC.aac
+#EXTINF:-1,🌍 [HU] Jazzy
+https://radio.musorok.org/listen/jazzy/jazzy.mp3
+#EXTINF:-1,🌍 [EG] Nogoum FM Mix
+https://stream.zeno.fm/0ms1g2tgr18uv
+#EXTINF:-1,🌍 [IT] One Dance
+http://ice10.fluidstream.net/rn1_2.mp3
+#EXTINF:-1,🌍 [RU] Серебряный дождь
+http://213.59.4.27:8000/silver128.mp3
+#EXTINF:-1,🌍 [TR] Radyo Odtu Easy
+https://stream3.radyoodtu.com.tr:8000/easy
+#EXTINF:-1,🌍 [MA] Medina FM (128 kbps)
+https://medinafm.ice.infomaniak.ch/medinafm-128.mp3
+#EXTINF:-1,🌍 [PT] Antena 1 (Portugal)
+http://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8
+#EXTINF:-1,🌍 [GB] Naim Classical
+http://mscp3.live-streams.nl:8250/class-high.aac
+#EXTINF:-1,🌍 [CH] 1.FM - Magic 80 Radio
+http://strm112.1.fm/magic80_mobile_mp3
+#EXTINF:-1,🌍 [NL] Radio Stad Den Haag
+https://stream.radiostaddenhaag.com/stream/1/;
+#EXTINF:-1,🌍 [HR] HRT HR 2
+https://playerservices.streamtheworld.com/api/livestream-redirect/PROGRAM2.mp3
+#EXTINF:-1,🌍 [ES] LOVE RADIO - LOVE.radio
+https://loveradio.streamingmedia.it/espana
+#EXTINF:-1,🌍 [CU] CVCradio-online
+https://stream.zeno.fm/2ajykhn6m8hvv
+#EXTINF:-1,🌍 [TR] RadioTEDU Jazz FLAC
+https://stream.radiotedu.com/cazz-flac
+#EXTINF:-1,🌍 [DE] NDR 2 - Niedersachsen (mp3)
+https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [RU] Anima Amoris [Trance]
+https://amoris.sknt.ru/trance
+#EXTINF:-1,🌍 [CA] CBC Radio 1 Toronto 99.1 FM
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/adaptive_128/chunklist_ao.m3u8
+#EXTINF:-1,🌍 [VE] Caracas. Salsa Romántica...
+https://stream.zeno.fm/ftly191pojttv
+#EXTINF:-1,🌍 [ZA] East Coast Gold
+https://live.ecr.co.za/ecrgoldhigh.mp3
+#EXTINF:-1,🌍 [PH] Bombo Radyo Laoag
+https://stream.zenolive.com/gzvmgtp78heuv
+#EXTINF:-1,🌍 [UG] Bukedde FM
+https://stream.hydeinnovations.com:2020/stream/bukeddefm/stream
+#EXTINF:-1,🌍 [HR] Happy FM Party
+http://c5.hostingcentar.com:8390/stream?4606
+#EXTINF:-1,🌍 [AE] Exclusively Elvis Presley
+http://streaming.exclusive.radio/er/elvispresley/icecast.audio
+#EXTINF:-1,🌍 [RO] Stil România -Radio Stil Manele
+https://mp3.radiostill.ro:8888/stream
+#EXTINF:-1,🌍 [PH] Bombo Radyo Butuan
+http://stream.zenolive.com/4xptk2enz9duv
+#EXTINF:-1,🌍 [DE] Weihnachten mit ANTENNE BAYERN
+https://stream.antenne.de/weihnachts-hits/stream/aacp
+#EXTINF:-1,🌍 [SV] FM Globo 93.3
+http://158.69.219.162:8026/stream
+#EXTINF:-1,🌍 [AE] Exclusively - Bob Marley Hits
+https://streaming.exclusive.radio/er/bobmarleyhits/icecast.audio
+#EXTINF:-1,🌍 [ZA] Classic FM 1027
+http://edge.iono.fm/xice/49_medium.aac?p=embed
+#EXTINF:-1,🌍 [FR] Chante France Nouveautés
+http://stream.chantefrance.com/cf-nouveautes.aac
+#EXTINF:-1,🌍 [BR] Rádio Bandeirantes 90.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC
+#EXTINF:-1,🌍 [IN] evergreen-tamil-radio
+https://stream.zeno.fm/2fhh49f3zf8uv
+#EXTINF:-1,🌍 [GH] Adom Fm
+https://mmg.streamguys1.com/AdomFM-mp3?key=9099965b0e49394af3be11b42a71f0faa90378311d2d85f5983495217e350f0a4636df5ecf5ea3f63e53cb9026d89102&awparams=playerid%3ASGplayer%3B&amsparams=playerid%3ASGplayer%3Bskey%3A1609841442537%3B&aw_0_req.gdpr=true&us_privacy=1YNN
+#EXTINF:-1,🌍 [DE] Sunshine Trance
+https://sunsl.streamabc.net/sunsl-trance-mp3-192-6936250?sABC=67s589q6%230%234313or3p195706q13n90589o7061s597%23fgernz.fhafuvar-yvir.qr&aw_0_1st.playerid=stream.sunshine-live.de&amsparams=playerid:stream.sunshine-live.de;skey:1744144854
+#EXTINF:-1,🌍 [US] SmoothJazz.com 128k mp3
+https://smoothjazz.cdnstream1.com/2585_128.mp3
+#EXTINF:-1,🌍 [ID] Mettaswara Dangdut
+https://mettaswara.com:8700/d4d
+#EXTINF:-1,🌍 [ZA] Amapiano FM
+https://stream.zeno.fm/xs6zeac1ts8uv
+#EXTINF:-1,🌍 [TN] ستة شوال
+https://qurango.net/radio/SixDaysOfShawwal
+#EXTINF:-1,🌍 [BD] AL-QURAN BANGLA
+http://66.45.232.131:9994/;stream/1/;
+#EXTINF:-1,🌍 [PK] Hum FM 106.2
+https://server.mediacast4u.stream/8002/stream
+#EXTINF:-1,🌍 [FR] Rock&Folk Radio
+https://rockfolk.ice.infomaniak.ch/rockfolk.mp3?t=1641651522250
+#EXTINF:-1,🌍 [AE] Tinder radio bollywood
+https://2.mystreaming.net/uber/bollywoodmix/icecast.audio
+#EXTINF:-1,🌍 [BD] AL-QURAN BANGLA
+http://66.45.232.131:9994/
+#EXTINF:-1,🌍 [AU] 2MFM
+https://live.2mfm.org.au/
+#EXTINF:-1,🌍 [TG] Ahouevi Info
+https://listen.radioking.com/radio/264403/stream/309580
+#EXTINF:-1,🌍 [DE] Hit Radio FFH
+http://mp3.ffh.de/radioffh/hqlivestream.mp3
+#EXTINF:-1,🌍 [CO] 6.90 RADIO ROMANTICAS
+https://stream.zeno.fm/wdg5vb9hwy8uv
+#EXTINF:-1,🌍 Hirschmilch Radio Psytrance
+http://hirschmilch.de:7000/psytrance.aac
+#EXTINF:-1,🌍 [US] Radio Paradise Mellow Mix FLAC+meta
+http://stream.radioparadise.com/mellow-flacm
+#EXTINF:-1,🌍 [UA] Radio ROKS New Rock
+http://online.radioroks.ua/RadioROKS_NewRock_HD
+#EXTINF:-1,🌍 [DE] Sunshine Live - Die 90er
+http://stream.sunshine-live.de/90er/mp3-192/stream.sunshine-live.de
+#EXTINF:-1,🌍 [RU] Вести ФМ
+https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_64kbps
+#EXTINF:-1,🌍 [EG] Arab Mix 256
+https://stream.zeno.fm/wvqgc9kb1d0uv
+#EXTINF:-1,🌍 [HU] Luxfunk Blackmix
+https://luxfunkbroadcast.com/proxy/luxfunkblackmix/stream
+#EXTINF:-1,🌍 [BR] Massa FM 101,1 (Ponta Grossa - PR)
+https://live.virtualcast.com.br/massapontagrossa
+#EXTINF:-1,🌍 [DE] __TRANCE__ by rautemusik (rm.fm)
+https://trance-high.rautemusik.fm/?ref=radiobrowser
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Saud Al-Shuraim سعود الشريم
+https://radio.mp3islam.com/listen/alshuraim/radio.mp3
+#EXTINF:-1,🌍 [UY] Boliche Radio
+https://streaming1.locucionar.com/proxy/bolicheradio?mp=/stream
+#EXTINF:-1,🌍 [CL] Radio Victoria FM
+https://sonic.portalfoxmix.cl/8146/stream
+#EXTINF:-1,🌍 [BB] Slam 101.1
+http://usa4.fastcast4u.com:5006/stream
+#EXTINF:-1,🌍 [DO] Top Balada Radio
+https://radio.dominiserver.com/proxy/topbaladaradio?mp=/stream
+#EXTINF:-1,🌍 [CH] 1.FM - BOM Psytrance Radio
+http://strm112.1.fm/psytrance_mobile_mp3
+#EXTINF:-1,🌍 naxi radio - house
+http://naxidigital-house128.streaming.rs:8000/;stream.nsv
+#EXTINF:-1,🌍 [EG] Radio Sotak
+https://radio.radiosotak.com/sotak_128
+#EXTINF:-1,🌍 [HU] Magic Disco Radio
+http://188.165.11.30:4420/live.mp3
+#EXTINF:-1,🌍 [RU] -=- Relax-FM -=-
+http://ic4.101.ru:8000/stream/air/aac/64/200
+#EXTINF:-1,🌍 [DE] Radio21 Osnabrück
+https://streams.radio21.de/osnabrueck/mp3-192/web
+#EXTINF:-1,🌍 [CL] 100.9 Play FM
+https://mdstrm.com/audio/5c8d6406f98fbf269f57c82c/icecast.audio
+#EXTINF:-1,🌍 [UA] Kiss FM Digital SD
+https://online.kissfm.ua/KissFM_Digital
+#EXTINF:-1,🌍 [GR] Stone Radio
+http://eu4.fastcast4u.com:5248/;stream.mp3
+#EXTINF:-1,🌍 [ES] Cadena SER - Radio Vigo
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3
+#EXTINF:-1,🌍 [BR] Radio Jovem Pan 99.1 FM Belo Horizonte
+https://8062.brasilstream.com.br//stream?origem=jovem_pan_site
+#EXTINF:-1,🌍 [US] Hip Hop Muzic Hub
+https://c11.radioboss.fm:8187/stream
+#EXTINF:-1,🌍 [US] Z 92 (Miami) - 92.3 FM - WCMQ-FM - Spanish Broadcasting System - Miami, Florida
+https://liveaudio.lamusica.com/MIA_WCMQ_icy
+#EXTINF:-1,🌍 [NL] Feel Good Radio 107.6 FM
+http://live.feelgoodradio.eu:8344/stream
+#EXTINF:-1,🌍 [DE] RauteMusik Club 48kbs acc
+http://club-aacp.rautemusik.fm/?upd-meta&upd-scheme=http&_art=dD0xNzk3ODU1NjYwJmQ9NjA4ZGZkNTg4OGU3NmU5ZWVkOGY
+#EXTINF:-1,🌍 [TH] Isan FM 98
+http://radio11.plathong.net:8900/stream.mp3
+#EXTINF:-1,🌍 [IT] Simply Radio
+http://onair15.xdevel.com:8490/stream
+#EXTINF:-1,🌍 [EG] tabeb radio| راديو طبيب
+https://stream.zeno.fm/z6exeh5qc0hvv
+#EXTINF:-1,🌍 [RO] Radio Flo Manele
+https://live.radioflomanele.ro/8084/stream
+#EXTINF:-1,🌍 [MY] Sinar FM
+https://n08a-eu.rcs.revma.com/azatk0tbv4uvv/8_1ksmof3jo7vso02/playlist.m3u8
+#EXTINF:-1,🌍 [ES] Adagio Radio HD
+https://stream.tunerplay.com/radio/8010/adagioradioHD.mp3
+#EXTINF:-1,🌍 [EC] Radio Alegria
+https://rr5100.globalhost1.com:8156/stream
+#EXTINF:-1,🌍 [DE] Arabella 70er
+http://live.stream.radioarabella.de/radioarabella-70er/stream/mp3?aggregator=aramuc
+#EXTINF:-1,🌍 [ES] Cadena Ser + Madrid
+https://playerservices.streamtheworld.com/api/livestream-redirect/SER_MAS_MADRID.mp3
+#EXTINF:-1,🌍 [CO] Radio Ipiales Caracol (HJJJ, 1400 kHz AM)
+http://radiolatina.info:9456/;stream.nsv
+#EXTINF:-1,🌍 [FR] France Musique
+http://icecast.radiofrance.fr/francemusique-hifi.aac
+#EXTINF:-1,🌍 [TN] الشيخ صلاح بو خاطر
+https://qurango.net/radio/slaah_bukhatir
+#EXTINF:-1,🌍 [IQ] Ankawa
+http://178.32.146.187/proxy/radioankawa?mp=/1/
+#EXTINF:-1,🌍 [HU] COOLFM Trance / Elektro
+https://mediagw.e-tiger.net/stream/zc14
+#EXTINF:-1,🌍 [AR] Radio Boing 97.3 Rosario
+https://streaming.redboing.com/radio/8000/radio.aac
+#EXTINF:-1,🌍 [PL] TOK FM
+http://radiostream.pl/tuba10-1.aac
+#EXTINF:-1,🌍 [US] Jazz24
+https://knkx-live-a.edge.audiocdn.com/6285_256k
+#EXTINF:-1,🌍 [VE] Remix Music Radio Web
+https://stream.zeno.fm/s4vcagrndg8uv?1730221729450
+#EXTINF:-1,🌍 [IT] Radio Kiss Kiss Hits
+http://ice08.fluidstream.net/kk_hits.aac
+#EXTINF:-1,🌍 [CA] Radio Canada Ici Première - Montréal, QC
+https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/master.m3u8
+#EXTINF:-1,🌍 [UA] Єдині новини
+https://online-news.radioplayer.ua/RadioNews
+#EXTINF:-1,🌍 [DE] 9090s Hits
+https://regiocast.streamabc.net/regc-90s90spop4760822-mp3-192-9403761
+#EXTINF:-1,🌍 [US] fox news
+https://ad-hls.tunein.com/v1/master/30ead7055f8b8e1f2f04add745f139b184df6925/production/v3/newsfree/foxfree/master.m3u8
+#EXTINF:-1,🌍 [GR] Play Radio
+https://n12.radiojar.com/0zs50dbr274tv?rj-ttl=5&rj-tok=AAABhP2aZowAREeJDqq73dSjNA
+#EXTINF:-1,🌍 [FR] RFM 100% Français
+https://wr.lmn.fm/rfm-wr11.aac
+#EXTINF:-1,🌍 [GB] KAOS Sound  - Pink Floyd Radio
+https://s3.myradiostream.com/:59506/stream/1/
+#EXTINF:-1,🌍 [ES] Remember the music FM 96.6
+https://eu1.lhdserver.es:9041/stream
+#EXTINF:-1,🌍 [CH] my105 - The Battle
+http://stream01.my105.ch/my105thebattle.mp3
+#EXTINF:-1,🌍 [US] 181.FM - Jammin 181
+https://listen.181fm.com/181-jammin_128k.mp3
+#EXTINF:-1,🌍 [TH] Thai PBS TV
+http://thaipbs-live.cdn.byteark.com/live-en/playlist_720p/index.m3u8
+#EXTINF:-1,🌍 [US] .977 The Mix
+http://24293.live.streamtheworld.com/977_MIX_SC
+#EXTINF:-1,🌍 [PL] RMF Chillout
+http://31.192.216.8/CHILLOUT
+#EXTINF:-1,🌍 [IT] Radio Sei
+https://icecast.ithost.it/radiosei.ogg
+#EXTINF:-1,🌍 [IR] enationFM
+http://dal4.ir.enationfm.stream:8308/;
+#EXTINF:-1,🌍 [DE] Radio Gong Old School
+https://gong.info/oldschoolmp3
+#EXTINF:-1,🌍 [EC] la chismosa
+https://sp.dattavolt.com/8052/stream
+#EXTINF:-1,🌍 [IT] RTL 102.5
+https://streamingv2.shoutcast.com/rtl-1025
+#EXTINF:-1,🌍 [CO] El Sol (Medellín) 107.9 FM
+https://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/632c9d30aa9ace684913b853
+#EXTINF:-1,🌍 [CU] Radio Rebelde 1180 AM
+https://securestreams7.autopo.st/?uri=https://icecast.teveo.cu/kHKL7tWd
+#EXTINF:-1,🌍 [DE] Klassik Radio Bach
+https://stream.klassikradio.de/purebach/aac-64/radiode/
+#EXTINF:-1,🌍 [PE] Radio Onda Cero
+https://mdstrm.com/audio/5fada54116646e098d97e6a5/icecast.audio
+#EXTINF:-1,🌍 [FR] PulsRadio Club
+https://icecast.pulsradio.com/mxHD.mp3
+#EXTINF:-1,🌍 [FR] PulsRadio Lounge
+https://icecast.pulsradio.com/relaxHD.mp3
+#EXTINF:-1,🌍 [UA] Радіо Промінь / Radio Promin
+http://radio.ukr.radio:8000/ur2-mp3
+#EXTINF:-1,🌍 [EG] 87.8	Mix FM
+https://stream-29.zeno.fm/na3vpvn10qruv
+#EXTINF:-1,🌍 [PL] 357
+https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Rockantenne
+http://mp3channels.webradio.antenne.de/rockantenne
+#EXTINF:-1,🌍 [UA] Радіо Сільпо
+https://stream.radio.silpo.ua/silpo
+#EXTINF:-1,🌍 [PS] Sawt El Ghad - Tarab
+https://sawtelghad.org:7007/;
+#EXTINF:-1,🌍 [MA] Tarab Radio
+https://stream.zeno.fm/fy8achbq97zuv
+#EXTINF:-1,🌍 [CH] 1.FM - Ibiza Chill Tropical
+http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
+#EXTINF:-1,🌍 [BO] Radio Pueblo
+https://stream.zeno.fm/dinhdjwdjeltv
+#EXTINF:-1,🌍 [BD] Rajshahi FM
+https://stream.zeno.fm/nxfshdayjrdvv
+#EXTINF:-1,🌍 [DE] laut.fm Psytrancelicious
+http://stream.laut.fm/psytrancelicious
+#EXTINF:-1,🌍 [CZ] Frekvence 1
+http://ice.actve.net/fm-frekvence1-aac
+#EXTINF:-1,🌍 [UA] Закарпаття FM
+http://195.234.148.51:8000/;
+#EXTINF:-1,🌍 [DE] Weihnachtsmusik.fm Best of Weihnachtshits
+http://streams.weihnachtsmusik.fm/hits/mp3-192/streams.weihnachtsmusik.fm/
+#EXTINF:-1,🌍 [GR] ΣΚΑΪ 100.3
+https://skai.live24.gr/skai1003
+#EXTINF:-1,🌍 [IT] NATURE RADIO SLEEP
+https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
+#EXTINF:-1,🌍 [TN] في ضلال السيرة النبوية
+https://qurango.net/radio/fi_zilal_alsiyra
+#EXTINF:-1,🌍 [NZ] RNZ National MP3
+http://radionz-ice.streamguys.com/national.mp3
+#EXTINF:-1,🌍 [MA] Marrakech Plus
+https://cast5.my-control-panel.com/proxy/marrakec/stream
+#EXTINF:-1,🌍 [CL] Rock and Pop
+http://26503.live.streamtheworld.com/ROCK_AND_POPAAC_SC
+#EXTINF:-1,🌍 [QA] Al Jazeera Arabic
+https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
+#EXTINF:-1,🌍 [TR] Radio Ava Turkiye
+http://play.markaradyo.com:8002/stream
+#EXTINF:-1,🌍 [SA] AlifAlif FM
+https://alifalifjobs.com/radio/8000/AlifAlifLive.mp3
+#EXTINF:-1,🌍 [GB] BBC 6 Music
+http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/ak/bbc_6music.m3u8
+#EXTINF:-1,🌍 [CU] Antenna Web Havana
+https://cuba.radioantennaweb.com/havana
+#EXTINF:-1,🌍 [AE] World music radio bollywood
+http://streaming.exclusive.radio/er/bollywood/icecast.audio
+#EXTINF:-1,🌍 [IQ] Dengi Kurdsat
+http://uk3.internet-radio.com:8011/listen.pls&title=Dengi%20Kurdsat&website=http://www.shoutcast.com
+#EXTINF:-1,🌍 [ES] Elixir FM
+https://radio.grupoelixir.es:9009/stream
+#EXTINF:-1,🌍 [DZ] Constantine قسنطينة
+https://webradio3.tda.dz:8001/Constantine_64K.mp3
+#EXTINF:-1,🌍 [GB] Monocle Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/MONOCLE_24.mp3
+#EXTINF:-1,🌍 [NG] Wazobia FM: Lagos
+https://wazobiafmlagos951-atunwadigital.streamguys1.com/wazobiafmlagos951
+#EXTINF:-1,🌍 [DZ] Coran القرآن الكريم
+https://webradio1.tda.dz:8001/Coran_64K.mp3
+#EXTINF:-1,🌍 [FR] WRP News
+http://wrp.stream.dicast.fr:8000/wrp-128.mp3
+#EXTINF:-1,🌍 [CL] Sonar 105.3 FM
+https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio?property=radiobox
+#EXTINF:-1,🌍 [GR] Psyndora Chillout
+http://cast.magicstreams.gr:9125/stream
+#EXTINF:-1,🌍 [FR] RTL2
+http://icecast.rtl2.fr/rtl2-1-44-128?listen=webCwsBCggNCQgLDQUGBAcGBg
+#EXTINF:-1,🌍 [DE] Bremen Vier Hip-Hop-Channel
+https://icecast.radiobremen.de/rb/webchannel8/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [TH] ลูกทุ่งเน็ตเวิร์ค
+http://media.login.in.th:8200/;stream.mp3
+#EXTINF:-1,🌍 [LT] Power LT
+http://cast1.my-control-panel.com:8527/;
+#EXTINF:-1,🌍 [ES] Cope Sevilla
+http://wecast08-o-cloud.flumotion.com/copesedes/sevilla.mp3
+#EXTINF:-1,🌍 [DE] Country 108
+http://tuner.country108.com/;
+#EXTINF:-1,🌍 [RO] Valoare Radio -Manele Vechi
+https://ssl.omegahost.ro/8000/stream
+#EXTINF:-1,🌍 [IN] Radio Hotstar
+https://leo.streamerr.co/8004/stream
+#EXTINF:-1,🌍 [NG] Magic FM
+https://radio.ifastekpanel.com:1565/stream
+#EXTINF:-1,🌍 [CA] Z103.5 Toronto
+https://hil-streamb1-ais-relay1.streamb.live/SB00222/playlist.m3u8?listeningSessionID=6853f111005cc1ce_40625769_PB3oUJ69_aGlsLXN0cmVhbWIxLWFpcy1yZWxheTEuc3RyZWFtYi5saXZlOjgwMDA!_000000fr4xn&downloadSessionID=0
+#EXTINF:-1,🌍 [AW] Fresh FM 1043
+http://www.coolaruba.com:8006/stream/;
+#EXTINF:-1,🌍 [US] K96 Country
+https://live.amperwave.net/manifest/elyrialorrain-wkfmfmaac-ibc1
+#EXTINF:-1,🌍 [TR] TRT Radyo 1
+https://trt.radyotvonline.net/trt1
+#EXTINF:-1,🌍 [DE] Radio Gütersloh
+https://radioguetersloh-live.cast.addradio.de/radioguetersloh/live/mp3/high
+#EXTINF:-1,🌍 [DE] # PartyHits - Dein Musikmix aus Ballermann, Apres Ski, Wiesn, Karneval, Silvesterparty, TOP 100 Party, Malle, Nonstop, DJ LIVE, Abriss, Feier, Bass, Feiermusik, Partymusik, Apres ski Party, Fussball Hits
+https://partyhits-high.rautemusik.fm/?ref=radio-browser-ph2
+#EXTINF:-1,🌍 [EG] On Sport FM
+https://carina.streamerr.co:2020/stream/OnSportFM
+#EXTINF:-1,🌍 [BY] Radio Monte Carlo Lounge
+https://strw3.openstream.co/344?aw_0_1st.collectionid%3D7411%26stationId%3D7411%26publisherId%3D164%26k%3D1769798199
+#EXTINF:-1,🌍 [RO] Pro FM -stația Cluj Napoca 99,8 FM
+https://radioendirect.net/stream/125928
+#EXTINF:-1,🌍 [CO] Radio Caracol FM (Bogotá)
+https://playerservices.streamtheworld.com/api/livestream-redirect/CARACOL_RADIO_SC
+#EXTINF:-1,🌍 [MY] SkyChatzFM
+http://java.skychatz.org:8080/;stream/1
+#EXTINF:-1,🌍 [SI] Radio Capris ITALIA
+http://stream02.exit.si:8000/ITA?
+#EXTINF:-1,🌍 [FR] Metal Invasion Radio
+https://radio.metal-invasion.fr/radio/8000/stream96
+#EXTINF:-1,🌍 NTS Radio Channel 1
+https://stream-relay-geo.ntslive.net/stream
+#EXTINF:-1,🌍 [EC] Ondas del Volante
+https://dattavolt.com/8168/stream
+#EXTINF:-1,🌍 [RO] Radio Cafe RO
+http://live.radiocafe.ro:8048/live.aac
+#EXTINF:-1,🌍 [RO] Radio Noise Romania
+https://live.radionoise.ro:9100/stream
+#EXTINF:-1,🌍 [PT] ORBITAL
+http://centova.radios.pt:8401/;listen.pls
+#EXTINF:-1,🌍 [US] 98.1 KBEAR
+http://desertmountainbroadcasting.streamguys1.com/KYYA
+#EXTINF:-1,🌍 [GB] 24-7 Psychedelic Rock
+http://antares.dribbcast.com:4289/stream
+#EXTINF:-1,🌍 [AU] KOOOL Digital
+http://streamserver.koooldigital.net:8001/koool
+#EXTINF:-1,🌍 [CH] Spoon Radio
+http://spoonradio.ice.infomaniak.ch/spoonradio-hd.mp3
+#EXTINF:-1,🌍 [RO] Glasul Nordului 2 (Jurnal FM) -Hudești
+https://ssl.radios.show/8008/;
+#EXTINF:-1,🌍 [GR] 1st Greek Jazz FLAC Radio AAC+
+https://stream.newageradio.gr/listen/jazz/radio.aac
+#EXTINF:-1,🌍 [IN] NAMASTE DJ
+http://harmanbeats.duckdns.org:25408/lounge
+#EXTINF:-1,🌍 [CH] RadioFr. Fribourg
+http://radiofribourg.ice.infomaniak.ch/radiofribourg-high.mp3
+#EXTINF:-1,🌍 [FR] france info (lofi)
+http://direct.franceinfo.fr/live/franceinfo-lofi.mp3
+#EXTINF:-1,🌍 [PL] ESKA DO PRACY
+http://ic1.smcdn.pl/6140-1.mp3
+#EXTINF:-1,🌍 [FR] Radio Orient
+https://stream.rcs.revma.com/7hnrkawf4p8uv.mp3
+#EXTINF:-1,🌍 [GB] 2day mix radio
+https://2day.2daymixradio.org:8000/radio.mp3
+#EXTINF:-1,🌍 [ID] Sindo Trijaya 104.6 FM Jakarta
+http://202.147.199.101:8000/;stream.nsv
+#EXTINF:-1,🌍 [NG] Domi Radio
+http://radio.shoutcastmedia.net:8302/
+#EXTINF:-1,🌍 [DE] Radio Bob! Livestream Hessen
+http://regiocast.streamabc.net/regc-boblivehessen-mp3-192-4115873?sABC=6o29s3r8%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.enqvbobo.qr&aw_0_1st.playerid=streams.radiobob.de&amsparams=playerid:streams.radiobob.de;skey:1797911528
+#EXTINF:-1,🌍 [GB] Naim Radio [320k aac]
+http://mscp3.live-streams.nl:8360/high.aac
+#EXTINF:-1,🌍 [IN] latamangeshkarradio
+https://stream.zeno.fm/87xam8pf7tzuv
+#EXTINF:-1,🌍 [GB] Heart Xmas
+http://icecast.thisisdax.com/HeartXmasMP3
+#EXTINF:-1,🌍 [MD] Muz FM Moldova
+https://live.muzfm.md/muzfm
+#EXTINF:-1,🌍 [RU] Радонеж
+http://icecast.radonezh.cdnvideo.ru:8000/rad
+#EXTINF:-1,🌍 [RS] Naxi Radio
+http://naxi128.streaming.rs:9150/
+#EXTINF:-1,🌍 [US] 181.FM - Classical Jazz
+http://listen.181fm.com/181-classicaljazz_128k.mp3
+#EXTINF:-1,🌍 [CO] Tropicana (Medellín) 98.9 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/TR_MEDELLINAAC.aac
+#EXTINF:-1,🌍 [RO] Radio Noise HipHip
+https://hiphoplive.radionoise.ro:9110/stream
+#EXTINF:-1,🌍 [NL] Radio 10 60's & 70's Hits
+http://22543.live.streamtheworld.com/TLPSTR18_SC
+#EXTINF:-1,🌍 [IN] Radio Badal
+http://stream.zenolive.com/nhrtcxg09u8uv
+#EXTINF:-1,🌍 [AT] Arabella wien
+https://frontend.streams.arabella.at/arabella-wien?aggregator=arabella-playlistfile
+#EXTINF:-1,🌍 [IT] rete radio azzurra
+https://reteradioazzurra.radioca.st/stream
+#EXTINF:-1,🌍 [ES] Europa FM
+https://one.cloudstreaming.eu/proxy/europa/stream
+#EXTINF:-1,🌍 [HN] La Top 107.7
+https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
+#EXTINF:-1,🌍 [SN] Radio Oxy Jeunes 103.4 Pikine
+http://s9.voscast.com:7994/;stream.nsv
+#EXTINF:-1,🌍 [RS] Radio S1
+http://edge-rs-01.maksnet.tv/asmedia/radios/chunklist_w2049618642.m3u8
+#EXTINF:-1,🌍 [IE] Sunshine 106.8
+https://live-bauerie.sharp-stream.com/SUN?_=808250
+#EXTINF:-1,🌍 98.8 Kiss FM Dance Elektro & House
+http://stream.kissfm.de/kissfm-dance/mp3-128
+#EXTINF:-1,🌍 [RU] Радио JAZZ 89.1 256kbps
+https://nashe1.hostingradio.ru/jazz-256
+#EXTINF:-1,🌍 [ES] Catalunya Ràdio
+https://directes-radio-int.3catdirectes.cat/live-content/catalunya-radio-hls/bitrate_1.m3u8
+#EXTINF:-1,🌍 [DE] NDR 1 Welle Nord
+http://icecast.ndr.de/ndr/ndr1wellenord/kiel/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [CH] Swiss Pop
+http://stream.srg-ssr.ch/srgssr/rsp/aac/96
+#EXTINF:-1,🌍 [CA] AI Metal Radio
+https://radio.aimetalradio.com/stream.mp3?src=radiobrowser
+#EXTINF:-1,🌍 [US] Frisky Classics
+https://stream.classics.friskyradio.com/classics_mp3_high
+#EXTINF:-1,🌍 [PE] RadioMix AQP (Dj Ethamx)
+https://stream-174.zeno.fm/qa5aurigvoivv
+#EXTINF:-1,🌍 [FR] LCI
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/lci/live.livx/playlist.m3u8?audioId=1
+#EXTINF:-1,🌍 [CZ] Rádio Koleda
+https://ice3.radia.cz/koleda_64.aac
+#EXTINF:-1,🌍 [GB] UK Roots FM 2024 03
+http://138.201.198.218:8043/;
+#EXTINF:-1,🌍 [DE] Melodic House & Techno @ Technolovers.FM (Chillout, Beach, Festival, Sundowner, Relax, Ibiza, Sea, Ocean Music, Beachclub, Cocktailbar, 2024, 2025, 2026 Future Rave 126, 128, 124 Beats per Minute , BPM)
+https://stream.technolovers.fm/melodic-house-techno?ref=radiobrowser-2
+#EXTINF:-1,🌍 [GB] Gold Radio London
+https://media-ssl.musicradio.com/Gold
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Maher Al Mueaqly - ماهر المعيقلي
+https://radio.mp3islam.com/listen/maher/radio.mp3
+#EXTINF:-1,🌍 [PL] Toksyna FM PsyTrance
+http://s01.toksyna.fm:8030/
+#EXTINF:-1,🌍 [BO] Radio Fides La Paz
+https://usa13.fastcast4u.com/proxy/fideslapaz?mp=/1
+#EXTINF:-1,🌍 [NL] SLAM! WKNDMX
+http://streaming.slam.nl/web11_aac
+#EXTINF:-1,🌍 [US] Cool Jazz Florida
+http://162.244.80.20:6948/
+#EXTINF:-1,🌍 [CO] Olímpica Stéreo 104.5 Cali
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_CALI.mp3
+#EXTINF:-1,🌍 [DE] Ella Radio - Christmas Jazz
+https://stream.ella-radio.de/ella-christmas-jazz/mp3-192?ref=radio-browser
+#EXTINF:-1,🌍 [UA] Radio Svoboda (Радіо Свобода)
+https://n04.radiojar.com/hcrb063nn3quv?rj-ttl=5&rj-tok=AAABijO2KqMAvyNNc6ijVnKFQA
+#EXTINF:-1,🌍 [CA] Sportsnet 590 The Fan
+https://rogers-hls.leanstream.co/rogers/tor590.stream/playlist.m3u8
+#EXTINF:-1,🌍 [CA] CHUM TSN 1050 Toronto
+http://26153.live.streamtheworld.com/CHUMAMAAC_SC
+#EXTINF:-1,🌍 [MD] LOVE PRO Dj Radio Chisinau
+http://live.prodjradio.net:8000/;
+#EXTINF:-1,🌍 [DE] Radio Teddy - Livestream
+http://streamtdy.ir-media-tec.com/live/mp3-128/web/play.mp3
+#EXTINF:-1,🌍 [DE] HouseTime.FM
+https://listen.housetime.fm/tunein-aac-hd-pls
+#EXTINF:-1,🌍 [UY] Carve Deportiva
+https://streamingcasazorrilla.innovanexo.com:8000/carvedeportiva.mp3
+#EXTINF:-1,🌍 [AE] Sportify Rock
+https://drive.uber.radio/uber/sportifyrock/icecast.audio
+#EXTINF:-1,🌍 [US] 2000 FM - Country
+http://bigrradio.cdnstream1.com/5103_128
+#EXTINF:-1,🌍 [EC] Radio Canela El Oro 100.7 FM
+https://canelaradio.makrodigital.com/stream/canelaradiomachala
+#EXTINF:-1,🌍 [FR] RCI Martinique
+https://stream.rcs.revma.com/t0abpqyspwzuv
+#EXTINF:-1,🌍 [PE] Bethel Radio
+https://alfa.betheltv.tv/radiobethel/1/icecast.audio
+#EXTINF:-1,🌍 [RO] RADIO ZU ''CHIAR MERGE''
+https://live4ro.antenaplay.ro/radiozu/radiozu-48000.m3u8
+#EXTINF:-1,🌍 [IT] R101 FM
+http://icecast.unitedradio.it/r101
+#EXTINF:-1,🌍 [FR] Hotmix Acoustic Chill
+https://streaming.hotmixradio.com/hotmix-acoustic-en-mp3?provider=radiobrowser
+#EXTINF:-1,🌍 [AR] Radio Mitre
+http://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC_SC
+#EXTINF:-1,🌍 [EC] Radio La Metro Stereo 88.5 FM Quito / 95.7 FM Guayaquil
+https://ddycmnicl95kp.cloudfront.net/live/5atd83cxm3is/master.m3u8
+#EXTINF:-1,🌍 [ES] Loca FM live
+http://s3.we4stream.com:8045/liv
+#EXTINF:-1,🌍 [DE] 1000 Melodien
+http://stream.laut.fm/1000melodien
+#EXTINF:-1,🌍 [IN] Mixify 90's Hits
+https://server.mixify.in/listen/listen/radio.mp3
+#EXTINF:-1,🌍 [CI] Horizonfm CI
+https://sky.doscast.com/proxy/firmin/stream
+#EXTINF:-1,🌍 [ID] Mettaswara Relax
+https://mettaswara.com:8700//metta
+#EXTINF:-1,🌍 [IT] Italy Classical Radio
+http://philae.shoutca.st:8204/;
+#EXTINF:-1,🌍 [DE] Radio 7
+https://radio7.streamabc.net/87-radio7ulm-mp3-192-2930798?sABC=6o29q2n6%230%23nq59s62359o2nr38nsp8150610pq18p9%23jro&aw_0_1st.playerid=web&amsparams=playerid:web;skey:1797903014
+#EXTINF:-1,🌍 [DE] 98.8 Kiss FM
+http://stream.kissfm.de/kissfm/mp3-128/internetradio/
+#EXTINF:-1,🌍 [PE] Radio JHC 107.7 FM
+https://sp.oyotunstream.com:10979/;
+#EXTINF:-1,🌍 [GB] Sonatica Classical Radio
+http://orion.shoutca.st:8742/160
+#EXTINF:-1,🌍 [AE] Exclusively Madonna
+https://streaming.exclusive.radio/er/madonna/icecast.audio
+#EXTINF:-1,🌍 [SN] Bamtaare FM 103.4 Dodel
+https://stream.zeno.fm/n1mugn1am1duv
+#EXTINF:-1,🌍 [TN] Lotfi Slama
+https://azuracast.conceptradio.fr:8000/radio.mp3
+#EXTINF:-1,🌍 [ES] MariskalRock Radio
+https://media.profesionalhosting.com:8047/stream
+#EXTINF:-1,🌍 [SN] Radio Al Fayda
+https://usa5.fastcast4u.com/proxy/lyartech?mp=%2F1
+#EXTINF:-1,🌍 [US] 181.FM - Real Country
+https://listen.181fm.com/181-realcountry_128k.mp3
+#EXTINF:-1,🌍 [GB] BEST SMOOTH JAZZ - UK
+http://64.95.243.43:8002/stream
+#EXTINF:-1,🌍 [ES] Real Betis Radio
+https://comcast01-h-cloud.flumotion.com/betistv/radio1.mp3
+#EXTINF:-1,🌍 [DE] _DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!
+https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio
+#EXTINF:-1,🌍 [CR] Tiquicia Rock
+https://usa19.fastcast4u.com:5860/;?type=http&nocache=1690470873
+#EXTINF:-1,🌍 [RO] Radio Taraf MANELE
+http://asculta.radiotaraf.ro:7100/;
+#EXTINF:-1,🌍 [BG] Радио Хоро
+http://g5.turbohost.eu:8020/stream256
+#EXTINF:-1,🌍 [DZ] Sidi Bel Abbes  سيدي بلعباس
+https://webradio3.tda.dz:8001/SidiBelabes_64K.mp3
+#EXTINF:-1,🌍 [IL] Kan Reshet Bet
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/radio/kan_reshet_bet/live.livx/playlist.m3u8?renditions
+#EXTINF:-1,🌍 [PT] M80 Rádio – Ballads
+https://stream-icy.bauermedia.pt/m80ballads.aac
+#EXTINF:-1,🌍 [FR] Chante France 70's
+https://chantefrance70s.ice.infomaniak.ch/chantefrance70s-128.mp3
+#EXTINF:-1,🌍 [GR] 1055 Rock
+http://radio.1055rock.gr:30000/1055
+#EXTINF:-1,🌍 [HU] Klubrádió - Zebrádió
+https://stream.zebradio.hu:8443/zebradio
+#EXTINF:-1,🌍 [JM] baddajam
+https://dc2.serverse.com/stream/baddajam
+#EXTINF:-1,🌍 [BE] VRT Radio 2
+http://icecast.vrtcdn.be/radio2_relax.aac
+#EXTINF:-1,🌍 [BG] EILO Techno Radio
+https://eilo.org/streamer.php?ch=techno
+#EXTINF:-1,🌍 [IN] Radio BulBul
+https://stream.zeno.fm/1t5ceyhcxbruv
+#EXTINF:-1,🌍 [IT] Radio Zeta
+https://streamingv2.shoutcast.com/radio-zeta_48.aac
+#EXTINF:-1,🌍 [GR] Ellinikos 93.2 FM
+http://orange.live24.gr/orange9320
+#EXTINF:-1,🌍 [FR] Generations Rap U.S
+http://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
+#EXTINF:-1,🌍 [CO] LOS40 Colombia
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_COLOMBIAAAC.aac
+#EXTINF:-1,🌍 [IN] mixify
+https://server.mixify.in/listen/evergreen/radio.mp3
+#EXTINF:-1,🌍 [AT] Radio Rot Weiß Rot
+https://secureonair.krone.at/rwr.aac
+#EXTINF:-1,🌍 [BE] VRT Radio 1
+http://icecast.vrtcdn.be/radio1-high.mp3
+#EXTINF:-1,🌍 [DE] Hitradio antenne 1
+https://konsolelabs.streamabc.net/94-a1stg-mp3-192-7580453
+#EXTINF:-1,🌍 [DE] Chillout Ibiza FM
+https://edge3.peta.live365.net/b05055_128mp3
+#EXTINF:-1,🌍 [RU] Радио Юность
+http://icecast-vgtrk.cdnvideo.ru/unost_mp3_192kbps
+#EXTINF:-1,🌍 [MY] DJ DUGEM
+https://stream.zeno.fm/ooaqxeogpfdvv
+#EXTINF:-1,🌍 [BR] Rádio MGT Sertanejo
+https://cast.mgtradio.net/radio/8000/aac
+#EXTINF:-1,🌍 [AT] Antenne Kärnten
+http://live.antenne.at/ak
+#EXTINF:-1,🌍 [AT] Lounge.FM - 100% Austria
+https://s35.derstream.net/100austria.mp3
+#EXTINF:-1,🌍 [US] Tú 94.9 Miami’s #1 Para Hits de Hoy | WZTU-FM
+https://stream.revma.ihrhls.com/zc577
+#EXTINF:-1,🌍 [EC] Radio Canela Pichincha
+https://canelaradio.makrodigital.com:9280/stream
+#EXTINF:-1,🌍 [IT] Radio Capital
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8
+#EXTINF:-1,🌍 [AE] Exclusively  Michael Jackson
+https://streaming.exclusive.radio/er/michaeljackson/icecast.audio
+#EXTINF:-1,🌍 [US] 181.FM - Awesome 80's
+https://listen.181fm.com/181-awesome80s_128k.mp3
+#EXTINF:-1,🌍 [UA] Радіо Шлягер FM
+https://cast.brg.ua/shanson_main_public_mp3_hq
+#EXTINF:-1,🌍 [NZ] The Sound
+https://digitalstreams.mediaworks.nz/sound_net/playlist.m3u8
+#EXTINF:-1,🌍 [JO] Mazaj FM
+https://mazajfm.ice.infomaniak.ch/mazajfm-192.mp3
+#EXTINF:-1,🌍 [TN] Radio Express FM
+https://expressfm.ice.infomaniak.ch/expressfm-64.mp3
+#EXTINF:-1,🌍 Cherie FM
+https://streaming.nrjaudio.fm/ou2n2epw5hs7
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Oldies but Goldies
+https://stream.oldie-antenne.de/oldie-antenne/stream/mp3
+#EXTINF:-1,🌍 [US] GotRadio 50s
+https://pureplay.cdnstream1.com/6005_128.mp3
+#EXTINF:-1,🌍 [CN] 顺德音乐之声（HLS）
+https://ls-hw.qtfm.cn/live/20500150/64k.m3u8?format=aac
+#EXTINF:-1,🌍 [HR] HRT HR 1 - Prvi program
+http://27823.live.streamtheworld.com/PROGRAM1AAC_SC
+#EXTINF:-1,🌍 [DE] Mausradio
+https://wdr-diemaus-live.icecastssl.wdr.de/wdr/diemaus/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [FR] FIP (hifi.aac)
+https://icecast.radiofrance.fr/fip-hifi.aac
+#EXTINF:-1,🌍 [DE] Radio Bochum - Top 40
+http://rnrw.cast.addradio.de/rnrw-0140/deintop40/high/stream.mp3
+#EXTINF:-1,🌍 [DE] Radio Regenbogen Kuschelrock
+https://stream.regenbogen.de/kuschelrock/mp3-128/radiobrowser
+#EXTINF:-1,🌍 [DE] LKW Freunde
+http://lkwfreunde.stream.laut.fm/lkwfreunde
+#EXTINF:-1,🌍 [GB] BBC Live News (48k)
+http://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio%3d48000.norewind.m3u8
+#EXTINF:-1,🌍 [EC] Radio Sucumbíos 105.3 FM
+http://aler.org:8000/radiosucumbios.mp3
+#EXTINF:-1,🌍 [US] Classic R&B (Star 104 / Radiostorm)
+http://das-edge27-sa23-lax02.cdnstream.com/1070_64
+#EXTINF:-1,🌍 [UA] Classic Radio
+http://online.classicradio.ua/ClassicRadio_HD
+#EXTINF:-1,🌍 [ES] Flamenco Radio
+https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3
+#EXTINF:-1,🌍 [AT] ORF Hitradio Ö3 (128k HLS)
+https://orf-live-oe3.mdn.ors.at/out/u/oe3/q3a/manifest.m3u8
+#EXTINF:-1,🌍 [RU] Соловьёв FM
+http://rfe04.akacast.akamaistream.net/7/509/437762/v1/ibb.akacast.akamaistream.net/rfe04.m3u
+#EXTINF:-1,🌍 [MX] 95.3 Amor (CDMX) - 95.3 FM - XHSH-FM - Grupo ACIR - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHSHFMAAC.aac
+#EXTINF:-1,🌍 [BE] Qmusic Foute Radio
+https://audio-streaming.qmusic.be/q-foute-radio.aac
+#EXTINF:-1,🌍 [FR] Jazz Radio
+https://jazzradio.ice.infomaniak.ch/jazzradio-high.aac?i=84509
+#EXTINF:-1,🌍 [US] Boomer Mix: 50s, 60s & 70s TV Nostalgia | Stupid Potato
+https://stupidpotato.com/boomer-mix/live
+#EXTINF:-1,🌍 [PE] Radio La Zona Urbana
+https://mdstrm.com/audio/5fada54116646e098d97e6a5/live.m3u8
+#EXTINF:-1,🌍 [IN] Mohabbat Radio
+https://stream.zeno.fm/t2ekq8zsgtzuv
+#EXTINF:-1,🌍 [IT] Radio Maria
+http://dreamsiteradiocp.com:8092/;
+#EXTINF:-1,🌍 [FI] Kohina - Old School Game and Demo Music
+http://kohina.duckdns.org:8000/stream.ogg
+#EXTINF:-1,🌍 [ID] Linkin Park Radio
+https://linkinpark-radio.stream.laut.fm/linkin_park-radio
+#EXTINF:-1,🌍 [US] Disco Studio 54
+https://maiban00.radioca.st/stream
+#EXTINF:-1,🌍 [AZ] Yurd FM
+https://icecast.livetv.az/yurdfm
+#EXTINF:-1,🌍 [FR] Hotmix Country Hits
+https://streaming.hotmixradio.com/hotmix-country-hits-en-mp3?provider=radiobrowser
+#EXTINF:-1,🌍 [PL] VOX FM Polska
+https://ic2.smcdn.pl/3990-1.mp3
+#EXTINF:-1,🌍 [PK] FM 93 Rawalpindi
+https://whmsonic.radio.gov.pk:8036/relay
+#EXTINF:-1,🌍 [US] NYC House Radio
+http://www.ophanim.net:8400/;
+#EXTINF:-1,🌍 [DE] radioeins-192kbit/s-aac
+https://radioeins.akamaized.net/hls/live/2016930/rbb_radioeins/192/seglist.m3u8
+#EXTINF:-1,🌍 [DE] bigFM Old School Deutschrap (AAC 128)
+https://stream.bigfm.de/oldschooldeutschrap/aac-128
+#EXTINF:-1,🌍 [NL] SkyRadio Non-Stop
+https://playerservices.streamtheworld.com/api/livestream-redirect/SKYRADIOAAC.aac
+#EXTINF:-1,🌍 [RE] Free Dom
+http://freedomice.streamakaci.com/freedom.mp3
+#EXTINF:-1,🌍 [FR] RTL 2
+http://icecast.rtl2.fr/rtl2-1-44-128?listen=web
+#EXTINF:-1,🌍 [UA] Радіо Трек
+http://online2.radiotrek.rv.ua:8000/AAC+_64
+#EXTINF:-1,🌍 [CZ] Kiss 98 FM
+http://icecast2.play.cz:8000/kiss128aac
+#EXTINF:-1,🌍 [MA] radio yan plus
+https://stream.zeno.fm/7nqu31p6xg0uv
+#EXTINF:-1,🌍 [US] SomaFM Metal Detector (128k AAC)
+https://ice6.somafm.com/metal-128-aac
+#EXTINF:-1,🌍 [PT] Smooth Jazz Portugal
+https://stream-hls.bauermedia.pt/smojazz.aac/playlist.m3u8
+#EXTINF:-1,🌍 [IE] TodayFm
+https://edge.audioxi.com/TDAAC
+#EXTINF:-1,🌍 FLUX FM ChillHop – Chill Beats and LoFi HipHop
+http://streams.fluxfm.de/Chillhop/mp3-320
+#EXTINF:-1,🌍 [HN] Musiquera 93.3 FM
+https://stream-142.zeno.fm/83h238tqsceuv?zs=vZNVzaY3QLy9RmUb9QK5uA
+#EXTINF:-1,🌍 [BR] Eurodance 90's Best
+https://stream.zeno.fm/pdgmg8eu8k0uv
+#EXTINF:-1,🌍 [NL] Sky Radio
+https://www.mp3streams.nl/zender/skyradio/stream/8-mp3-128
+#EXTINF:-1,🌍 [FR] Chante France 70's
+http://stream.chantefrance.com/cf-70
+#EXTINF:-1,🌍 [CL] Concierto
+http://27613.live.streamtheworld.com/CONCIERTO_SC
+#EXTINF:-1,🌍 [NL] Reformatorische Omroep Radio 1
+http://ro1.reformatorischeomroep.nl:8003/live
+#EXTINF:-1,🌍 [PL] Radio Eska Kraków
+http://ic1.smcdn.pl/2070-1.mp3
+#EXTINF:-1,🌍 [FR] Radio Bonheur
+http://radiobonheur.ice.infomaniak.ch/radiobonheur-128-1.mp3
+#EXTINF:-1,🌍 [DE] hr4 Nordhessen
+https://dispatcher.rndfnk.com/hr/hr4/nordhessen/high
+#EXTINF:-1,🌍 [PL] Polskie Radio Katowice
+http://stream4.nadaje.com:9212/radiokatowice
+#EXTINF:-1,🌍 [NL] AmorFM
+http://media155.streampartner.nl:8068/live
+#EXTINF:-1,🌍 [LB] Fairuz فيروز
+https://stream.zeno.fm/xkhnk4vee18uv
+#EXTINF:-1,🌍 [PK] Shopen Anime Radio
+https://s97.radiolize.com:8040/radio.mp3
+#EXTINF:-1,🌍 [DE] Radio BOB! Christmas Rock
+https://streams.radiobob.de/bob-christmas/mp3-192/streams.radiobob.de/
+#EXTINF:-1,🌍 [PL] Meloradio Wrocław
+https://ml.cdn.eurozet.pl/mel-wro.mp3
+#EXTINF:-1,🌍 [GB] Radio Caroline
+http://sc6.radiocaroline.net:8040/;stream.mp3
+#EXTINF:-1,🌍 [FR] OUI FM ACOUSTIC
+https://ouifmacoustic.ice.infomaniak.ch/ouifmacoustic.mp3
+#EXTINF:-1,🌍 [RU] Радио Спутник Санкт-Петербург 91.5 FM
+http://orig.video.ria.ru:8000/voicespb
+#EXTINF:-1,🌍 [MA] Only rai
+http://onlyrai.ice.infomaniak.ch/onlyrai-high.mp3
+#EXTINF:-1,🌍 [IN] bollywood Shahrukh khan
+https://2.mystreaming.net/uber/bollywoodshahrukhkhan/icecast.audio
+#EXTINF:-1,🌍 [CN] Russian Chinese Music Radio 俄中音乐台
+https://stream.zeno.fm/txtltqtgns3vv
+#EXTINF:-1,🌍 [GB] Blues Radio UK
+https://blues-radio-uk-3f77be5c.radiocult.fm/stream
+#EXTINF:-1,🌍 [CO] Estrella Estéreo (HJTD 104.3 MHz, La Estrella/Medellín, Antioquia)
+http://68.233.236.92:8006/;
+#EXTINF:-1,🌍 [MG] RDJ
+http://rdj966.net:8000/rdj966.mp3
+#EXTINF:-1,🌍 [ID] V Radio
+http://202.147.199.100:8000/;stream.nsv
+#EXTINF:-1,🌍 [RO] Virgin Radio România -București 100,2 FM
+http://astreaming.virginradio.ro:8000/virgin_aacp_64k
+#EXTINF:-1,🌍 [FR] Hotmix Funk
+https://streaming.hotmixradio.com/hotmix-funk-en-mp3?provider=radiobrowser
+#EXTINF:-1,🌍 [DE] SWR3 Rock
+https://liveradio.swr.de/sw331ch/raka05/
+#EXTINF:-1,🌍 [RO] Radio Doza Manele
+http://manele.radiodoza.eu:8100/stream
+#EXTINF:-1,🌍 [AE] Classical Radio - Vivaldi
+https://drive.uber.radio/uber/crvivaldi/icecast.audio
+#EXTINF:-1,🌍 [DE] Hirschmilch Radio - Organic-House
+https://hirschmilch.de:7000/organic-house.mp3
+#EXTINF:-1,🌍 [DE] Rock Antenne - Punk Rock
+http://mp3channels.webradio.rockantenne.de/punkrock.aac
+#EXTINF:-1,🌍 [CU] Hostal Azul Radio
+https://stream.zeno.fm/b4m2tic2ibbtv
+#EXTINF:-1,🌍 [DE] Radio Breidenbach,AutoDJ
+https://radiobreidenbach.sp.radio.fm/stream
+#EXTINF:-1,🌍 [RU] Русское Радио: Русский Рок
+https://rmg.hostingradio.ru:80/russkijrok96.aacp
+#EXTINF:-1,🌍 [DE] Ella Radio - Bossa
+https://stream.ella-radio.de/ella-bossa/mp3-192/?ref=radio-browser
+#EXTINF:-1,🌍 [MX] 90.5 Imagen Radio (CDMX) - 90.5 FM - XEDA-FM - Grupo Imagen - Ciudad de México
+https://mdstrm.com/audio/64a44d807cb6630627ab0c82/live.m3u8
+#EXTINF:-1,🌍 [MX] AMOR EN CONCIERTO: Éxitos en vivo en español
+https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR39_s01AAC.aac
+#EXTINF:-1,🌍 [CZ] RADIO KISS
+https://stream.rcs.revma.com/asn0cmvb938uv
+#EXTINF:-1,🌍 [BG] Lele Male
+http://79.98.108.170:8332/;
+#EXTINF:-1,🌍 [UA] Радіо Nostalgie 99.0
+http://icecastlv.luxnet.ua/nostalgi
+#EXTINF:-1,🌍 [DE] Radio FFN - 90er
+http://stream.ffn.de/neunziger/mp3-192/
+#EXTINF:-1,🌍 Kronehit
+http://onair.krone.at/kronehit.mp3
+#EXTINF:-1,🌍 [DE] Radio Regenbogen 102.8
+http://streams.regenbogen.de/rr-mannheim-128-mp3
+#EXTINF:-1,🌍 [TW] 中廣音樂網
+https://n03.rcs.revma.com/ndk05tyy2tzuv
+#EXTINF:-1,🌍 [IN] AIR FM Rainbow Delhi
+https://d3r9rhourdc02u.cloudfront.net/assets/radio/airdelhi02/air002_Auto.m3u8
+#EXTINF:-1,🌍 [DE] NDR Kultur
+https://icecast.ndr.de/ndr/ndrkultur/live/mp3/128/stream.mp3?1728425224079&aggregator=web
+#EXTINF:-1,🌍 [US] HOT 93.5 Old School
+https://stream.revma.ihrhls.com/zc6841
+#EXTINF:-1,🌍 [TW] 世新廣播電台-1
+https://stream.ginnet.cloud/live0115lo-89xv/_definst_/fm881/playlist.m3u8
+#EXTINF:-1,🌍 [BY] Radio Unistar
+https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8
+#EXTINF:-1,🌍 [ML] Radio Mali Infos
+https://stream.zeno.fm/0t2nbk252k8uv
+#EXTINF:-1,🌍 [ID] RADIO MAS FM MALANG
+https://svara-stream.radioddns.net/malang_masfm_
+#EXTINF:-1,🌍 [DE] Radio Regenbogen
+https://stream.regenbogen.de/mannheim/aac-128/homepage/?mode=preroll&aw_0_1st.skey=1722167636&cb=616215657&listenerid=74ef2a67034c4ec4be669b302e719b73&metaid=74ef2a67034c4ec4be669b302e719b73
+#EXTINF:-1,🌍 [HR] Tranzistor
+https://ec2s.crolive.com.hr/tranzistor
+#EXTINF:-1,🌍 [AL] Best Pro Electronic
+https://az1.sednastream.com/radio/8150/Live?1582297952
+#EXTINF:-1,🌍 [DK] ANR
+http://stream.anr.dk/anr
+#EXTINF:-1,🌍 [IT] Funky Radio
+https://funkyradio.streamingmedia.it/play.mp3
+#EXTINF:-1,🌍 [DE] WDR COSMO - Live
+http://wdr-cosmo-coslive.icecast.wdr.de/wdr/cosmo/coslive/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [DK] PartyFM
+http://stream.partyfm.dk/Party320/
+#EXTINF:-1,🌍 [KE] Egesa FM
+https://egesafm-atunwadigital.streamguys1.com/egesafm
+#EXTINF:-1,🌍 [RU] Говорит Москва
+http://media.govoritmoskva.ru:8880/ru64.mp3
+#EXTINF:-1,🌍 [PL] Radio Yanosik EDM
+https://stream.rcs.revma.com/s4exa6c6y33vv
+#EXTINF:-1,🌍 [CA] TripHop Beats - Downtempo.Radio
+https://live.triphop.radio/
+#EXTINF:-1,🌍 [HU] Rádió 1 - Budapest
+http://icast.connectmedia.hu/5201/live.mp3
+#EXTINF:-1,🌍 [RU] Первое радио Краснодар 102.7 FM
+http://stream.pervoe.fm:8000/
+#EXTINF:-1,🌍 [CN] CNR-1 中国之声
+http://ngcdn002.cnr.cn/live/zgzs/index.m3u8
+#EXTINF:-1,🌍 [ES] Remember4U
+https://radio.remember4u.es/live
+#EXTINF:-1,🌍 [IN] Radio Gaana
+https://sp14.instainternet.com/8044/stream
+#EXTINF:-1,🌍 [DE] Radio Hamburg
+https://rhh.streamabc.net/rhh-rhhlive-mp3-192-9338172?sABC=6o29719r%230%23soo71r37401s1n60986p08s65oo2s915%23gharva&aw_0_1st.playerid=tunein&amsparams=playerid:tunein;skey:1797878174
+#EXTINF:-1,🌍 [BR] Rádio Rap Brasil
+https://stream.zeno.fm/7c83b37e32quv
+#EXTINF:-1,🌍 [SK] Melody - Československá diskotéka
+https://stream.bauermedia.sk/ceskoslovenska-diskoteka-hi.aac
+#EXTINF:-1,🌍 [IN] NP 24 Radio
+https://stream.zeno.fm/8wk1s0pt008uv
+#EXTINF:-1,🌍 [DE] bigFM Hessen
+https://stream.bigfm.de/hessen/aac-128/radiobrowser
+#EXTINF:-1,🌍 [CO] Olimpica Stereo 101.5 Fm Sincelejo
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_SINCELEJOAAC.aac?1715700010
+#EXTINF:-1,🌍 [DE] SWR Aktuell | 48k aac
+https://liveradio.swr.de/sw890cl/swraktuell/
+#EXTINF:-1,🌍 [PK] FM 100 Pakistan Gujrat
+http://162.244.80.118:4900/stream.mp3?ver=682776
+#EXTINF:-1,🌍 [ES] Free FM Chill
+https://stream.zeno.fm/fr76gzq1kv8uv
+#EXTINF:-1,🌍 [BG] Energy NRJ Bulgaria 90s Only (ogg)
+http://play.global.audio/energy-90s.ogg
+#EXTINF:-1,🌍 [US] Radio Yar 5
+https://shoutcast.glwiz.com/RadioYAR.mp3
+#EXTINF:-1,🌍 [RU] Deep FM
+https://dirxiph.amgradio.ru/DeepFM?dirxiph
+#EXTINF:-1,🌍 [DE] - 0 N - Rock on Radio
+https://0n-rock.radionetz.de/0n-rock.mp3
+#EXTINF:-1,🌍 [US] Spin Cycle - Mixing and Remixing The Hits 24/7
+http://stream.revma.ihrhls.com/zc4776
+#EXTINF:-1,🌍 [BR] Radio Jamaica Brasileira
+https://s03.transmissaodigital.com:6772/stream
+#EXTINF:-1,🌍 [ET] Jano FM
+https://stream-54.zeno.fm/1cyn1as4v68uv?zs=6ALEcBPQR5Wq6_T-zr8TDw
+#EXTINF:-1,🌍 [GR] Real FM 97.8
+http://netradio.live24.gr/realfm
+#EXTINF:-1,🌍 [IL] #Joint Radio Reggae
+https://jointil.com/stream-reggae
+#EXTINF:-1,🌍 [MR] Radio Mauritanie
+https://ec6.yesstreaming.net:2760/stream
+#EXTINF:-1,🌍 [ES] Chocolate FM HD
+http://streaming5.elitecomunicacion.es:8030/live.mp3
+#EXTINF:-1,🌍 [IE] Radio Siamsa
+https://cast02.siamsa.ie/radio/8000/radio.mp3
+#EXTINF:-1,🌍 [IQ] Darusalam Radio
+https://streams.radio.co/s0975ec186/listen
+#EXTINF:-1,🌍 [BR] Progressive Earth Radio
+http://sv10.hdradios.net:6674/;
+#EXTINF:-1,🌍 [RO] Kiss & Chill
+https://dc.digi.live.kissfm.ro/kissnchill
+#EXTINF:-1,🌍 [US] Ambient Sleeping Pill | 128 kbps mp3
+http://radio.stereoscenic.com/asp-s
+#EXTINF:-1,🌍 [CN] 怀旧音乐广播
+https://live.ximalaya.com/radio-first-page-app/live/2629/64.m3u8
+#EXTINF:-1,🌍 [BE] One World Radio - Tomorrowland
+http://playerservices.streamtheworld.com/api/livestream-redirect/OWR_INTERNATIONAL_ADP.aac
+#EXTINF:-1,🌍 [RU] Radio Monte Carlo - Bossa Nova
+https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp?listening-from-radio-garden=1645969315
+#EXTINF:-1,🌍 [BQ] Caprice Spacesynth
+http://79.120.39.202:9111/
+#EXTINF:-1,🌍 [CN] 军事新闻
+https://rscdn.ajmide.com/r_3124/nglive_3124.m3u8
+#EXTINF:-1,🌍 [DE] METAL XMAS
+https://metal-xmas.stream.laut.fm/metal-xmas?aw_0_req.userConsentV2=
+#EXTINF:-1,🌍 [GB] bbc 2
+http://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio%3d320000.norewind.m3u8
+#EXTINF:-1,🌍 [MA] Radio Nador
+https://stream.zeno.fm/cfuk22ssv4zuv
+#EXTINF:-1,🌍 [PL] RADIO CLUB DJ
+http://4stream.pl:18272/stream
+#EXTINF:-1,🌍 [ES] Ibiza Sonica | Balearic Sound
+https://n0f.radiojar.com/st0wc9kut72vv?rj-ttl=5&rj-tok=AAABnOZsKD0AW0rZ9J3Rrp0EdQ
+#EXTINF:-1,🌍 [PE] Radio 1160 LIMA
+https://mdstrm.com/audio/6598b6e1261d9e088a6de859/icecast.audio?property=.com
+#EXTINF:-1,🌍 [AE] Big Melodies
+https://funasia.streamguys1.com/live9
+#EXTINF:-1,🌍 [DE] Antenne Bayern - Workout hits
+http://mp3channels.webradio.antenne.de/workout-hits
+#EXTINF:-1,🌍 [PL] Radio Disco Party - Disco Impreza
+https://s3.slotex.pl/shoutcast/7046/stream
+#EXTINF:-1,🌍 [CN] 怀集音乐之声(AAC)
+https://ls-hw.qtfm.cn/live/4804/64k.m3u8?format=aac
+#EXTINF:-1,🌍 [ES] CatRàdio
+https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
+#EXTINF:-1,🌍 [CZ] Rádio BLANÍK
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK.aac?gdpr=0
+#EXTINF:-1,🌍 [IN] sunriseradio
+https://stream1.themediasite.co.uk/8070/stream
+#EXTINF:-1,🌍 [NL] The Beat of Mokum
+https://server-27.stream-server.nl:18706/stream/1/
+#EXTINF:-1,🌍 Шансон Радио
+http://chanson.hostingradio.ru:8041/chanson256.mp3?md5=RsBdyQmPwZBZdZRKVncpJw&e=1573674908
+#EXTINF:-1,🌍 [US] KCRW News 24 (AAC)
+https://streams.kcrw.com/news24_aac
+#EXTINF:-1,🌍 [RO] Magic FM Relax
+https://live.kissfm.ro/magic.lite
+#EXTINF:-1,🌍 [PL] Radio Mirage - Euro Dance
+http://s0.radiohost.pl:9569/;
+#EXTINF:-1,🌍 [RE] Chérie FM Réunion
+https://streaming.nrjaudio.fm/ouw82wsk6j4d
+#EXTINF:-1,🌍 [DE] Ella Radio - Live Jazz
+https://stream.ella-radio.de/ella-live-jazz/mp3-192/?ref=radio-browser
+#EXTINF:-1,🌍 [DE] TechnoBase.FM
+https://aacl.stream.tb-group.fm/tb-low.aac
+#EXTINF:-1,🌍 [DE] SWR4 - BW
+http://addrad.io/4WRP4W
+#EXTINF:-1,🌍 [RU] Чайф
+https://stream.pcradio.ru/Chaif-hi
+#EXTINF:-1,🌍 [CO] Olimpica Stereo 90.5 Fm Monteria
+https://playerservices.streamtheworld.com/api/livestream-redirect/OLP_MONTERIAAAC_SC?1715699972
+#EXTINF:-1,🌍 [DE] good-sound.de
+https://www.good-sound.de/goodsound.mp3
+#EXTINF:-1,🌍 [US] WBGO Jazz 88.3 FM
+https://ais-sa8.cdnstream1.com/3629_128.mp3
+#EXTINF:-1,🌍 [RO] Magic FM Party Mix
+https://live.kissfm.ro/magic.party.mix
+#EXTINF:-1,🌍 [ZM] Hot FM 87.7
+http://s2.yesstreaming.net:7091/stream?type=.mp3%2F%3Bstream.mp3&_=1
+#EXTINF:-1,🌍 [LU] Eldoradio
+http://81.92.238.33/
+#EXTINF:-1,🌍 [FR] FIP Jazz
+http://icecast.radiofrance.fr/fipjazz-hifi.aac
+#EXTINF:-1,🌍 Kiss proton
+http://icecast1.play.cz/kissproton128.mp3
+#EXTINF:-1,🌍 [IN] Aaj Tak News Radio Live
+https://feeds.intoday.in/aajtak/api/master.m3u8
+#EXTINF:-1,🌍 [GB] Heart Musicals
+https://media-ssl.musicradio.com/HeartMusicalsMP3
+#EXTINF:-1,🌍 [DE] Superfly HipHop
+https://web.stream.superfly.fm/superfly-hiphop
+#EXTINF:-1,🌍 [TW] Classical 古典音樂台 FM 97.7
+http://59.120.88.155:8000/live.mp3
+#EXTINF:-1,🌍 [NL] Kerstradio.nl
+https://mediacp.audiostreamen.nl:8168/stream
+#EXTINF:-1,🌍 [AR] La 100 Clásicos - Disco Retro Clásicos
+https://27323.live.streamtheworld.com/FCLASICOS_56AAC.aac?
+#EXTINF:-1,🌍 [CO] Vidès Salvación a una Voz
+https://emisoras.colombiacrossover.com/proxy/zcmbibague?mp=%2Fstream
+#EXTINF:-1,🌍 [RO] Radio Sound TM
+https://radio.radiosoundtm.online/listen/radio_sound_tm/radio.mp3
+#EXTINF:-1,🌍 [DE] 0R - LO-FI || LoFi, Chill, Study, Hip Hop, Relax, Background, Calm, Instrumental, Smooth, Beats, Coffee, Work, Focus, Soft, Chillhop
+https://0nlineradio.radioho.st/0r-lo-fi?ref=radio-browser26
+#EXTINF:-1,🌍 [IT] Rai Radio Classica Filodiffusione
+http://icestreaming.rai.it/5.mp3
+#EXTINF:-1,🌍 [DE] ANTENNE BAYERN Hits für Kids
+http://mp3channels.webradio.antenne.de/hits-fuer-kids.aac
+#EXTINF:-1,🌍 [DK] Radio Victoria Esbjerg
+https://stream.probroadcast.dk/victoria
+#EXTINF:-1,🌍 [CH] SWISSCLASSICA ITALIA
+http://stream.srg-ssr.ch/srgssr/rsc_it/mp3/128
+#EXTINF:-1,🌍 [IN] HawaMahal Radio
+https://stream-154.zeno.fm/csw7fv7sz1zuv?zs=ABfIaXh5T-65UHo9uTNoAQ
+#EXTINF:-1,🌍 [GR] ERA Proto Programma
+http://radiostreaming.ert.gr/ert-proto
+#EXTINF:-1,🌍 [NP] Kalika FM 95.2 FM
+https://streaming.softnep.net:10828/stream
+#EXTINF:-1,🌍 [RU] Радио 7 на семи холмах
+http://radio7server.streamr.ru:8040/radio7256.mp3
+#EXTINF:-1,🌍 [LB] Radio Delta Lebanon
+http://radiodelta.fm/live
+#EXTINF:-1,🌍 bigFM RnB
+http://streams.bigfm.de/bigfm-rnb-64-aac
+#EXTINF:-1,🌍 [US] Arrow Bluesrock
+http://jamesfm.ice.infomaniak.ch/jamesfm.mp3
+#EXTINF:-1,🌍 [PT] Radio Rock Pirata
+https://radio.softshell-octatonic.ts.net/stream
+#EXTINF:-1,🌍 MDR SPUTNIK
+https://mdr-284330-0.sslcast.mdr.de/mdr/284330/0/mp3/high/stream.mp3?aggregator=surfmusik-de
+#EXTINF:-1,🌍 [IN] Akashvani Gujarati
+https://radio.wavespb.com/live/8a1bb2ca9d2a6741/8a1bb2ca9d2a6741.m3u8
+#EXTINF:-1,🌍 [US] REAL PUNK RADIO
+https://s2.nexuscast.com/listen/syfypft78g/stream
+#EXTINF:-1,🌍 [LT] Радио Лента
+https://stream1.unknownclient.com/radio-lenta.mp3
+#EXTINF:-1,🌍 [EC] Radio Son De Manta 93.3 FM
+http://grupomundodigital.com:8649/live
+#EXTINF:-1,🌍 [TW] 台北流行音樂廣播
+http://202.39.43.67:1935/live/RA000080/chunklist.m3u8
+#EXTINF:-1,🌍 [AT] Radio Vorarlberg HQ
+https://orf-live.ors-shoutcast.at/vbg-q2a
+#EXTINF:-1,🌍 [CN] Fenghuang
+http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+#EXTINF:-1,🌍 [BR] Hunter.FM Lo-Fi
+https://live.hunter.fm/lofi_normal
+#EXTINF:-1,🌍 [PL] 4YOU.fm
+https://myradio24.org/2455
+#EXTINF:-1,🌍 [IN] Radio Nagpur Live
+https://a6.asurahosting.com:8360/radio.mp3
+#EXTINF:-1,🌍 [RS] Naxi Boem Radio
+https://naxidigital-boem128ssl.streaming.rs:8162/;
+#EXTINF:-1,🌍 [IN] FnF Hindi
+https://usa1.fastcast4u.com/proxy/qrekthei?mp=/
+#EXTINF:-1,🌍 [DE] DWG Radio Arabic (Bibel)
+http://server25531.streamplus.de/;stream.mp3
+#EXTINF:-1,🌍 [US] SomaFM Christmas Rocks!
+http://ice2.somafm.com/xmasrocks-128-mp3
+#EXTINF:-1,🌍 [SY] Tayf Fm - راديو طيف - صدى السوريين
+https://stream.zeno.fm/xbohf8qf5uauv
+#EXTINF:-1,🌍 [PL] Red7 - Kanał EDM
+https://s.red7.pl/edm256
+#EXTINF:-1,🌍 [CZ] Funkstar Radio
+https://funkstar.radioca.st/stream
+#EXTINF:-1,🌍 [DE] Absolut Bella
+https://edge05.live-sm.absolutradio.de/absolut-bella/stream/mp3
+#EXTINF:-1,🌍 [HU] Bartók Rádió
+http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
+#EXTINF:-1,🌍 [IN] Bollywood Gold Revivals
+https://stream.zenolive.com/0xsvm1nr7a5tv
+#EXTINF:-1,🌍 planetradio
+http://mp3.planetradio.de/planetradio/hqlivestream.mp3?aw_0_req.gdpr=true
+#EXTINF:-1,🌍 [FR] Crooner Radio Frenchy
+http://croonerradio_frenchy.ice.infomaniak.ch/croonerradio-frenchy-midfi.mp3
+#EXTINF:-1,🌍 [EG] محمود خليل الحصري - حفص عن عاصم مرتل - mp3quran
+https://qurango.net/radio/mahmoud_khalil_alhussary
+#EXTINF:-1,🌍 [DE] Antenne Bayern Weihnachtslieder
+https://stream.antenne.de/weihnachts-hits/stream/mp3
+#EXTINF:-1,🌍 [CN] 环球资讯
+http://sk.cri.cn/905.m3u8
+#EXTINF:-1,🌍 [ES] #1 Splash Lounge
+https://ais-sa2.cdnstream1.com/2209_128.mp3
+#EXTINF:-1,🌍 [RS] Radio S Narodni
+https://stream.radios.rs:9016/;*.mp3
+#EXTINF:-1,🌍 [PE] Radiomar
+https://mdstrm.com/audio/6839e261d2efddf5bfbc2d3d/live.m3u8
+#EXTINF:-1,🌍 [US] SomaFM Underground 80s (128k MP3)
+https://ice4.somafm.com/u80s-128-mp3
+#EXTINF:-1,🌍 [BG] Vanilla
+https://play.global.audio/vanillahi.aac
+#EXTINF:-1,🌍 [GB] Absolute Radio
+http://stream-ar.planetradio.co.uk/absoluteradiohigh.aac??direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992&aw_0_1st.bauer_loggedin=true%20#EXTINF:0,Absolute%2080s
+#EXTINF:-1,🌍 [NO] Harrys Radio
+https://mpc1.mediacp.eu:8208/stream
+#EXTINF:-1,🌍 [DE] Bayern 3 (HLS 192)
+https://br-radio.ard-mcdn.de/br/radio/b3/hls/192/seglist.m3u8
+#EXTINF:-1,🌍 [RU] Nightwave Plaza
+https://radio.plaza.one/ogg
+#EXTINF:-1,🌍 [IN] Radio Bolly fm
+https://stream.zeno.fm/zu59ykebs2zuv
+#EXTINF:-1,🌍 [US] Deeper Shades Of House
+http://andromeda.housejunkie.ca:8000/radio.mp3
+#EXTINF:-1,🌍 [GR] Vanilla Radio.com - Fresh Flavours Stream
+https://fresh.vanillaradio.com:8028/live
+#EXTINF:-1,🌍 [DE] Ostseewelle Live Radio
+http://mp3.ostseewelle.c.nmdn.net/ostseewellelive/livestream.mp3
+#EXTINF:-1,🌍 [DE] BR24 (HLS 192)
+https://br-radio.ard-mcdn.de/br/radio/br24/hls/192/seglist.m3u8
+#EXTINF:-1,🌍 [HU] Oxygen Italo Hits
+https://oxygenmusic.hu:8443/oxygenitalohits
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Mishary Al-Ifasy
+https://serverkw.quran-uni.com:8002/;
+#EXTINF:-1,🌍 [IT] Radio Studio Più - HQ
+http://77.241.4.100:8020/;
+#EXTINF:-1,🌍 [IT] Radio Birikina
+http://wma01.fluidstream.net/birikina
+#EXTINF:-1,🌍 [UA] Прямий FM
+https://cast.mediaonline.net.ua/prmfm320
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Abdul Basit Abdul Samad
+https://serverkw.quran-uni.com:8004/;
+#EXTINF:-1,🌍 [PE] Radio Salsa Peru
+https://stream.zeno.fm/f19941g3teruv
+#EXTINF:-1,🌍 [GE] რადიო ჩვენებური
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/index.m3u8
+#EXTINF:-1,🌍 [BR] Rádio Batuta MPB - A webradio do Instituto Moreira Salles
+http://radioims.out.airtime.pro:8000/radioims_a
+#EXTINF:-1,🌍 [US] Progulus - Online Progressive Rock Radio
+https://centova.radioservers.biz/proxy/klemmer/stream
+#EXTINF:-1,🌍 [TN] Radio TunisiaMed
+https://stream.zeno.fm/v7v98w9vhchvv
+#EXTINF:-1,🌍 [PY] RADIO VALLENATOS CLÁSICOS
+http://stream.zeno.fm/z07vyxbqz8quv
+#EXTINF:-1,🌍 [BR] Rádio Forró Brega
+https://stream.zeno.fm/38zc8xggntzuv
+#EXTINF:-1,🌍 [IT] Rai 1 Friuli Venezia Giulia
+https://icestreaming.rai.it/1.mp3
+#EXTINF:-1,🌍 [BR] Vagalume.FM - O Melhor de Madonna
+https://stream.vagalume.fm/hls/1524166883702216/aac.m3u8
+#EXTINF:-1,🌍 [GB] KISSTORY
+http://stream-kiss.planetradio.co.uk/kisstory.mp3?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992
+#EXTINF:-1,🌍 [BE] VRT MNM Hits
+https://icecast.vrtcdn.be/mnm_hits-high.mp3
+#EXTINF:-1,🌍 [VE] Pop Rock Venezuela
+https://stream.zeno.fm/6bqat9tdyxhvv
+#EXTINF:-1,🌍 [ML] Radio Woyowayanko 93.0 Bamako
+https://stream.zeno.fm/1mr8wdywz68uv
+#EXTINF:-1,🌍 [RO] Radio Antena Satelor
+http://89.238.227.6:8042/
+#EXTINF:-1,🌍 [HU] Spirit FM
+http://s01.diazol.hu:10050/spweb1.mp3
+#EXTINF:-1,🌍 [RO] Radio Manele Vechi RO
+https://live.radiomanelevechi.ro/9000/stream
+#EXTINF:-1,🌍 [IT] Radio Number One
+https://rn1.fluidstream.eu/rn1.mp3
+#EXTINF:-1,🌍 [NL] 192 Radio Nederland
+http://server-27.stream-server.nl:8192/192radio
+#EXTINF:-1,🌍 [ES] Radio Libertad
+https://server9.emitironline.com:19482/stream?cb=1708722000350
+#EXTINF:-1,🌍 [GB] Absolute Classic Rock
+https://stream-ar.hellorayo.co.uk/absoluteclassicrock.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1
+#EXTINF:-1,🌍 [LK] Life 87.8 Sri Lanka
+https://srv02.onlineradio.voaplus.com/lite878
+#EXTINF:-1,🌍 [GB] Rokit Drama
+http://streaming06.liveboxstream.uk:8174/stream?type=http&nocache=248196
+#EXTINF:-1,🌍 [DE] SR1 Europawelle
+http://liveradio.sr.de/sr/sr1/mp3/128/stream.mp3?aggregator=custom1
+#EXTINF:-1,🌍 [JM] Alpha Boys School Radio
+http://alphaboys-live.streamguys1.com/alphaboys.mp3
+#EXTINF:-1,🌍 [DE] psyradio * fm - chillout
+http://streamer.psyradio.org:8020/;listen.mp3
+#EXTINF:-1,🌍 [DE] Radio Regenbogen 2000er
+https://stream.regenbogen.de/2000er/mp3-128/radiobrowser
+#EXTINF:-1,🌍 [US] Absolute Classic Hits
+https://streaming.live365.com/b53479_128mp3
+#EXTINF:-1,🌍 [LC] Caribbean Hot FM 105.3 - Castries
+http://auds2.intacs.com/caribbeanhotfm
+#EXTINF:-1,🌍 [ID] CAKRA 90.5 FM BANDUNG
+https://stream.rcs.revma.com/chuzgcqd6k3vv
+#EXTINF:-1,🌍 [ET] Sheger FM 102.1
+https://stream.zenolive.com/y91n1vtbaw5tv
+#EXTINF:-1,🌍 [AU] 3RRR Melbourne
+http://realtime.rrr.org.au/p1h
+#EXTINF:-1,🌍 [US] .100 Hip hop and RNB FM
+https://ice64.securenetsystems.net/LFTM
+#EXTINF:-1,🌍 [US] WNYC WQXR
+http://stream.wqxr.org/wqxr
+#EXTINF:-1,🌍 [LT] Vilnius fm
+https://stream.vilniusfm.lt/stream
+#EXTINF:-1,🌍 [PL] Radio Victoria
+http://stream.v4.radiovictoria.pl:8176/;
+#EXTINF:-1,🌍 [US] 181.FM - Super 70s
+https://listen.181fm.com/181-70s_128k.mp3
+#EXTINF:-1,🌍 [CO] Voces Cristianas
+https://cloud11.vsgtech.co/proxy/vocescristianas/stream
+#EXTINF:-1,🌍 [GB] ROKit Radio : British Comedy 2
+https://streaming05.liveboxstream.uk/proxy/jondreas/stream
+#EXTINF:-1,🌍 [PH] DZRH
+https://azura.dzrh.com.ph/listen/dzrh_manila/radio.mp3
+#EXTINF:-1,🌍 [MD] Radio Relax - Jazz & Blues
+https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+#EXTINF:-1,🌍 [US] Your Classical Chamber Music
+https://chambermusic.stream.publicradio.org/chambermusic.mp3
+#EXTINF:-1,🌍 [AU] Sky News Australia Radio
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVA_SKYNEWSAAC.aac
+#EXTINF:-1,🌍 [CO] La Pachanguera FM
+http://radiolatina.info:8772/
+#EXTINF:-1,🌍 [BR] Sertaneja 106.7
+https://sc4s.cdn.upx.com:8067/stream
+#EXTINF:-1,🌍 [MX] XHPOP-FM 99.3 "Radio Disney" Mexico City, DF
+http://16603.live.streamtheworld.com/XHPOPFMAAC_SC
+#EXTINF:-1,🌍 [BR] Rádio Campeira FM
+https://servidor34-3.brlogic.com:8164/live?source=website
+#EXTINF:-1,🌍 [US] WUTU 88.3 "Old School Classics" - Sasser, Georgia
+https://ice23.securenetsystems.net:80/WUTU
+#EXTINF:-1,🌍 [IN] Radio Risham Punjabi
+https://stream.zeno.fm/4pd041xv1a0uv
+#EXTINF:-1,🌍 [FR] Virage Radio Rock 90
+http://vir-wr01.ice.infomaniak.ch/vir-wr01.mp3
+#EXTINF:-1,🌍 [MY] Stay.FM
+https://stayfm.com:8443/archive
+#EXTINF:-1,🌍 [IT] RMC Radio Monte Carlo
+http://icecast.unitedradio.it/RMC.mp3
+#EXTINF:-1,🌍 [US] Big R Radio - Gospel Channel
+http://bigrradio.cdnstream1.com/5199_128
+#EXTINF:-1,🌍 [CN] 民谣·蓝调
+http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
+#EXTINF:-1,🌍 [GB] Dance UK Radio danceradiouk
+http://51.89.148.171:8022/stream
+#EXTINF:-1,🌍 [RU] Радио Рекорд Нафталин FM
+http://radiorecord.hostingradio.ru/naft96.aacp
+#EXTINF:-1,🌍 [CA] Calm Radio - Solo Piano
+http://streams.calmradio.com:1228/
+#EXTINF:-1,🌍 [SE] SlayRadio
+http://relay1.slayradio.org:8000/
+#EXTINF:-1,🌍 [ES] LOS 40 DANCE
+https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE.mp3
+#EXTINF:-1,🌍 [SE] Radio P5
+https://stream.nsp.se/P5
+#EXTINF:-1,🌍 [RU] Radio Jazz 89.1 FM
+http://main.hostingradio.ru/jazz-128.mp3
+#EXTINF:-1,🌍 [DE] ROCK ANTENNE 70er Rock (MP3)
+https://s2-webradio.rockantenne.de/70er-rock/stream/mp3
+#EXTINF:-1,🌍 [AE] Abu Dhabi fm
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/abudhabi_fm/abudhabi_fm_hls_nd/index.m3u8
+#EXTINF:-1,🌍 [US] Radio Sahaja Universal
+https://radiosahaja.com:8443/SYradio.mp3
+#EXTINF:-1,🌍 [RU] Disco Magic - Новогоднее
+https://radio.discomagic.ru/mood-novogodnee
+#EXTINF:-1,🌍 RPR1.Old School Hip-Hop
+http://streams.rpr1.de/rpr-hiphop-64-aac
+#EXTINF:-1,🌍 [MX] XHEXA "Exa FM" 104.9 FM Mexico City, DF
+http://26313.live.streamtheworld.com/XHEXA_SC
+#EXTINF:-1,🌍 [CH] 1.FM - Eternal Praise & Worship Radio
+http://strm112.1.fm/praise_mobile_mp3
+#EXTINF:-1,🌍 [UA] FM 1 Перше Радіо
+http://195.138.81.134:8000/radio1-256
+#EXTINF:-1,🌍 [RO] RADIO FOLCLOR AUTENTIC ROMÂNIA
+https://stream.zeno.fm/9gmprxrd6nhvv
+#EXTINF:-1,🌍 [RO] Super Fm Manele Prahova
+https://asculta.superfmradio.ro/9720/stream
+#EXTINF:-1,🌍 [GR] Vanilla Radio Deep Flavors
+https://stream.vanillaradio.com:8003/live
+#EXTINF:-1,🌍 [BR] Rádio Bandeirantes 85.7 FM
+https://stm23.xcast.com.br:11284/stream
+#EXTINF:-1,🌍 [PK] Dunya News
+https://imob.dunyanews.tv/live/rddaudrgn.sdp/playlist.m3u8
+#EXTINF:-1,🌍 [GE] რადიო ჩევნებური (Radio Chveneburi)
+https://radio.cdn.xsg.ge/cld9-1050/chveneburi/tracks-a1/mono.m3u8
+#EXTINF:-1,🌍 [UA] Мелодія FM Romantic
+http://online.melodiafm.ua/MelodiaFM_Romantic_Live
+#EXTINF:-1,🌍 [PE] Conexion  kpop
+https://stream.laut.fm/conexionkpop
+#EXTINF:-1,🌍 [AF] BEAUTIFUL INSTRUMENTALS
+http://hydra.cdnstream.com/1822_128
+#EXTINF:-1,🌍 [SN] Radio Thiossane
+https://listen.senemultimedia.net:8112/stream
+#EXTINF:-1,🌍 [DE] Bremen Eins
+https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3?aggregator=surfmusik-de
+#EXTINF:-1,🌍 [US] Violent Forces Radio: '80s Thrash
+https://tuneintoradio1.com:8010/radio.mp3
+#EXTINF:-1,🌍 [CA] CHED 630 (Edmonton, AB)
+http://live.leanstream.co/CHEDAM
+#EXTINF:-1,🌍 [RO] Radio Proton
+https://playerservices.streamtheworld.com/api/livestream-redirect/SP_R3639920_SC
+#EXTINF:-1,🌍 [PL] Radio Baobab
+http://stream.radiobaobab.pl:8000/radiobaobab.mp3
+#EXTINF:-1,🌍 [RO] Super Manele
+https://stream.zeno.fm/w8461rwck5zuv
+#EXTINF:-1,🌍 [FR] Radio FG Underground
+https://radiofg.impek.com/ufg.mp3
+#EXTINF:-1,🌍 [CH] Radio Svizzera Classica
+http://stream.srg-ssr.ch/m/rsc_it/mp3_128
+#EXTINF:-1,🌍 [GB] BBC News HD (720P)
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1,🌍 [AE] Classical Radio - Beethoven
+https://drive.uber.radio/uber/crbeethoven/icecast.audio
+#EXTINF:-1,🌍 [DE] Progressive Trance Mix
+https://stream.laut.fm/progressive-trance-mix
+#EXTINF:-1,🌍 [SV] Vox FM
+https://cast3.asurahosting.com/proxy/gabriel/stream
+#EXTINF:-1,🌍 [MA] RMN-Radio Maroc News
+https://stream.zeno.fm/nefhp3q9fc9uv
+#EXTINF:-1,🌍 [HR] Antena Zagreb
+https://audio.social3.hr/listen/antena_aac/radio
+#EXTINF:-1,🌍 [PL] EL-Stacja HQ
+http://radio.el-stacja.pl:8000/elstacja320mp3
+#EXTINF:-1,🌍 [RU] Дорожное радио Москва 96.0 FM
+http://emgregion.hostingradio.ru:8064/moscow.dorognoe.mp3
+#EXTINF:-1,🌍 [HR] Otvoreni radio - Uživo
+http://stream.otvoreni.hr/otvoreni
+#EXTINF:-1,🌍 [BG] Авторадио
+http://play.global.audio/avtoradio.opus
+#EXTINF:-1,🌍 [DE] Klassik Radio - Live
+https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3
+#EXTINF:-1,🌍 [TR] BAYRAM FM TURKEY
+https://sslyayin.netyayin.net/3442/stream
+#EXTINF:-1,🌍 [PL] Radio Kampus
+http://193.0.98.66:8005/
+#EXTINF:-1,🌍 [DE] 104.6 RTL
+http://stream.104.6rtl.com/rtl-live/mp3-192/radio-browser.info/
+#EXTINF:-1,🌍 [VE] Navidad Venezuela
+https://stream.zeno.fm/vbvpvf6a6uvtv
+#EXTINF:-1,🌍 FLUX FM-Berlin Beach House Radio
+http://streams.fluxfm.de/bbeachhouse/mp3-320
+#EXTINF:-1,🌍 [IT] Radio m2o - On Air
+https://streamcdnb3-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/play1.m3u8
+#EXTINF:-1,🌍 [DE] ROCK FM ROLLING STONES
+http://stream.regenbogen2.de/rollingstones/mp3-128
+#EXTINF:-1,🌍 [US] Bassdrive
+http://ice.bassdrive.net/stream
+#EXTINF:-1,🌍 [HU] Petőfi Rádió
+http://mr-stream.mediaconnect.hu/4737/mr2.aac
+#EXTINF:-1,🌍 [DE] WDR 2 Ostwestfalen-Lippe
+http://wdr-wdr2-ostwestfalenlippe.icecast.wdr.de/wdr/wdr2/ostwestfalenlippe/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [GB] Mystery Train Radio
+https://streamer.radio.co/sf662f27c0/listen
+#EXTINF:-1,🌍 [DE] Radio 8 - Ansbach DE
+https://live.radio8.de:8003/liver8
+#EXTINF:-1,🌍 [CA] CityNews Toronto
+https://rogers-hls.leanstream.co/rogers/tor680.stream/icy?environment=tunein&args=tunein_01
+#EXTINF:-1,🌍 [RU] Radio Caprice - Rock Ballads
+http://79.120.77.11:9059/;stream.aac
+#EXTINF:-1,🌍 [GR] Cosmoradio 95,1
+http://eco.onestreaming.com:8689/
+#EXTINF:-1,🌍 [LV] Tīrkultūra
+https://s3.radio.co/s216811754/listen
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Faris `Abbad
+https://serverkw.quran-uni.com:8068/;
+#EXTINF:-1,🌍 [IN] chellam-fm
+https://sugu.radioca.st/stream/;stream/1
+#EXTINF:-1,🌍 [DE] Radio Gong 96.3 - Weihnachtshits -om
+https://radiogong--di--nacs-ais-lgc--09--cdn.cast.addradio.de/radiogong/channel06/mp3/high?ar-distributor=f0b7&_art=dj0yJmlwPTc3LjAuNDkuMjU1JmlkPWljc2N4bC1sNXhkZ3p4bWImdD0xNzMzNTEyMDkzJnM9Nzg2NmYyOWMjMmNjYTkzNjQwNWZkNDAyNTdjMzFmMGFmY2UwYzY1Yjk
+#EXTINF:-1,🌍 [CN] AsiaFM亚洲音乐台（HLS）
+https://ls-hw.qtfm.cn/live/4581.m3u8
+#EXTINF:-1,🌍 [UY] Sarandi 690
+https://radiolatina.live:10977/sarandi
+#EXTINF:-1,🌍 [DO] Tropical 100 Salsa
+https://stream-107.zeno.fm/cjgfujr8yhbvv?zs=VsqKiPTASc-XIz7P9HnYjQ
+#EXTINF:-1,🌍 [GB] Magic Radio UK
+https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag
+#EXTINF:-1,🌍 [US] KEXP
+https://kexp.streamguys1.com/kexp160.aac?listenerid=f4bcb5c771d830fbdd4195088a946ea6&awparams=companionAds%3Atrue
+#EXTINF:-1,🌍 [ES] Canal Sur Radio Sevilla
+https://rtva-live-radio.flumotion.com/rtva/csrsev.mp3
+#EXTINF:-1,🌍 [IN] Kalai Fm-TAMIL
+https://stream.zenolive.com/2vghnwshsqzuv.aac
+#EXTINF:-1,🌍 [CA] CIRV-HD3 88.9 "Thaalam FM"(Tamil Stream) Toronto, ON
+http://ec4.yesstreaming.net:1990/stream
+#EXTINF:-1,🌍 [DE] WDR4
+http://wdr-wdr4-live.icecast.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [FO] KVF - Tingvarp
+http://netvarp.kringvarp.fo:4443/tingvarp
+#EXTINF:-1,🌍 [CH] 1.fm classic rock
+https://strm112.1.fm/crock_mobile_mp3
+#EXTINF:-1,🌍 [CO] Paisa Estereo
+http://radiolatina.info:7094/
+#EXTINF:-1,🌍 [IT] MC2
+https://stream.rcs.revma.com/fxp289cp81uvv.xspf
+#EXTINF:-1,🌍 [HR] Antena Xmas
+https://audio.social3.hr/listen/antena_rock/radio.mp3
+#EXTINF:-1,🌍 [US] EROTICA LOUNGE
+https://stream.zeno.fm/89asra0sfa0uv
+#EXTINF:-1,🌍 [AU] Smooth FM 95.3 - Sydney - 95.3 FM (AAC+ 320k)
+http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH953_AAC320.aac
+#EXTINF:-1,🌍 [GB] Radio England - Pumpkin FM
+https://cast2.asurahosting.com/proxy/radioengland/stream
+#EXTINF:-1,🌍 [DE] - 0 N - Classic Rock on Radio
+https://0n-classicrock.radionetz.de/0n-classicrock.mp3
+#EXTINF:-1,🌍 [LB] Naim Halawe
+https://streamer.radio.co/sf2fa6ce9d/listen
+#EXTINF:-1,🌍 [AE] Classical Radio - London Symphony Orchestra
+https://drive.uber.radio/uber/crlso/icecast.audio
+#EXTINF:-1,🌍 [GB] LBC London (London stream) MP3
+http://media-ice.musicradio.com/LBCLondonMP3Low
+#EXTINF:-1,🌍 [GB] Gold AM 1548 London
+http://media-ice.musicradio.com/GoldMP3
+#EXTINF:-1,🌍 [BY] Радио Могилёв
+https://stream2.datacenter.by/tvrmogilev
+#EXTINF:-1,🌍 [NL] Xmas Radio
+https://stream.tbmp.nl:8000/xmasradiohigh.mp3
+#EXTINF:-1,🌍 [SI] Radio Capris 90 DANCE
+http://stream02.exit.si:8000/MEGAMIX?
+#EXTINF:-1,🌍 [FR] croonerradio julioiglesias
+http://croonerradio_julioiglesias.ice.infomaniak.ch/croonerradio-julioiglesias-midfi.mp3
+#EXTINF:-1,🌍 [GR] Mousikos 98.6
+http://netradio.live24.gr/derty1000
+#EXTINF:-1,🌍 [BR] Rádio Super Brega
+https://stm7.xcast.com.br:10142/stream
+#EXTINF:-1,🌍 [RO] Magic Viva Italia
+https://dc.digi.live.kissfm.ro/magic-viva-italia
+#EXTINF:-1,🌍 [ID] Prambors Bandung 98.4 FM
+https://stream-pd-bdg.dimasalfaridzi.my.id/prambors
+#EXTINF:-1,🌍 [PL] Radio Yanosik
+https://stream.rcs.revma.com/7vhveccrnquvv
+#EXTINF:-1,🌍 [CA] Boom Tamil
+https://streaming.boomtamil.com/Toronto
+#EXTINF:-1,🌍 [PL] Chilli ZET Covers
+https://ch02.cdn.eurozet.pl/CHICOV.mp3
+#EXTINF:-1,🌍 [TH] RequestRadio เพื่อชีวิต (Alt)
+https://ozone2.javmemory.com/Forlife.mp3
+#EXTINF:-1,🌍 [CL] ADN
+https://27413.live.streamtheworld.com/ADNAAC.aac
+#EXTINF:-1,🌍 [BD] Radio Shadhin
+https://stream-157.zeno.fm/eabgu655puquv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlYWJndTY1NXB1cXV2IiwiaG9zdCI6InN0cmVhbS0xNTcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Ijh6NzR2TE5jUmJLV1pzMExqQWpYcmciLCJpYXQiOjE3Mjc1NDQwMjYsImV4cCI6MTcyNzU0NDA4Nn0.nm5A8Sbpg2aM811icSh5Au4Wigql4rOzRb0eKDW8Hz4
+#EXTINF:-1,🌍 [DE] FluxFM - Kool Kids
+http://fluxfm.streamabc.net/flx-fluxfmberlin-aacplus-64-6698635?sABC=6o29q7s7%230%23815p2o5642oq6o530n6pqop2582r6rnq%23fgernzf.syhksz.qr&aw_0_1st.playerid=streams.fluxfm.de&amsparams=playerid:streams.fluxfm.de;skey:1797904375
+#EXTINF:-1,🌍 [IN] Mukesh Radio
+https://stream-014.zeno.fm/mrcz5sus1p8uv
+#EXTINF:-1,🌍 [AR] Radio Disney (Argentina) - 94.3 FM - LRL301 - Ciudad de Buenos Aires, Argentina
+https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BAAAC.aac
+#EXTINF:-1,🌍 [RO] Radio Trandafirul Rosu -Oradea
+https://stream.zeno.fm/46mdd8ebdchvv
+#EXTINF:-1,🌍 [IE] RTÉ Gold
+https://liveaudio.rte.ie/hls-radio/gold/chunklist.m3u8
+#EXTINF:-1,🌍 [FR] Jazz Radio Contemporary Jazz
+http://jazz-wr05.ice.infomaniak.ch/jazz-wr05-128.mp3
+#EXTINF:-1,🌍 [LV] European Hit Radio - Eurochart
+http://stream.europeanhitradio.com:8000/Stream_31.aac
+#EXTINF:-1,🌍 [SK] Radio Slovensko
+https://icecast.stv.livebox.sk/slovensko_128.mp3
+#EXTINF:-1,🌍 [DE] WDR2 Ruhrgebiet
+https://wdr-radio.ard-mcdn.de/wdr/radio/wdr2ruhrgb/hls/master.m3u8
+#EXTINF:-1,🌍 [ID] Tidar Sakti FM Batu
+http://pu.klikhost.com:8770/stream
+#EXTINF:-1,🌍 [HU] Tilos Rádió FM 90.3
+http://stream.tilos.hu:8000/tilos
+#EXTINF:-1,🌍 Smooth Jazz Mix New York
+http://hestia2.cdnstream.com/1078_128?cb=696226.mp3%20streamtype=%22mp3%22
+#EXTINF:-1,🌍 [PL] Radio Yanosik Rock
+https://n02-eu2.rcs.revma.com/yghk77gym5uvv/2_7h3d99eogivj02/playlist.m3u8
+#EXTINF:-1,🌍 [GB] Greatest Hits Radio
+https://stream-mz.hellorayo.co.uk/net2national.mp3?direct=true&aw_0_1st.skey=1602676850
+#EXTINF:-1,🌍 [SA] Saudi Quran1
+http://n01.radiojar.com/0tpy1h0kxtzuv?rj-ttl=5&rj-tok=AAABjrUiYUAAxwNU2wDdcOap9w
+#EXTINF:-1,🌍 [BB] Q 100.7 FM
+http://108.178.16.190:8000/1007fm.mp3
+#EXTINF:-1,🌍 [DE] 90s90s Dance HQ
+http://streams.90s90s.de/eurodance/mp3-192/radiode/
+#EXTINF:-1,🌍 [RO] Europa FM
+https://astreaming.edi.ro:8443/EuropaFM_aac
+#EXTINF:-1,🌍 [FR] Skyrock 100% FRANÇAIS
+https://icecast.skyrock.net/s/francais_aac_64k?tvr_name=radiofr&tvr_section1=64aac
+#EXTINF:-1,🌍 [IT] RDS - Radio Dimensione Suono
+https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8
+#EXTINF:-1,🌍 [ES] Cadena 100 Vegas Altas
+https://eu1.lhdserver.es:8017/stream
+#EXTINF:-1,🌍 [CO] La Voz de Jesús
+http://stream.zeno.fm/phybdd3ph98uv
+#EXTINF:-1,🌍 [GB] Real roots radio
+https://streams.radio.co/s1df61e0af/listen
+#EXTINF:-1,🌍 [IN] Radio Jagriti 90.4 FM
+https://stream.zeno.fm/kgdue4hmffhvv
+#EXTINF:-1,🌍 [PE] Radio la inolvidable fm
+https://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4/playlist.m3u8?listeningSessionID=6941574b117acc42_9248139_F598Qfgy_dXMtYjQtcC1lLWNnMTEtYXVkaW8uY2RuLm1kc3RybS5jb206ODAwMA!!_0000006JdQ0&downloadSessionID=0&aid=68386a6e44ba64f6064b25c9&property=aiir&pid=vCkzQt26xqyiEWEr9pFao3SUO1wP9Bnd&sid=0RirczdGkUi63O3paJYxUpGaICJcKwQT&uid=TXhvN1xWKOWgtYUFU85Lp8tMnho0BSiB&es=us-b4-p-e-cg11-audio.cdn.mdstrm.com&ote=1775224405820&ot=R750hnwZDEoPTrF6aUN4bA&proto=https&pz=us&cP=128000&awCollectionId=68386a6e44ba64f6064b25c9&aw_0_1st.playerId=aiir&liveId=6839e24cf4eacd81ada4e6b4&referer=https%3A%2F%2Fwww.oigo.com%2F&propertyName=aiir&propertyType=rss-app&listenerId=TXhvN1xWKOWgtYUFU85Lp8tMnho0BSiB
+#EXTINF:-1,🌍 [US] Radio Yar PLUS
+https://stream-171.zeno.fm/2jwyo983y49vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIyand5bzk4M3k0OXZ2IiwiaG9zdCI6InN0cmVhbS0xNzEuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImxuWlJyYXZfUS1TamI0MXJEUGFZSWciLCJpYXQiOjE3MzgxMDczNzUsImV4cCI6MTczODEwNzQzNX0.s37s0rmtffdTaKEhQMIwFMUl6mxQZ6C-O54FMSjDm-8&an-uid=975551466766821786&triton-uid=cookie%3Aaa378a8e-a987-4993-9848-db8cf7da7bd4&adtonosListenerId=01JJQMBBZVVS1YHWMJMFDSY4Q4&aw_0_req_lsid=609a2ec3b6fcae06b387373c64032f16
+#EXTINF:-1,🌍 [GR] Panorama FM
+https://radio.streamings.gr/proxy/panorama?mp=%2Fstream
+#EXTINF:-1,🌍 [GR] Love Radio 97.5
+http://netradio.live24.gr/loveradio-1000
+#EXTINF:-1,🌍 [JP] Jazz Sakura (asia dream radio)
+http://kathy.torontocast.com:3330/stream/1/?esPlayer&cb=82181.mp3
+#EXTINF:-1,🌍 [TN] إذاعة ميراث الأنبياء
+https://radio.al7eah.net/8028/;
+#EXTINF:-1,🌍 [CN] 音乐家推荐
+https://rscdn.ajmide.com/r_3832/nglive_3832.m3u8
+#EXTINF:-1,🌍 [US] Lofi 24/7
+http://usa9.fastcast4u.com/proxy/jamz?mp=/1
+#EXTINF:-1,🌍 [AE] Classical Radio - John Williams (guitarist)
+https://drive.uber.radio/uber/crjohnwilliamsguitarist/icecast.audio
+#EXTINF:-1,🌍 [US] KUSC
+https://playerservices.streamtheworld.com/api/livestream-redirect/KUSCMP256.mp3
+#EXTINF:-1,🌍 [IN] kannadahits
+https://stream.zeno.fm/68snnbug8rhvv
+#EXTINF:-1,🌍 [AU] Power FM - Ballarat - 103.1 FM (MP3)
+http://playerservices.streamtheworld.com/api/livestream-redirect/BAL_POWER_FM.mp3
+#EXTINF:-1,🌍 [DE] Radio Bremen 1
+https://icecast.radiobremen.de/rb/bremeneins/live/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [PE] Mix Radio Y Mas
+https://stream.zeno.fm/4tr2na8mnchvv
+#EXTINF:-1,🌍 [PE] Radio Super Mix 105.9 Fm
+https://stream.zenolive.com/3p8e4e8p3reuv
+#EXTINF:-1,🌍 [ID] Pejuang Kopi
+https://stream.zeno.fm/sthgzynfcd0uv
+#EXTINF:-1,🌍 [ES] RNE Radio 5
+https://dispatcher.rndfnk.com/crtve/rne5/cad/mp3/high
+#EXTINF:-1,🌍 [US] KFM Radio
+https://stream.zeno.fm/1adz268xt98uv
+#EXTINF:-1,🌍 [PL] RadioCmp3.eu - Electronic Dance Music | Kanal EDM
+https://s.radiocmp3.eu/edm256
+#EXTINF:-1,🌍 [RO] Capital FM - Dance
+https://ssl.omegahost.ro:8020/stream
+#EXTINF:-1,🌍 [PL] RMF Dance
+http://31.192.216.10/DANCE
+#EXTINF:-1,🌍 [PY] Radio ABC Cardinal 730 AM
+http://sc.abc.com.py:8000/stream
+#EXTINF:-1,🌍 [BR] 98 ROCK BRASIL
+https://stm41.stmsrv.com:16614/stream?type=http&nocache=1897905694
+#EXTINF:-1,🌍 [SK] SRo1 Rádio Slovensko
+http://live.slovakradio.sk:8000/Slovensko_128.mp3
+#EXTINF:-1,🌍 [CA] 93 Radio — Infos (Français)
+https://93problems.com/api/radio/news-fr/stream.aac
+#EXTINF:-1,🌍 [IT] Dimensione Suono Soft
+https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8
+#EXTINF:-1,🌍 [IN] Golden Voice Radio
+https://stream-159.zeno.fm/s3sqemewrg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJzM3NxZW1ld3JnMHV2IiwiaG9zdCI6InN0cmVhbS0xNTkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Im9Rd195TnIyUjVXa3JWVlV5TjNLV3ciLCJpYXQiOjE
+#EXTINF:-1,🌍 [QA] Fame FM Qatar
+https://samcloud.spacial.com/api/listen?sid=122198&m=sc&rid=257535
+#EXTINF:-1,🌍 [DE] Radio Berlin 88,8
+http://dispatcher.rndfnk.com/rbb/rbb888/live/mp3/mid
+#EXTINF:-1,🌍 [CO] candela stereo 104.7 ipiales
+https://radiohd.streaminghd.co:7652/stream?ver=781755
+#EXTINF:-1,🌍 [FR] CINEMIX
+https://kathy.torontocast.com:1825/stream
+#EXTINF:-1,🌍 [CO] La Reina Cartagena 95.5 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/RNA_CARTAGENAAAC.aac
+#EXTINF:-1,🌍 [DE] WDR4 Münsterland
+https://wdr-radio.ard-mcdn.de/wdr/radio/wdr4mld/hls/master.m3u8
+#EXTINF:-1,🌍 [ES] Cafe Mambo Ibiza Radio
+http://streamer.radio.co/sd7b28e5f3/listen
+#EXTINF:-1,🌍 [CL] La Retro 80s Chile
+https://s2.radio.co:80/s9ecef4f68/listen
+#EXTINF:-1,🌍 [US] Thegooshradio Deep House
+http://eu2.fastcast4u.com:3732/stream/1/
+#EXTINF:-1,🌍 [US] Ambient Modern
+http://radio.stereoscenic.com/mod-h
+#EXTINF:-1,🌍 [RU] Eldoradio
+http://emgspb.hostingradio.ru/eldoradio64.mp3
+#EXTINF:-1,🌍 [TD] Radio Tchad
+https://strhls.streamakaci.tv/str_tchad_radio/str_tchad_radio/icecast.audio?fbclid=IwAR32Ir_eHaV-HSrh46OVT_VeTZt5KoNggoq8qzeSiAeZTJNBKKUtsSNUtcY
+#EXTINF:-1,🌍 [US] 100hitz The Mix - 80s 90s & Today's Hits
+http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1Nzc4NCwiaXNzIjoidGlzcnYifQ.pcgS3hF5YBvvbD9rJO3OMBWPgEGE037nPVwPu4hamPY%22
+#EXTINF:-1,🌍 [FR] NRJ French Hits
+https://streaming.nrjaudio.fm/ou2n9fpw5hs7
+#EXTINF:-1,🌍 [IQ] Hawa Dijlah Radio
+https://listen.radioking.com/radio/96766/stream/136030
+#EXTINF:-1,🌍 [DE] Antenne Bayern Munich City Nights
+https://stream.rockantenne.de/munich-city-nights/stream/mp3
+#EXTINF:-1,🌍 [DE] Radio Teddy - Kinderlieder
+http://streamtdy.ir-media-tec.com/kinderlieder/mp3-128/web/play.mp3
+#EXTINF:-1,🌍 [DE] NDR 1 Welle Nord Flensburg
+http://icecast.ndr.de/ndr/ndr1wellenord/flensburg/mp3/128/stream.mp3
+#EXTINF:-1,🌍 [ES] Loca FM Deep Techno
+http://s02.fjperezdj.com:8066/live
+#EXTINF:-1,🌍 [IT] Radio GLOBO
+http://globo.newradio.it/globorm128
+#EXTINF:-1,🌍 [RU] Radio of Russia - Moscow
+https://icecast-vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps
+#EXTINF:-1,🌍 [SA] Panorama FM
+https://radio-panoramafm.mbc.net/radio-panoramafm_1.m3u8
+#EXTINF:-1,🌍 [CL] Radio BBN
+https://audio-edge-es6pf.mia.g.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f
+#EXTINF:-1,🌍 [HU] Base FM
+https://icast.connectmedia.hu/5401/live.mp3
+#EXTINF:-1,🌍 [DE] ROCK ANTENNE 80er Rock (AAC)
+https://stream.rockantenne.de/80er-rock/stream/aacp
+#EXTINF:-1,🌍 [GR] 89 Rainbow Christmas
+http://n11.radiojar.com/4nwwcyesv8hvv?rj-ttl=5&rj-tok=AAABhU7fB_gAoW9W9YLC5FGQ7Q
+#EXTINF:-1,🌍 [LK] SLBC Asia Service
+http://220.247.227.6:8000/Asiastream
+#EXTINF:-1,🌍 [ES] Los 40 Catalunya
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
+#EXTINF:-1,🌍 [DE] Livestream Bibellesung Russisch
+http://segenswelle.de:8000/bibellesung-ru
+#EXTINF:-1,🌍 [NL] NPO Klassiek
+https://icecast.omroep.nl/radio4-bb-mp3
+#EXTINF:-1,🌍 [ES] Canal Sur Radio Cádiz
+https://rtva-live-radio.flumotion.com/rtva/csrcad.mp3
+#EXTINF:-1,🌍 [PL] Toksyna FM New Romantic
+http://s01.toksyna.fm:8020/
+#EXTINF:-1,🌍 [PT] RFM
+https://23603.live.streamtheworld.com/RFMAAC.aac
+#EXTINF:-1,🌍 [CH] Radio SRF Virus - Indie Rock
+http://streaming.swisstxt.ch/m/drsvirus/mp3_128
+#EXTINF:-1,🌍 [CU] Radio Caster
+https://stream.laut.fm/canalradio
+#EXTINF:-1,🌍 [ES] Canal Sur Radio Córdoba
+https://rtva-live-radio.flumotion.com/rtva/csrcor.mp3
+#EXTINF:-1,🌍 [JM] Iamjamaica Radio Station
+https://stream.zeno.fm/bkgph8d1q98uv
+#EXTINF:-1,🌍 [EC] RTP 96.5 FM
+https://streamingecuador.net:8167/radiotropicana
+#EXTINF:-1,🌍 [AE] Suno FM
+http://51.255.235.165:5476/
+#EXTINF:-1,🌍 [AT] 88.6 Hard Rock
+http://radio886.at/streams/88.6_Hard_Rock/mp3
+#EXTINF:-1,🌍 [VE] La Mega 107.3
+https://acp4.lorini.net:2050/stream
+#EXTINF:-1,🌍 [PL] Italo4you
+https://ssl-1.radiohost.pl:8018/stream
+#EXTINF:-1,🌍 [CA] CFIQ 640 "Global News Radio" Toronto, ON
+https://corus.leanstream.co/CFIQAM-MP3
+#EXTINF:-1,🌍 [AT] ORF Radio Oberösterreich | HQ
+https://orf-live.ors-shoutcast.at/ooe-q2a
+#EXTINF:-1,🌍 [IQ] M Radio 105.5 FM
+https://usa13.fastcast4u.com/proxy/mradio02?mp=%2F1
+#EXTINF:-1,🌍 [VE] Baladas Románticas De Ayer Y Hoy
+https://stream.zeno.fm/9ocjj1twrwbuv
+#EXTINF:-1,🌍 [MY] Klasik FM 101,1 MHz
+http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3
+#EXTINF:-1,🌍 [IT] Radio 80 Afro
+https://sphera.fluidstream.eu/r80_afro.mp3
+#EXTINF:-1,🌍 [BO] Radio Éxito (Bolivia)
+https://cast6.my-control-panel.com/proxy/radiostr/;
+#EXTINF:-1,🌍 [GR] Backtorave.com - Old School Techno Rave
+https://radiospromo.com/listen/tracksaudio.com_-_old_school/radio.mp3
+#EXTINF:-1,🌍 [ID] Dangdut2
+https://stream.zeno.fm/vwhplynnpfjtv
+#EXTINF:-1,🌍 [CU] Radio Cristiana Cuba
+https://stream.zeno.fm/f2fzx88xcfhvv
+#EXTINF:-1,🌍 [ZA] Radio Roepsein
+https://fm1.cvdrbroadcastsolutions.com:8443/radio_roepsein.aac
+#EXTINF:-1,🌍 [ID] B 104.6 FM
+https://play.bilitonesefm.com/listen/radiobfm/stream
+#EXTINF:-1,🌍 [RS] Radio Beograd 2 link 2
+https://rtsradio-live.morescreens.com/RTS_2_002/playlist.m3u8
+#EXTINF:-1,🌍 [IT] RTL 102.5 Disco
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8
+#EXTINF:-1,🌍 [BR] Antena 1 Rio de Janeiro, RJ (ZYD 463, 103,7 MHz FM)
+http://a1rj.streams.com.br:7801/sm
+#EXTINF:-1,🌍 [RU] SpaceSynth.Ru Online Radio
+https://myradio24.org/1987
+#EXTINF:-1,🌍 [GR] Rock Melodic Radio
+http://live.rockmelodic-radio.com:8124/stream
+#EXTINF:-1,🌍 Hitradio RTL Sachsen - Weihnachtsradio
+https://hermes.bcs-systems.de/hitradio-rtl_XMAS_192k_mp3
+#EXTINF:-1,🌍 [UA] Мелодія FM Disco
+https://tavr.tvstitch.com/MelodiaFM_Disco
+#EXTINF:-1,🌍 [FR] Generations Reggaeton
+http://generations-rgton.ice.infomaniak.ch/generations-rgton.mp3
+#EXTINF:-1,🌍 [RU] Russian Punk rock
+http://79.120.77.11:8000/punkru
+#EXTINF:-1,🌍 [ID] X channel ID
+https://stream.xradio.co.id/xchannelid
+#EXTINF:-1,🌍 [RU] Record Neurofunk
+https://radiorecord.hostingradio.ru/neurofunk96.aacp
+#EXTINF:-1,🌍 [BO] Radio Ciudad
+http://streamingenbolivia.com/8002/stream
+#EXTINF:-1,🌍 [BD] Radio Foorti
+https://radiofoorti.fm/api/stream
+#EXTINF:-1,🌍 [ES] Catalunya Ràdio Exclusiu
+https://directes-radio-int.3catdirectes.cat/live-content/radio-oca-hls/master.m3u8
+#EXTINF:-1,🌍 [ZA] Radio Overvaal
+https://cast3.my-control-panel.com/proxy/overvaalstereo/stream
+#EXTINF:-1,🌍 [SG] CNA 938 Live Singapore
+http://28443.live.streamtheworld.com/938NOW_PREM_SC
+#EXTINF:-1,🌍 [KW] Quran Radio راديو القرآن - Muhammad Al-Minshawi محمد صديق المنشاوي
+https://radio.mp3islam.com/listen/minshawi/radio.mp3
+#EXTINF:-1,🌍 [NL] Sky Radio 80's Hits
+http://playerservices.streamtheworld.com/api/livestream-redirect/SRGSTR04.mp3
+#EXTINF:-1,🌍 [HR] Top Radio
+http://c5.hostingcentar.com:8000/streams/topradio/
+#EXTINF:-1,🌍 [PE] Radio All Star rock & pop on line
+https://stream.zeno.fm/hqrcu57xrbruv
+#EXTINF:-1,🌍 [AE] Emarat fm
+https://admn-radio-cdn-lb.starzplayarabia.com/out/v1/admn_radio_enc/emarat_fm/emarat_fm_hls_nd/index.m3u8
+#EXTINF:-1,🌍 [HR] Naxi House
+http://naxidigital-house128.streaming.rs:8000/
+#EXTINF:-1,🌍 [BR] Kiss FM São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFMAAC.aac?1655609055880
+#EXTINF:-1,🌍 [TG] The Victory Voice Channel
+https://stream.zeno.fm/n52bc0qyss8uv
+#EXTINF:-1,🌍 [KZ] NS-Rock
+https://icecast.ns.kz/radions
+#EXTINF:-1,🌍 [ID] Radio Campursari Yogyakarta
+https://a8.siar.us/listen/campursari/stream
+#EXTINF:-1,🌍 [HR] Radio Deejay HR
+http://live.deejay.hr:7002/;
+#EXTINF:-1,🌍 [RU] soundpark deep
+https://h.getradio.me/spdeep/hls.m3u8
+#EXTINF:-1,🌍 [KE] Classic 105
+https://classic105-atunwadigital.streamguys1.com/classic105
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Muhammad Jibreel
+https://serverkw.quran-uni.com:8160/;
+#EXTINF:-1,🌍 [RO] ProFM
+https://edge126.rcs-rds.ro/profm/profm.mp3
+#EXTINF:-1,🌍 [KY] Rooster 101
+https://rooster101-hurleysmedia.radioca.st/stream
+#EXTINF:-1,🌍 [IQ] New Life Radio
+https://s2.radio.co/sd3c7f8539/listen
+#EXTINF:-1,🌍 [AE] Exclusively The Doors
+https://streaming.exclusive.radio/er-app/doors/icecast.audio
+#EXTINF:-1,🌍 [BY] Lider FM
+https://icecast.lider-fm.by/liderfm
+#EXTINF:-1,🌍 [RU] Радио Книга
+http://bookradio.hostingradio.ru:8069/fm
+#EXTINF:-1,🌍 [PE] Radio Cumbia Mix
+https://mdstrm.com/audio/6598b6ab95a235085823b24f/icecast.audio
+#EXTINF:-1,🌍 [HU] RadioOne - Trance
+https://stream.radioone.hu/ch1
+#EXTINF:-1,🌍 [CA] CHGA - 97.3 FM
+https://arcq.streamb.live/SB00209?nocache=1745828962507
+#EXTINF:-1,🌍 [BR] bandnews fm sp
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1,🌍 [KW] Quran Recitation by Sheikh Yasser Al-Dosari
+https://serverkw.quran-uni.com:8168/;
+#EXTINF:-1,🌍 [US] EDM Sessions
+https://s2.radio.co/s30844a0f4/listen
+#EXTINF:-1,🌍 [DE] RADIO BOB! BOBs Alternative Rock
+http://streams.radiobob.de/bob-alternative/mp3-192/streams.radiobob.de/
+#EXTINF:-1,🌍 [FR] Radio Krimi
+https://radio13.pro-fhi.net/flux-nwsimjda2/stream
+#EXTINF:-1,🌍 [SG] UFM 100.3 Radio
+http://playerservices.streamtheworld.com/api/livestream-redirect/UFM_1003AAC.aac
+#EXTINF:-1,🌍 [MX] El Fonógrafo, Música las 24 horas (elfonografo.mx) - Online - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XEJP_AM_SC
+#EXTINF:-1,🌍 [RU] Русское Радио
+https://rusradio.hostingradio.ru/rusradio128.mp3
+#EXTINF:-1,🌍 [PE] Pop latino retro Radio online
+https://stream-287.surfernetwork.com/rbpepvx2dxhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYnBlcHZ4MmR4aHZ2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InEzVGZBdDRQUlltZTFORlI4M0tWV2ciLCJpYXQiOjE3ODU3MTA2NzgsImV4cCI6MTc4NTcxMDczOH0.sZFfGWcEQbxWlba-2MS-_2UeJ2JteGDWpVakDBOnvwk
+#EXTINF:-1,🌍 [RU] BigTunesRadio - Trance
+https://bigtunesradio.com:8003/trance.mp3?1712236520795
+#EXTINF:-1,🌍 [FR] Rire & Chansons All Stars
+https://streaming.nrjaudio.fm/ou3kk4uizv6i
+#EXTINF:-1,🌍 [IR] ParsToday Radio English
+https://live4.presstv.ir/irib/irib8/playlist.m3u8
+#EXTINF:-1,🌍 [GR] stokokkino
+http://stream.radiojar.com/kokkino-ath.mp3
+#EXTINF:-1,🌍 [RU] Маруся ФМ
+https://listen.vdfm.ru:8000/marusya
+#EXTINF:-1,🌍 [CL] Distorsion FM FLAC
+https://radioemisoras.cl/distorsion.flac
+#EXTINF:-1,🌍 [BR] Rádio Metropolitana 98.5 FM
+https://ice.fabricahost.com.br/metropolitana985sp
+#EXTINF:-1,🌍 [PE] Radio Kebuena
+https://panel.innovatestream.pe:10970/stream
+#EXTINF:-1,🌍 [HR] Top Radio
+https://c5.hostingcentar.com/streams/topradio/
+#EXTINF:-1,🌍 [FR] RFI Russia
+https://rfiukraine.ice.infomaniak.ch/rfiukraine-96.mp3

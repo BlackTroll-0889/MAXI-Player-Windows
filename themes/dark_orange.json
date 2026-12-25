@@ -1,0 +1,9 @@
+{
+  "name": "Класичний AIMP (Карбон + Помаранч)",
+  "accent": "#ff8800",
+  "text_main": "#f0f4f8",
+  "border": "#3a3f4b",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #23272e, stop:0.5 #171a1f, stop:1 #101216)",
+  "bg_panel": "qlineargradient(x1:0, y1:0, x2:1, y2:1, stop:0 #14171c, stop:1 #0c0e12)",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #2f3540, stop:1 #1e2229)"
+}

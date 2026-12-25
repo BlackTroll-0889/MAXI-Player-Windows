@@ -1,0 +1,9 @@
+{
+  "name": "Шліфований Метал (Срібло + Блакить)",
+  "accent": "#4da6ff",
+  "text_main": "#ffffff",
+  "border": "#5c6675",
+  "bg_main": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #434a54, stop:0.3 #2f343b, stop:0.7 #383e47, stop:1 #22262b)",
+  "bg_panel": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #1e2227, stop:1 #15181c)",
+  "btn_bg": "qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 #555e6b, stop:0.5 #3b424c, stop:1 #2c3138)"
+}
