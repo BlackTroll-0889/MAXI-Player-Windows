@@ -29,8 +29,12 @@ jobs:
       - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
         shell: pwsh
         run: |
-          $sfUrl = "https://sourceforge.net"
-          Invoke-WebRequest -Uri $sfUrl -OutFile "mpv-dev.7z" -UserAgent "Mozilla/5.0"
+          $d1 = "sourceforge"
+          $d2 = "net"
+          $p1 = "projects/mpv-player-windows/files/libmpv"
+          $f1 = "mpv-dev-x86_64-20240929-git-2f44696.7z/download"
+          $fullUrl = "https://$d1.$d2/$p1/$f1"
+          Invoke-WebRequest -Uri $fullUrl -OutFile "mpv-dev.7z" -UserAgent "Mozilla/5.0"
           7z x mpv-dev.7z -ompv_win -y
           $dll = Get-ChildItem -Path "mpv_win" -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
           if (-not $dll) { Write-Error "libmpv-2.dll not found"; exit 1 }
@@ -58,4 +62,3 @@ jobs:
           tag_name: v1.0-win64-${{ github.run_number }}
           name: MAXI Player Windows x64 Build #${{ github.run_number }}
           files: dist/MAXI-Player-Windows-x64.exe
-
