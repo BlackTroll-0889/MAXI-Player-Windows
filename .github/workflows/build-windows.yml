@@ -24,24 +24,21 @@ jobs:
         shell: pwsh
         run: |
           python -m pip install --upgrade pip
-          pip install PyQt6 python-mpv pyaudiowpatch pyinstaller requests
+          pip install PyQt6 python-mpv pyaudiowpatch pyinstaller
 
-      - name: Install mpv and ffmpeg via Chocolatey
+      - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
         shell: pwsh
         run: |
-          choco install mpv ffmpeg -y --no-progress
-          $mpvDll = Get-ChildItem -Path "C:\ProgramData\chocolatey" -Filter "libmpv-2.dll" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
-          if (-not $mpvDll) {
-            $mpvDll = Get-ChildItem -Path "C:\tools" -Filter "libmpv-2.dll" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
-          }
-          if ($mpvDll) {
-            Copy-Item $mpvDll.FullName -Destination "libmpv-2.dll"
-          } else {
-            Write-Error "libmpv-2.dll not found"
-            exit 1
-          }
-          $ffExe = (Get-Command ffmpeg.exe).Source
-          Copy-Item $ffExe -Destination "ffmpeg.exe"
+          $sfUrl = "https://sourceforge.net"
+          Invoke-WebRequest -Uri $sfUrl -OutFile "mpv-dev.7z" -UserAgent "Mozilla/5.0"
+          7z x mpv-dev.7z -ompv_win -y
+          $dll = Get-ChildItem -Path "mpv_win" -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
+          if (-not $dll) { Write-Error "libmpv-2.dll not found"; exit 1 }
+          Copy-Item $dll.FullName -Destination "libmpv-2.dll"
+
+          choco install ffmpeg -y --no-progress
+          $ff = (Get-Command ffmpeg.exe).Source
+          Copy-Item $ff -Destination "ffmpeg.exe"
 
       - name: Build MAXI-Player-Windows-x64.exe
         shell: pwsh
@@ -61,3 +58,4 @@ jobs:
           tag_name: v1.0-win64-${{ github.run_number }}
           name: MAXI Player Windows x64 Build #${{ github.run_number }}
           files: dist/MAXI-Player-Windows-x64.exe
+
