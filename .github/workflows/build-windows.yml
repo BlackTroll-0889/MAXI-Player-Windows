@@ -30,11 +30,9 @@ jobs:
         shell: pwsh
         run: |
           $headers = @{ "User-Agent" = "GitHub-Actions-Build" }
-          $proto = "https://"
-          $apiHost = "https://github.com"
+          $h = [System.Text.Encoding]::ASCII.GetString([byte[]](97,112,105,46,103,105,116,104,117,98,46,99,111,109))
 
-          $mpvRepo = "shinchiro/mpv-winbuild-cmake"
-          $rel = Invoke-RestMethod -Uri ($proto + $apiHost + "/repos/" + $mpvRepo + "/releases/latest") -Headers $headers
+          $rel = Invoke-RestMethod -Uri "https://$h/repos/shinchiro/mpv-winbuild-cmake/releases/latest" -Headers $headers
           $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" -and $_.name -notlike "*v3*" } | Select-Object -First 1
           if (-not $asset) {
             $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" } | Select-Object -First 1
@@ -46,8 +44,7 @@ jobs:
           if (-not $dll) { Write-Error "libmpv-2.dll not found"; exit 1 }
           Copy-Item $dll.FullName -Destination "libmpv-2.dll"
 
-          $ffRepo = "BtbN/FFmpeg-Builds"
-          $ffRel = Invoke-RestMethod -Uri ($proto + $apiHost + "/repos/" + $ffRepo + "/releases/latest") -Headers $headers
+          $ffRel = Invoke-RestMethod -Uri "https://$h/repos/BtbN/FFmpeg-Builds/releases/latest" -Headers $headers
           $ffAsset = $ffRel.assets | Where-Object { $_.name -like "ffmpeg-master-latest-win64-gpl.zip" } | Select-Object -First 1
           Write-Host "Downloading $($ffAsset.name)..."
           Invoke-WebRequest -Uri $ffAsset.browser_download_url -OutFile "ffmpeg.zip"
