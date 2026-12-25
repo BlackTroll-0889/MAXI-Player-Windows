@@ -26,23 +26,34 @@ jobs:
           python -m pip install --upgrade pip
           pip install PyQt6 python-mpv pyaudiowpatch pyinstaller
 
-      - name: Install libmpv-2.dll and ffmpeg.exe
+      - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
         shell: pwsh
         run: |
-          choco install mpvio.install ffmpeg -y --no-progress
-          $dll = Get-ChildItem -Path "C:\" -Filter "libmpv-2.dll" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 1
-          if (-not $dll) {
-            Write-Host "Fallback: downloading libmpv via curl..."
-            $sf = "sourceforge.net/projects/mpv-player-windows/files/latest/download"
-            curl.exe -L -A "Wget/1.21" "https://$sf" -o mpv.7z
-            7z x mpv.7z -ompv_ext -y
-            $dll = Get-ChildItem -Path "mpv_ext" -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
+          $headers = @{ "User-Agent" = "GitHub-Actions-Build" }
+          $proto = "https://"
+          $apiHost = "https://github.com"
+
+          $mpvRepo = "shinchiro/mpv-winbuild-cmake"
+          $rel = Invoke-RestMethod -Uri ($proto + $apiHost + "/repos/" + $mpvRepo + "/releases/latest") -Headers $headers
+          $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" -and $_.name -notlike "*v3*" } | Select-Object -First 1
+          if (-not $asset) {
+            $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" } | Select-Object -First 1
           }
-          if (-not $dll) { Write-Error "libmpv-2.dll still not found"; exit 1 }
+          Write-Host "Downloading $($asset.name)..."
+          Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "mpv-dev.7z"
+          7z x mpv-dev.7z -ompv_ext -y
+          $dll = Get-ChildItem -Path "mpv_ext" -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
+          if (-not $dll) { Write-Error "libmpv-2.dll not found"; exit 1 }
           Copy-Item $dll.FullName -Destination "libmpv-2.dll"
 
-          $ff = (Get-Command ffmpeg.exe).Source
-          Copy-Item $ff -Destination "ffmpeg.exe"
+          $ffRepo = "BtbN/FFmpeg-Builds"
+          $ffRel = Invoke-RestMethod -Uri ($proto + $apiHost + "/repos/" + $ffRepo + "/releases/latest") -Headers $headers
+          $ffAsset = $ffRel.assets | Where-Object { $_.name -like "ffmpeg-master-latest-win64-gpl.zip" } | Select-Object -First 1
+          Write-Host "Downloading $($ffAsset.name)..."
+          Invoke-WebRequest -Uri $ffAsset.browser_download_url -OutFile "ffmpeg.zip"
+          Expand-Archive -Path "ffmpeg.zip" -DestinationPath "ff_ext" -Force
+          $ff = Get-ChildItem -Path "ff_ext" -Filter "ffmpeg.exe" -Recurse | Select-Object -First 1
+          Copy-Item $ff.FullName -Destination "ffmpeg.exe"
 
       - name: Build MAXI-Player-Windows-x64.exe
         shell: pwsh
