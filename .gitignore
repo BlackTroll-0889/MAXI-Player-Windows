@@ -8,3 +8,7 @@ build/
 dist/
 release_pkgs/
 *.spec
+__pycache__/
+*.py[cod]
+build/
+dist/

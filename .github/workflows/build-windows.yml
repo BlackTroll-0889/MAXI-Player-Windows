@@ -43,6 +43,13 @@ jobs:
           python -c "from ui.shell import CustomAimpShell; print('ui.shell import OK')"
           pyinstaller --noconfirm MAXI-Player-Windows-x64.spec
           $found = pyi-archive_viewer -r -l dist/MAXI-Player-Windows-x64.exe | Select-String 'ui\.shell'
+          $all = pyi-archive_viewer -r -l dist/MAXI-Player-Windows-x64.exe
+          foreach ($req in @('ui.shell', 'core.engine', 'libmpv-2.dll', 'ffmpeg.exe')) {
+            if (-not ($all | Select-String ([regex]::Escape($req)))) {
+              Get-Content build/MAXI-Player-Windows-x64/warn-*.txt -ErrorAction SilentlyContinue
+              throw "Missing required component in EXE: $req"
+            }
+          }
           if (-not $found) {
             Get-Content build/MAXI-Player-Windows-x64/warn-*.txt -ErrorAction SilentlyContinue | Select-String 'ui'
             throw "ui.shell not found in EXE"

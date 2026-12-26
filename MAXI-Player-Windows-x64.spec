@@ -1,4 +1,6 @@
 # -*- mode: python ; coding: utf-8 -*-
+import os, sys
+sys.path.insert(0, SPECPATH)
 from PyInstaller.utils.hooks import collect_submodules
 
 hidden = collect_submodules('ui') + collect_submodules('core') + [
@@ -8,7 +10,7 @@ hidden = collect_submodules('ui') + collect_submodules('core') + [
 
 a = Analysis(
     ['main.py'],
-    pathex=['.'],
+    pathex=[SPECPATH],
     binaries=[('libmpv-2.dll', '.'), ('ffmpeg.exe', '.')],
     datas=[('themes', 'themes'), ('radio_ukraine.m3u8', '.'), ('radio_world.m3u8', '.')],
     hiddenimports=hidden,
