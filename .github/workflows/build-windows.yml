@@ -57,6 +57,9 @@ jobs:
         run: |
           pyinstaller --noconfirm --onefile --windowed `
             --name "MAXI-Player-Windows-x64" `
+            --paths=. `
+            --collect-submodules ui `
+            --collect-submodules core `
             --add-data "themes;themes" `
             --add-data "radio_ukraine.m3u8;." `
             --add-data "radio_world.m3u8;." `
