@@ -20,3 +20,10 @@ python main.py
 ```
 
 *© 2026 Black Troll AI. Всі права захищено.*
+
+
+## 🎨 Галерея тем оформлення (44 скіни)
+
+![Галерея тем MAXI Player](themes_gallery.png)
+
+*Приклади скінів: OLED Pure Black, Cyber Neon, Retro Winamp, Matrix Emerald, Acid Hazard Yellow, Synthwave 84, Snow Minimal Light та Ruby Gold.*
