@@ -25,6 +25,15 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install PyQt6 python-mpv pyaudiowpatch pyinstaller
+            --paths=. `
+            --collect-submodules ui `
+            --collect-submodules core `
+            --hidden-import=ui.shell `
+            --hidden-import=ui.visualizer `
+            --hidden-import=ui.pro_features `
+            --hidden-import=ui.radio_catalog `
+            --hidden-import=core.engine `
+            --hidden-import=core.mpris `
 
       - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
         shell: pwsh
