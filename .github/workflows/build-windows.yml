@@ -1,63 +1,61 @@
 name: Build MAXI-Player Windows x64 (.exe)
-
 on:
   push:
     branches: [ main ]
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   build-windows:
     runs-on: windows-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python 3.11
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Install Python dependencies
+      - name: Install deps
         shell: pwsh
         run: |
           python -m pip install --upgrade pip
           pip install PyQt6 python-mpv pyaudiowpatch pyinstaller
-
-      - name: Download libmpv-2.dll and ffmpeg.exe (Windows x64)
+      - name: Download libmpv and ffmpeg
         shell: pwsh
         run: |
           $headers = @{ "User-Agent" = "GitHub-Actions-Build" }
           $h = [System.Text.Encoding]::ASCII.GetString([byte[]](97,112,105,46,103,105,116,104,117,98,46,99,111,109))
-
           $rel = Invoke-RestMethod -Uri "https://$h/repos/shinchiro/mpv-winbuild-cmake/releases/latest" -Headers $headers
           $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" -and $_.name -notlike "*v3*" } | Select-Object -First 1
-          if (-not $asset) {
-            $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" } | Select-Object -First 1
-          }
-          Write-Host "Downloading $($asset.name)..."
+          if (-not $asset) { $asset = $rel.assets | Where-Object { $_.name -like "mpv-dev-x86_64-*.7z" } | Select-Object -First 1 }
           Invoke-WebRequest -Uri $asset.browser_download_url -OutFile "mpv-dev.7z"
           7z x mpv-dev.7z -ompv_ext -y
           $dll = Get-ChildItem -Path "mpv_ext" -Filter "libmpv-2.dll" -Recurse | Select-Object -First 1
-          if (-not $dll) { Write-Error "libmpv-2.dll not found"; exit 1 }
           Copy-Item $dll.FullName -Destination "libmpv-2.dll"
-
           $ffRel = Invoke-RestMethod -Uri "https://$h/repos/BtbN/FFmpeg-Builds/releases/latest" -Headers $headers
           $ffAsset = $ffRel.assets | Where-Object { $_.name -like "ffmpeg-master-latest-win64-gpl.zip" } | Select-Object -First 1
-          Write-Host "Downloading $($ffAsset.name)..."
           Invoke-WebRequest -Uri $ffAsset.browser_download_url -OutFile "ffmpeg.zip"
           Expand-Archive -Path "ffmpeg.zip" -DestinationPath "ff_ext" -Force
           $ff = Get-ChildItem -Path "ff_ext" -Filter "ffmpeg.exe" -Recurse | Select-Object -First 1
           Copy-Item $ff.FullName -Destination "ffmpeg.exe"
-
-      - name: Build MAXI-Player-Windows-x64.exe
+      - name: Verify and Build
         shell: pwsh
         run: |
+          $env:PYTHONPATH = "."
+          python -c "from ui.shell import CustomAimpShell; print('ui.shell import OK')"
           pyinstaller --noconfirm MAXI-Player-Windows-x64.spec
-
-      - name: Create Release and Upload EXE
+          $found = pyi-archive_viewer -r -l dist/MAXI-Player-Windows-x64.exe | Select-String 'ui\.shell'
+          if (-not $found) {
+            Get-Content build/MAXI-Player-Windows-x64/warn-*.txt -ErrorAction SilentlyContinue | Select-String 'ui'
+            throw "ui.shell not found in EXE"
+          }
+          Write-Host "Verified: $found"
+      - name: Upload warn logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pyinstaller-warn-logs
+          path: build/MAXI-Player-Windows-x64/warn-*.txt
+          if-no-files-found: ignore
+      - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: v1.0-win64-${{ github.run_number }}
