@@ -839,11 +839,22 @@ class CustomAimpShell(QWidget):
                     s_sl.blockSignals(True); s_sl.setValue(v); s_sl.blockSignals(False)
                 self.update_dsp(); last_idx = st.get("last_idx", -1)
             except Exception: pass
+        res_dirs = [getattr(sys, "_MEIPASS", ""), os.path.dirname(sys.executable), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
+        for tab_title, fname in [("🇺🇦 Радіо Україна", "radio_ukraine.m3u8"), ("🌍 Радіо Світ", "radio_world.m3u8")]:
+            if not self.playlists.get(tab_title):
+                for d in res_dirs:
+                    fp = os.path.join(d, fname) if d else ""
+                    if fp and os.path.exists(fp):
+                        tracks = import_m3u(fp)
+                        if tracks:
+                            self.playlists[tab_title] = tracks
+                        break
         for name in self.playlists: self._create_tab(name)
         if self.tabs.count() > 0:
             self.cur_tab = self.tabs.tabText(0).split(" (")[0]
             self.refresh_list()
         if self.cfg.get("autoplay", False) and last_idx >= 0: self.play_idx(last_idx)
+
 
     def save_state(self):
         os.makedirs(os.path.dirname(self.state_file), exist_ok=True)
