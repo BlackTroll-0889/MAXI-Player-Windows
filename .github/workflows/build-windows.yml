@@ -58,30 +58,7 @@ jobs:
       - name: Build Windows Installer (Inno Setup)
         shell: pwsh
         run: |
-          @"
-          [Setup]
-          AppName=MAXI Player
-          AppVersion=1.0.3
-          AppPublisher=Black Troll AI
-          DefaultDirName={autopf}\MAXI Player
-          DefaultGroupName=MAXI Player
-          OutputDir=dist
-          OutputBaseFilename=MAXI-Player-Setup-x64
-          Compression=none
-          SolidCompression=no
-          ArchitecturesAllowed=x64compatible
-          ArchitecturesInstallIn64BitMode=x64compatible
-
-          [Files]
-          Source: "dist\MAXI-Player-Windows-x64.exe"; DestDir: "{app}"; Flags: ignoreversion nocompression
-
-          [Icons]
-          Name: "{group}\MAXI Player"; Filename: "{app}\MAXI-Player-Windows-x64.exe"
-          Name: "{autodesktop}\MAXI Player"; Filename: "{app}\MAXI-Player-Windows-x64.exe"
-
-          [Run]
-          Filename: "{app}\MAXI-Player-Windows-x64.exe"; Description: "Launch MAXI Player"; Flags: nowait postinstall skipifsilent
-          "@ | Out-File -FilePath installer.iss -Encoding ascii
+          python -c "open('installer.iss','w',encoding='ascii').write('[Setup]\nAppName=MAXI Player\nAppVersion=1.0.3\nAppPublisher=Black Troll AI\nDefaultDirName={autopf}\\MAXI Player\nDefaultGroupName=MAXI Player\nOutputDir=dist\nOutputBaseFilename=MAXI-Player-Setup-x64\nCompression=none\nSolidCompression=no\nArchitecturesAllowed=x64compatible\nArchitecturesInstallIn64BitMode=x64compatible\n\n[Files]\nSource: \"dist\\MAXI-Player-Windows-x64.exe\"; DestDir: \"{app}\"; Flags: ignoreversion nocompression\n\n[Icons]\nName: \"{group}\\MAXI Player\"; Filename: \"{app}\\MAXI-Player-Windows-x64.exe\"\nName: \"{autodesktop}\\MAXI Player\"; Filename: \"{app}\\MAXI-Player-Windows-x64.exe\"\n\n[Run]\nFilename: \"{app}\\MAXI-Player-Windows-x64.exe\"; Description: \"Launch MAXI Player\"; Flags: nowait postinstall skipifsilent\n')"
           iscc installer.iss
       - name: Upload warn logs
         if: always()
@@ -98,4 +75,3 @@ jobs:
           files: |
             dist/MAXI-Player-Windows-x64.exe
             dist/MAXI-Player-Setup-x64.exe
-
