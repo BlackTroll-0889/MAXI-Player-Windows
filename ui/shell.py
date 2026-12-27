@@ -450,6 +450,41 @@ class CustomAimpShell(QWidget):
         self.refresh_list()
         if files and self.cur_idx < 0: self.play_idx(0)
 
+    def dragEnterEvent(self, e):
+        if e.mimeData().hasUrls():
+            e.acceptProposedAction()
+
+    def dropEvent(self, e):
+        if not e.mimeData().hasUrls():
+            return
+        exts = (".mp3", ".flac", ".ogg", ".wav", ".m4a", ".opus", ".aac", ".wma", ".webm")
+        added = 0
+        for u in e.mimeData().urls():
+            p = u.toLocalFile()
+            if not p or not os.path.exists(p):
+                continue
+            if os.path.isdir(p):
+                for r, _, names in os.walk(p):
+                    for n in sorted(names):
+                        if n.lower().endswith(exts):
+                            self.playlists.setdefault(self.cur_tab, []).append({"title": n, "uri": os.path.join(r, n)})
+                            added += 1
+            elif p.lower().endswith(".cue"):
+                tracks = parse_cue(p)
+                self.playlists.setdefault(self.cur_tab, []).extend(tracks)
+                added += len(tracks)
+            elif p.lower().endswith((".m3u8", ".m3u")):
+                tracks = import_m3u(p)
+                self.playlists.setdefault(self.cur_tab, []).extend(tracks)
+                added += len(tracks)
+            elif p.lower().endswith(exts):
+                self.playlists.setdefault(self.cur_tab, []).append({"title": os.path.basename(p), "uri": p})
+                added += 1
+        if added:
+            self.refresh_list()
+            if self.cur_idx < 0:
+                self.play_idx(0)
+        e.acceptProposedAction()
     def add_dir(self):
         sd = os.path.expanduser("~/Музика") if os.path.exists(os.path.expanduser("~/Музика")) else os.path.expanduser("~")
         d = QFileDialog.getExistingDirectory(self, "Папка з музикою", sd, QFileDialog.Option.ShowDirsOnly | QFileDialog.Option.DontUseNativeDialog)
