@@ -11,6 +11,7 @@ from PyQt6.QtGui import QIcon
 from ui.shell import CustomAimpShell
 
 app = QApplication(sys.argv)
+app.setStyle("Fusion")
 locale.setlocale(locale.LC_NUMERIC, 'C')
 
 icon_p = os.path.expanduser("~/.local/share/icons/maxi-player-v2.svg")
