@@ -55,6 +55,33 @@ jobs:
             throw "ui.shell not found in EXE"
           }
           Write-Host "Verified: $found"
+      - name: Build Windows Installer (Inno Setup)
+        shell: pwsh
+        run: |
+          @"
+          [Setup]
+          AppName=MAXI Player
+          AppVersion=1.0.3
+          AppPublisher=Black Troll AI
+          DefaultDirName={autopf}\MAXI Player
+          DefaultGroupName=MAXI Player
+          OutputDir=dist
+          OutputBaseFilename=MAXI-Player-Setup-x64
+          Compression=lzma2
+          SolidCompression=yes
+          ArchitecturesInstallIn64BitMode=x64compatible
+
+          [Files]
+          Source: "dist\MAXI-Player-Windows-x64.exe"; DestDir: "{app}"; Flags: ignoreversion
+
+          [Icons]
+          Name: "{group}\MAXI Player"; Filename: "{app}\MAXI-Player-Windows-x64.exe"
+          Name: "{autodesktop}\MAXI Player"; Filename: "{app}\MAXI-Player-Windows-x64.exe"
+
+          [Run]
+          Filename: "{app}\MAXI-Player-Windows-x64.exe"; Description: "Launch MAXI Player"; Flags: nowait postinstall skipifsilent
+          "@ | Set-Content -Encoding UTF8 installer.iss
+          iscc installer.iss
       - name: Upload warn logs
         if: always()
         uses: actions/upload-artifact@v4
@@ -67,4 +94,6 @@ jobs:
         with:
           tag_name: v1.0-win64-${{ github.run_number }}
           name: MAXI Player Windows x64 Build #${{ github.run_number }}
-          files: dist/MAXI-Player-Windows-x64.exe
+          files: |
+            dist/MAXI-Player-Windows-x64.exe
+            dist/MAXI-Player-Setup-x64.exe
