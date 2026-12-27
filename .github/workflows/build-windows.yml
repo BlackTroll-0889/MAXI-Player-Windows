@@ -67,12 +67,13 @@ jobs:
           DefaultGroupName=MAXI Player
           OutputDir=dist
           OutputBaseFilename=MAXI-Player-Setup-x64
-          Compression=lzma2
-          SolidCompression=yes
+          Compression=none
+          SolidCompression=no
+          ArchitecturesAllowed=x64compatible
           ArchitecturesInstallIn64BitMode=x64compatible
 
           [Files]
-          Source: "dist\MAXI-Player-Windows-x64.exe"; DestDir: "{app}"; Flags: ignoreversion
+          Source: "dist\MAXI-Player-Windows-x64.exe"; DestDir: "{app}"; Flags: ignoreversion nocompression
 
           [Icons]
           Name: "{group}\MAXI Player"; Filename: "{app}\MAXI-Player-Windows-x64.exe"
@@ -80,7 +81,7 @@ jobs:
 
           [Run]
           Filename: "{app}\MAXI-Player-Windows-x64.exe"; Description: "Launch MAXI Player"; Flags: nowait postinstall skipifsilent
-          "@ | Set-Content -Encoding UTF8 installer.iss
+          "@ | Out-File -FilePath installer.iss -Encoding ascii
           iscc installer.iss
       - name: Upload warn logs
         if: always()
@@ -97,3 +98,4 @@ jobs:
           files: |
             dist/MAXI-Player-Windows-x64.exe
             dist/MAXI-Player-Setup-x64.exe
+
