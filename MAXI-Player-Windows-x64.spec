@@ -21,16 +21,26 @@ a = Analysis(
     noarchive=False,
 )
 pyz = PYZ(a.pure)
+
 exe = EXE(
     pyz,
     a.scripts,
-    a.binaries,
-    a.datas,
     [],
-    name='MAXI-Player-Windows-x64',
+    exclude_binaries=True,
+    name='MAXI-Player',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
     upx=False,
     console=False,
+    icon='app.ico',
+)
+
+coll = COLLECT(
+    exe,
+    a.binaries,
+    a.datas,
+    strip=False,
+    upx=False,
+    name='MAXI-Player',
 )
