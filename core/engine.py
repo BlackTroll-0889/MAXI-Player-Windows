@@ -1,13 +1,12 @@
 import os, sys, locale
-if hasattr(sys, "_MEIPASS"):
-    sep = ";" if os.name == "nt" else ":"
-    os.environ["PATH"] = sys._MEIPASS + sep + os.environ.get("PATH", "")
-    if os.name != "nt":
-        os.environ["LD_LIBRARY_PATH"] = sys._MEIPASS + ":" + os.environ.get("LD_LIBRARY_PATH", "")
-else:
-    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    sep = ";" if os.name == "nt" else ":"
-    os.environ["PATH"] = base_dir + sep + os.environ.get("PATH", "")
+
+base = getattr(sys, "_MEIPASS", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sep = ";" if os.name == "nt" else ":"
+os.environ["PATH"] = base + sep + os.environ.get("PATH", "")
+if hasattr(os, "add_dll_directory") and os.path.isdir(base):
+    os.add_dll_directory(base)
+if os.name != "nt" and hasattr(sys, "_MEIPASS"):
+    os.environ["LD_LIBRARY_PATH"] = base + ":" + os.environ.get("LD_LIBRARY_PATH", "")
 
 try:
     locale.setlocale(locale.LC_NUMERIC, 'C')
