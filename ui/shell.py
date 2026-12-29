@@ -1,3 +1,4 @@
+import re
 from ui.row_dancer import PlaylistRowDancer
 from PyQt6.QtCore import pyqtSignal
 import sys
@@ -52,17 +53,12 @@ class PlaylistHandle(QLabel):
         self.setFixedHeight(16)
         self.setCursor(Qt.CursorShape.SizeVerCursor)
 
-    def paintEvent(self, e):
-        if getattr(self, "_bg_pixmap", None) and not self._bg_pixmap.isNull():
-            from PyQt6.QtGui import QPainter
-            p = QPainter(self)
-            p.setRenderHint(QPainter.RenderHint.SmoothPixmapTransform)
-            scaled = self._bg_pixmap.scaled(self.size(), Qt.AspectRatioMode.KeepAspectRatioByExpanding, Qt.TransformationMode.SmoothTransformation)
-            x = (self.width() - scaled.width()) // 2
-            y = (self.height() - scaled.height()) // 2
-            p.drawPixmap(x, y, scaled)
-        else:
-            super().paintEvent(e)
+    def resizeEvent(self, e):
+        super().resizeEvent(e)
+        if getattr(self, "_bg_label", None) and getattr(self, "_bg_raw_px", None):
+            self._bg_label.setGeometry(0, 0, self.width(), self.height())
+            self._bg_label.setPixmap(self._bg_raw_px.scaled(self.size(), Qt.AspectRatioMode.KeepAspectRatioByExpanding, Qt.TransformationMode.SmoothTransformation))
+            self._bg_label.lower()
 
     def mousePressEvent(self, e):
         if e.button() == Qt.MouseButton.LeftButton:
@@ -996,12 +992,24 @@ class MaxiPlayerShell(QWidget):
         else:
             bg_full = ""
         has_bg = bool(bg_full and os.path.isfile(bg_full))
+        if not hasattr(self, "_bg_label"):
+            self._bg_label = QLabel(self)
+            self._bg_label.setScaledContents(False)
+            self._bg_label.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents, True)
+            self._bg_label.lower()
         if has_bg:
             from PyQt6.QtGui import QPixmap
-            self._bg_pixmap = QPixmap(bg_full)
-            has_bg = not self._bg_pixmap.isNull()
-        else:
-            self._bg_pixmap = None
+            px = QPixmap(bg_full)
+            has_bg = not px.isNull()
+            if has_bg:
+                self._bg_raw_px = px
+                self._bg_label.setGeometry(0, 0, self.width(), self.height())
+                self._bg_label.setPixmap(px.scaled(self.size(), Qt.AspectRatioMode.KeepAspectRatioByExpanding, Qt.TransformationMode.SmoothTransformation))
+                self._bg_label.lower()
+                self._bg_label.show()
+        if not has_bg:
+            self._bg_raw_px = None
+            self._bg_label.hide()
         panel_bg = re.sub(r"rgba\(([^,]+,[^,]+,[^,]+),\s*255\)", r"rgba(\1, 165)", t["bg_panel"]) if has_bg else t["bg_panel"]
         self.accent = ac; self.spec.accent.setNamedColor(ac); self.row_dancer.set_theme("light" if name.startswith("white_") else "dark", ac)
         self.lbl_logo.setStyleSheet(f"color: {ac}; font-weight: bold; font-size: 13px;")
@@ -1012,7 +1020,7 @@ class MaxiPlayerShell(QWidget):
         fg_sel = "#ffffff" if name.startswith("white_") else "#000000"
         fg_btn = "#111111" if name.startswith("white_") else "#ffffff"
         self.pl_view.setStyleSheet(f"QListWidget {{ background: {panel_bg}; color: {t['text_main']}; font-size: 13px; border: 1px solid {ac}; border-radius: 5px; }} QListWidget::item {{ padding: 7px 10px; border-bottom: 1px solid {bd}; }} QListWidget::item:selected {{ background: {ac}; color: {fg_sel}; font-weight: bold; }}")
-        bg_css = "QWidget { background: transparent; " if has_bg else f"QWidget { background: {t['bg_main']}; "
+        bg_css = "QWidget { background: transparent; " if has_bg else f"QWidget {{ background: {t['bg_main']}; "
         self.setStyleSheet(bg_css + f" color: {t['text_main']}; font-family: sans-serif; font-size: 12px; }} QFrame#box {{ background: {panel_bg}; border: 1px solid {bd}; border-radius: 7px; }} QPushButton, QComboBox, QLineEdit {{ background: {btn}; color: {fg_btn}; border: 1px solid {bd}; border-radius: 4px; padding: 2px 5px; font-size: 10px; font-weight: bold; min-height: 18px; }} QToolTip {{ background: {panel_bg}; color: {ac}; border: 1px solid {ac}; padding: 4px 7px; font-size: 11px; font-weight: bold; }} QPushButton:hover, QPushButton:checked {{ background: {ac}; color: {fg_sel}; border: 1px solid {ac}; }}")
         self.refresh_list()
 
