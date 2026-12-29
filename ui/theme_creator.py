@@ -84,7 +84,12 @@ class CustomThemeEditorDialog(QDialog):
         lay.addLayout(form, 1)
 
         bot = QHBoxLayout()
-        b_save = QPushButton("💾 Зберегти та застосувати тему")
+        b_del = QPushButton("🗑️ Видалити цю тему")
+        b_del.clicked.connect(self._delete_theme)
+        ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes")
+        cur_slug = self.p.cfg.get("skin", "")
+        b_del.setVisible(os.path.isfile(os.path.join(ud, f"{cur_slug}.json")))
+                b_save = QPushButton("💾 Зберегти та застосувати тему")
         b_save.setMinimumHeight(38)
         b_save.clicked.connect(self._save_theme)
         bot.addWidget(b_save, 1)
@@ -116,6 +121,20 @@ class CustomThemeEditorDialog(QDialog):
     def _clear_image(self):
         self.bg_image = ""
         self.lbl_img.setText("Без фонового фото")
+
+    def _delete_theme(self):
+        slug = self.p.cfg.get("skin", "")
+        ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes")
+        jf = os.path.join(ud, f"{slug}.json")
+        if not os.path.isfile(jf): return
+        if QMessageBox.question(self, "Видалення теми", f"Видалити власну тему «{slug}»?", QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No) != QMessageBox.StandardButton.Yes: return
+        try:
+            bg = json.load(open(jf, encoding="utf-8")).get("bg_image", "")
+            if bg and os.path.isfile(os.path.join(ud, bg)): os.remove(os.path.join(ud, bg))
+        except Exception: pass
+        os.remove(jf)
+        self.p.load_skin("dark_orange")
+        self.accept()
 
     def _save_theme(self):
         title = self.ed_name.text().strip() or "Моя тема"
