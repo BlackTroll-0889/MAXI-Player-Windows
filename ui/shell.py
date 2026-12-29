@@ -1,3 +1,4 @@
+from ui.row_dancer import PlaylistRowDancer
 from PyQt6.QtCore import pyqtSignal
 import sys
 import os, json, random
@@ -92,15 +93,7 @@ class SettingsDialog(QDialog):
         f2.addRow("Аудіовихід:", self.cb_ao); f2.addRow(self.cb_norm)
         tabs.addTab(t2, "Звук")
 
-        t3 = QWidget(); f3 = QFormLayout(t3)
-        self.cb_skin = QComboBox()
-        td = os.path.join(self.p.base_dir, "themes")
-        if os.path.isdir(td):
-            self.cb_skin.addItems([f[:-5] for f in sorted(os.listdir(td)) if f.endswith(".json")])
-        self.cb_skin.setCurrentText(self.p.cfg.get("skin", "dark_orange"))
-        self.cb_skin.currentTextChanged.connect(self.p.load_skin)
-        f3.addRow("Тема (Скін):", self.cb_skin)
-        tabs.addTab(t3, "Вигляд")
+
 
         layout.addWidget(tabs)
         b_ok = QPushButton("Зберегти"); b_ok.clicked.connect(self.save)
@@ -111,7 +104,6 @@ class SettingsDialog(QDialog):
         self.p.cfg["autoplay"] = self.cb_auto.isChecked()
         self.p.cfg["ao"] = self.cb_ao.currentText()
         self.p.cfg["normalize"] = self.cb_norm.isChecked()
-        self.p.cfg["skin"] = self.cb_skin.currentText()
         if self.p.cfg["ao"] != "auto": self.p.core.set("ao", self.p.cfg["ao"])
         self.p.update_dsp()
         if bool(self.p.windowFlags() & Qt.WindowType.WindowStaysOnTopHint) != self.cb_top.isChecked():
@@ -181,7 +173,19 @@ class ThemeTabBar(QWidget):
             self._lay.addWidget(b)
         self._lay.addStretch(1)
 
-class CustomAimpShell(QWidget):
+class ClickableSeekSlider(QSlider):
+    def mousePressEvent(self, e):
+        if e.button() == Qt.MouseButton.LeftButton:
+            w = max(1, self.width() - 12)
+            ratio = max(0.0, min(1.0, (e.position().x() - 6.0) / w))
+            val = int(self.minimum() + ratio * (self.maximum() - self.minimum()))
+            self.setValue(val)
+            self.sliderReleased.emit()
+            e.accept()
+            return
+        super().mousePressEvent(e)
+
+class MaxiPlayerShell(QWidget):
     def __init__(self, theme_path):
         super().__init__()
         self.base_dir = getattr(sys, '_MEIPASS', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -212,6 +216,7 @@ class CustomAimpShell(QWidget):
         QShortcut(QKeySequence(Qt.Key.Key_MediaNext), self, self.next_t)
         QShortcut(QKeySequence(Qt.Key.Key_MediaPrevious), self, self.prev_t)
         QShortcut(QKeySequence(Qt.Key.Key_MediaStop), self, self.stop_t)
+        QShortcut(QKeySequence("Ctrl+U"), self, self.open_universal_url)
         self.mpris = MediaBridge(self)
 
     def _build_ui(self):
@@ -219,45 +224,66 @@ class CustomAimpShell(QWidget):
         root.setContentsMargins(10, 10, 10, 10)
         root.setSpacing(6)
 
-        hdr = QHBoxLayout()
+        hdr = QHBoxLayout(); self.hdr_layout = hdr
         self.btn_menu = QPushButton("☰ Меню")
         self._build_menu()
         hdr.addWidget(self.btn_menu)
+        self.lbl_app_ico = QLabel()
+        self.lbl_app_ico.setFixedSize(20, 20)
+        try:
+            from ui.theme_icons import build_themed_app_icon
+            self.lbl_app_ico.setPixmap(build_themed_app_icon(getattr(self, "accent", "#ff8800")).pixmap(20, 20))
+        except Exception:
+            pass
+        hdr.addWidget(self.lbl_app_ico)
         self.lbl_logo = QLabel("⚡ MAXI Player")
         hdr.addWidget(self.lbl_logo)
-        hdr.addStretch()
-        for t, tip, fn in [("◫", "Міні-режим (згорнути в смужку)", self.toggle_shade), ("⚙", "Налаштування", lambda: SettingsDialog(self).exec()), ("⌖", "Поверх вікон", self.toggle_ontop), ("⏾", "Таймер сну", self.set_sleep), ("ℹ", "Теги ID3", self.show_tags), ("👥", "Про нас — Black Troll AI", self.show_about_us), ("—", "У трей", self.hide), ("✕", "Вихід", self.on_close)]:
+        self.hdr_stretch = hdr.addStretch()
+        self.hdr_btns = {}
+        for t, tip, fn in [("◫", "Режим вікна (Повний / Без списку / Міні)", self.toggle_shade), ("⚙", "Налаштування", lambda: SettingsDialog(self).exec()), ("⌖", "Поверх вікон", self.toggle_ontop), ("⏾", "Таймер сну", self.set_sleep), ("ℹ", "Теги ID3", self.show_tags), ("👥", "Про нас — Black Troll AI", self.show_about_us), ("—", "У трей", self.hide), ("✕", "Вихід", self.on_close)]:
             b = QPushButton(t); b.setToolTip(tip); b.setFixedSize(22, 20); b.clicked.connect(fn)
             if t == "⌖": self.btn_top = b; b.setCheckable(True)
+            self.hdr_btns[t] = b
             hdr.addWidget(b)
         root.addLayout(hdr)
 
-        box = HoverBox(lambda: (self._cover_timer.stop(), self.lbl_cover.setVisible(True)), lambda: self.lbl_cover.setVisible(False)); box.setObjectName("box"); box.setFixedHeight(118)
-        box_h = QHBoxLayout(box); box_h.setContentsMargins(6, 5, 6, 5); box_h.setSpacing(6)
-        self.lbl_cover = QLabel(); self.lbl_cover.setFixedSize(76, 76); self.lbl_cover.setStyleSheet("border: 1px solid #333; border-radius: 5px;")
-        self.lbl_cover.setVisible(False)
-        self._cover_timer = QTimer(self); self._cover_timer.setSingleShot(True)
-        self._cover_timer.timeout.connect(lambda: self.lbl_cover.setVisible(False))
-        
-        
-        box_h.addWidget(self.lbl_cover)
-        bl = QVBoxLayout(); bl.setContentsMargins(0, 0, 0, 0); box_h.addLayout(bl, 1)
-        r1 = QHBoxLayout()
+        box = HoverBox(lambda: (self._cover_timer.stop(), self.lbl_cover.setVisible(True)), lambda: self.lbl_cover.setVisible(False)); box.setObjectName("box"); box.setFixedHeight(124)
+        box_v = QVBoxLayout(box); box_v.setContentsMargins(6, 5, 6, 4); box_v.setSpacing(3)
+
+        # 1. Верхні рядки (назва треку, час, бітрейт) — закріплені на всю ширину, ніколи не зсуваються
+        self.r1_box = QWidget(); r1 = QHBoxLayout(self.r1_box); r1.setContentsMargins(0, 0, 0, 0)
         self.lbl_track = MarqueeLabel("Оберіть пісню зі списку нижче або додайте папку")
         self.lbl_track.setMinimumHeight(22)
         self.lbl_time = QLabel("00:00 / 00:00")
         self.lbl_time.setStyleSheet("font-size: 14px; font-weight: bold;")
         r1.addWidget(self.lbl_track, 1); r1.addWidget(self.lbl_time)
-        bl.addLayout(r1)
+        box_v.addWidget(self.r1_box)
+
         self.lbl_info = QLabel("Формат: -- | Бітрейт: -- | Темп: 100% | Баланс: 0%")
-        bl.addWidget(self.lbl_info)
-        self.spec = SpectrumWidget(); bl.addWidget(self.spec)
-        self.seek = QSlider(Qt.Orientation.Horizontal)
+        box_v.addWidget(self.lbl_info)
+
+        # 2. Середній рядок: обкладинка альбому зліва + стовпці візуалізації справа (коли альбом згортається, стовпці розширюються на весь простір!)
+        mid_h = QHBoxLayout(); mid_h.setContentsMargins(0, 0, 0, 0); mid_h.setSpacing(6)
+        self.lbl_cover = QLabel(); self.lbl_cover.setFixedSize(44, 44); self.lbl_cover.setStyleSheet("border: 1px solid #333; border-radius: 4px;")
+        self.lbl_cover.setVisible(False)
+        self._cover_timer = QTimer(self); self._cover_timer.setSingleShot(True)
+        self._cover_timer.timeout.connect(lambda: self.lbl_cover.setVisible(False))
+        mid_h.addWidget(self.lbl_cover)
+
+        self.spec = SpectrumWidget(); self.spec.setMinimumHeight(44); mid_h.addWidget(self.spec, 1)
+        box_v.addLayout(mid_h, 1)
+
+        # 3. Нижня шкала перемотування — жорстко закріплена на місці на всю ширину!
+        self.seek = ClickableSeekSlider(Qt.Orientation.Horizontal)
+        self.seek.setFixedHeight(22)
+        self.seek.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Fixed)
+        self.seek.setCursor(Qt.CursorShape.PointingHandCursor)
         self.seek.sliderReleased.connect(lambda: self.core.set("time-pos", self.seek.value()))
-        bl.addWidget(self.seek)
+        box_v.addWidget(self.seek)
+        self.box = box
         root.addWidget(box)
 
-        ctrl = QHBoxLayout(); ctrl.setSpacing(3)
+        ctrl = QHBoxLayout(); ctrl.setSpacing(4); self.ctrl_layout = ctrl
         tips_ctrl = {
             "⏮": "Попередній трек (повернутися назад)",
             "▶/⏸": "Відтворити або поставити на паузу (Пробіл)",
@@ -267,58 +293,24 @@ class CustomAimpShell(QWidget):
         for t, fn in [("⏮", self.prev_t), ("▶/⏸", self.toggle_p), ("⏹", self.stop_t), ("⏭", self.next_t)]:
             b = QPushButton(t); b.setToolTip(tips_ctrl[t]); b.clicked.connect(fn); ctrl.addWidget(b)
             if t == "⏭": self.btn_next = b
-        self.btn_shuf = QPushButton("⇄"); self.btn_shuf.setCheckable(True)
+        self.btn_shuf = QPushButton("🔀"); self.btn_shuf.setCheckable(True)
         self.btn_rep = QPushButton("↻ Список")
         self.btn_rep.setCheckable(True)
         self.btn_rep.setChecked(True)
         self.btn_rep.clicked.connect(self.cycle_repeat)
         self.btn_ab = QPushButton("A-B"); self.btn_ab.clicked.connect(self.toggle_ab)
-        self.btn_eq = QPushButton("EQ / DSP"); self.btn_eq.setCheckable(True)
-        self.btn_eq.toggled.connect(lambda c: (self.eq_box.setVisible(c), self.adjustSize()))
         self.btn_rec = QPushButton("● REC"); self.btn_rec.setCheckable(True); self.btn_rec.setToolTip("Записати потік/радіо у файл"); self.btn_rec.toggled.connect(self.toggle_rec); ctrl.addWidget(self.btn_rec)
         
-        ctrl.addWidget(self.btn_shuf); ctrl.addWidget(self.btn_rep); ctrl.addWidget(self.btn_ab); ctrl.addWidget(self.btn_eq)
+        ctrl.addWidget(self.btn_shuf); ctrl.addWidget(self.btn_rep); ctrl.addWidget(self.btn_ab)
         self.vol = QSlider(Qt.Orientation.Horizontal); self.vol.setRange(0, 100); self.vol.setValue(80); self.vol.setFixedWidth(65)
         self.vol.valueChanged.connect(lambda v: self.core.set("volume", v)); ctrl.addWidget(self.vol)
         self.btn_shuf.setToolTip("Випадковий порядок відтворення (Shuffle)")
         self.btn_rep.setToolTip("Режим повтору: Список → 1 трек → Вимкнено")
         self.btn_ab.setToolTip("Повтор відрізка A-B: 1-й клік — старт A, 2-й — кінець B, 3-й — скинути")
-        self.btn_eq.setToolTip("Відкрити або сховати 10-смуговий еквалайзер, Бас та Ехо")
         self.vol.setToolTip("Регулятор гучності (0% – 100%)")
         self.seek.setToolTip("Перемотування треку (потягніть повзунок)")
         self.btn_menu.setToolTip("Головне меню: теми, радіо, YouTube, плейлисти, налаштування")
         root.addLayout(ctrl)
-
-        self.eq_box = QFrame(); self.eq_box.setObjectName("box"); self.eq_box.setVisible(False)
-        eql = QVBoxLayout(self.eq_box); eh = QHBoxLayout()
-        eh.addWidget(QLabel("Пресет:")); self.cb_pre = QComboBox(); self.cb_pre.addItems(PRESETS.keys())
-        self.cb_pre.currentTextChanged.connect(self.apply_preset); eh.addWidget(self.cb_pre)
-        b_save_pre = QPushButton("💾 Свій")
-        b_save_pre.setToolTip("Зберегти поточні налаштування еквалайзера як власний пресет")
-        b_save_pre.clicked.connect(self.save_custom_preset)
-        eh.addWidget(b_save_pre)
-        eh.addWidget(QLabel("Баланс:")); self.sl_bal = QSlider(Qt.Orientation.Horizontal); self.sl_bal.setRange(-100, 100); self.sl_bal.setFixedWidth(60)
-        self.sl_bal.valueChanged.connect(self.update_dsp); eh.addWidget(self.sl_bal)
-        eh.addWidget(QLabel("Темп:")); self.sl_spd = QSlider(Qt.Orientation.Horizontal); self.sl_spd.setRange(50, 150); self.sl_spd.setValue(100); self.sl_spd.setFixedWidth(60)
-        self.sl_spd.valueChanged.connect(lambda v: self.core.set("speed", f"{v/100:.2f}")); eh.addWidget(self.sl_spd)
-        eh.addWidget(QLabel("Бас:")); self.sl_bass = QSlider(Qt.Orientation.Horizontal); self.sl_bass.setRange(0, 15); self.sl_bass.setFixedWidth(45); self.sl_bass.valueChanged.connect(self.update_dsp); eh.addWidget(self.sl_bass)
-        eh.addWidget(QLabel("Ехо:")); self.sl_rev = QSlider(Qt.Orientation.Horizontal); self.sl_rev.setRange(0, 120); self.sl_rev.setFixedWidth(45); self.sl_rev.valueChanged.connect(self.update_dsp); eh.addWidget(self.sl_rev)
-        br = QPushButton("Скинути"); br.clicked.connect(self.reset_dsp); eh.addWidget(br)
-        eql.addLayout(eh); tone = QHBoxLayout()
-        tone.addWidget(QLabel("Низькі (Low):"))
-        self.sl_low = QSlider(Qt.Orientation.Horizontal); self.sl_low.setRange(-12, 15); self.sl_low.setValue(0)
-        self.sl_low.valueChanged.connect(self.update_dsp); tone.addWidget(self.sl_low)
-        tone.addWidget(QLabel("Високі (High):"))
-        self.sl_high = QSlider(Qt.Orientation.Horizontal); self.sl_high.setRange(-12, 15); self.sl_high.setValue(0)
-        self.sl_high.valueChanged.connect(self.update_dsp); tone.addWidget(self.sl_high)
-        eql.addLayout(tone)
-        bands = QHBoxLayout(); self.eq_sliders = []
-        for f in ["31", "62", "125", "250", "500", "1k", "2k", "4k", "8k", "16k"]:
-            c = QVBoxLayout(); s = QSlider(Qt.Orientation.Vertical); s.setRange(-12, 12); s.setFixedHeight(65); s.valueChanged.connect(self.update_dsp)
-            l = QLabel(f); l.setAlignment(Qt.AlignmentFlag.AlignCenter); c.addWidget(s, 0, Qt.AlignmentFlag.AlignHCenter); c.addWidget(l); bands.addLayout(c); self.eq_sliders.append(s)
-        eql.addLayout(bands); root.addWidget(self.eq_box)
-
-
 
         self.tabs = ThemeTabBar(); self.tabs.setTabsClosable(True); self.tabs.setFixedHeight(32)
         self.tabs.tabCloseRequested.connect(self.close_tab); self.tabs.currentChanged.connect(self._tab_changed)
@@ -331,6 +323,8 @@ class CustomAimpShell(QWidget):
         self.pl_view.customContextMenuRequested.connect(self._pl_menu)
         self.pl_view.viewport().installEventFilter(self)
         root.addWidget(self.pl_view)
+        self.row_dancer = PlaylistRowDancer(self.pl_view); self.row_dancer.enabled = self._load_pulse_state(); self.spec.dancer = self.row_dancer
+        self.installEventFilter(self)
         self.pl_handle = PlaylistHandle(self.pl_view, self)
         root.addWidget(self.pl_handle)
         self.lbl_stats = QLabel("Треків: 0 | Розмір: 0.0 МБ | Черга: 0")
@@ -345,15 +339,81 @@ class CustomAimpShell(QWidget):
         root.addLayout(srow)
         root.addLayout(srow)
 
-        icon_p = os.path.expanduser("~/.local/share/icons/my-aimp.svg")
+        icon_p = os.path.expanduser("~/.local/share/icons/maxi-player.svg")
         icon = QIcon(icon_p) if os.path.exists(icon_p) else QIcon.fromTheme("multimedia-player")
         self.setWindowIcon(icon); self.tray = QSystemTrayIcon(icon, self); tm = QMenu()
         tm.addAction("Показати / Сховати", lambda: self.setVisible(not self.isVisible()))
-        tm.addAction("Пауза / Пуск", self.toggle_p); tm.addAction("Наступний", self.next_t); tm.addAction("Вихід", self.quit_app)
-        self.tray.setContextMenu(tm); self.tray.show()
+        self.tray_now = tm.addAction("🎵 MAXI Player")
+        self.tray_now.setEnabled(False)
+        tm.addSeparator()
+        tm.addAction("⏯️ Пуск / Пауза", self.toggle_p)
+        tm.addAction("⏭️ Наступний трек", self.next_t)
+        tm.addAction("⏮️ Попередній трек", self.prev_t)
+        tm.addAction("⭐ В Улюблені", lambda: self.toggle_favorite_track(self.playlists[self.cur_tab][self.cur_idx]) if 0 <= self.cur_idx < len(self.playlists.get(self.cur_tab, [])) else None)
+        tm.addSeparator()
+        tm.addAction("🔊 Гучність +10%", lambda: self.vol.setValue(min(100, self.vol.value() + 10)))
+        tm.addAction("🔉 Гучність -10%", lambda: self.vol.setValue(max(0, self.vol.value() - 10)))
+        tm.addSeparator()
+        tm.addAction("❌ Повний вихід", self.quit_app)
+        self.tray.setContextMenu(tm); self.tray.activated.connect(lambda r: (self.showNormal(), self.activateWindow()) if not self.isVisible() else self.hide()); self.tray.show()
 
-        self.load_state(); self.load_skin(self.cfg.get("skin", "dark_orange"))
+        self._init_studio_dsp(); self.load_state(); self.apply_studio_dsp(); self.load_skin(self.cfg.get("skin", "dark_orange"))
         self.timer = QTimer(self); self.timer.timeout.connect(self._tick); self.timer.start(350)
+
+    def _pulse_cfg_path(self):
+        import os
+        p = os.path.expanduser("~/.config/maxi_player_pulse.json")
+        return p
+
+    def _load_pulse_state(self) -> bool:
+        try:
+            with open(self._pulse_cfg_path(), "r") as f:
+                return bool(json.load(f).get("enabled", True))
+        except Exception:
+            return True
+
+    def toggle_pulse_border(self, state: bool):
+        st = bool(state)
+        if hasattr(self, "row_dancer"):
+            self.row_dancer.enabled = st
+            self.pl_view.viewport().update()
+            self.update()
+        try:
+            import os
+            os.makedirs(os.path.dirname(self._pulse_cfg_path()), exist_ok=True)
+            with open(self._pulse_cfg_path(), "w") as f:
+                json.dump({"enabled": st}, f)
+        except Exception:
+            pass
+
+    def _style_menu_icons(self, menu: QMenu):
+        import re
+        from ui.theme_icons import build_menu_icon
+        ac = getattr(self, "accent", "#ff8800")
+        rules = [
+            ("відтворити", "play"), ("папк", "folder"), ("файл", "file"), ("радіо", "radio"),
+            ("youtube", "play"), ("текст", "file"), ("улюблен", "fav"), ("закладк", "fav"),
+            ("зберегти", "zip"), ("відкрити", "folder"), ("еквалайзер", "eq"), ("теми", "theme"),
+            ("мова", "lang"), ("рамка", "pulse"), ("профіл", "zip"), ("налаштування", "settings"),
+            ("сортування", "sort"), ("очистити", "del"), ("видалити", "del"), ("вихід", "del"),
+            ("інформація", "info"), ("інтервал", "ab"), ("таймер", "time"), ("часом", "time"),
+            ("поширити", "share"), ("конвертувати", "eq"), ("редагувати", "file"), ("черз", "sort")
+        ]
+        for act in menu.actions():
+            txt = act.text()
+            if not txt or act.isSeparator():
+                continue
+            clean = re.sub(r"^[^\wА-Яа-яІіЇїЄєҐґA-Za-z0-9]+\s*", "", txt).strip()
+            if not clean:
+                continue
+            low = clean.lower()
+            kind = "dot"
+            for kw, k in rules:
+                if kw in low:
+                    kind = k
+                    break
+            act.setText(clean)
+            act.setIcon(build_menu_icon(kind, ac))
 
     def _build_menu(self):
         m = QMenu(self)
@@ -362,23 +422,114 @@ class CustomAimpShell(QWidget):
         m.addAction("▶ YouTube / SoundCloud URL...", self.add_youtube)
         m.addAction("📻 Інтернет-радіо (URL)...", self.add_radio)
         m.addAction("🎤 Текст пісні (Lyrics)...", self.open_lyrics)
+        m.addAction("⭐ Улюблені...", self.open_favorites_dialog)
         m.addAction("🔖 Закладки (Bookmarks)...", self.open_bookmarks)
         m.addAction("💾 Зберегти плейлист (.m3u8)...", self.save_m3u)
         m.addAction("📂 Відкрити плейлист (.m3u8)...", self.load_m3u)
-        ms = m.addMenu("🎨 Теми / Скіни")
-        td = os.path.join(self.base_dir, "themes")
-        if os.path.isdir(td):
-            for f in sorted(os.listdir(td)):
-                if f.endswith(".json"): sn = f[:-5]; ms.addAction(sn, lambda c=False, n=sn: self.load_skin(n))
-        self.lang_menu = m.addMenu("🌐 Мова / Language")
-        for _c, (_n, *_) in self.LANGS.items():
-            self.lang_menu.addAction(_n, lambda chk=False, c=_c: self.set_lang(c))
+        m.addAction("🎛️ Студійний еквалайзер (32 смуги)...", self.open_studio_eq)
+        m.addAction("🎨 Теми / Скіни...", self.open_theme_gallery)
+        m.addAction("🌐 Мова / Language...", self.open_lang_gallery)
+        act_pulse = m.addAction("✨ Пульсуюча рамка")
+        act_pulse.setCheckable(True)
+        _st = self._load_pulse_state(); act_pulse.setChecked(_st); (setattr(self.row_dancer, "enabled", _st) if hasattr(self, "row_dancer") else None)
+        act_pulse.toggled.connect(self.toggle_pulse_border)
         m.addAction("⚙️ Налаштування...", lambda: SettingsDialog(self).exec())
+        m.addAction("🔤 Сортування списку...", self.open_sort_gallery)
         m.addAction("🧹 Очистити список", self.clear_tab); m.addAction("❌ Вихід", self.quit_app)
+        self.main_menu = m
+        self._style_menu_icons(m)
         self.btn_menu.setMenu(m)
         m.addSeparator()
 
         m.addAction("👥 Про нас", self.show_about_us)
+
+    def _ensure_fav_tab(self):
+        fav_name = "⭐ Улюблені"
+        self.playlists.setdefault(fav_name, [])
+        for i in range(self.tabs.count()):
+            if self.tabs.tabText(i).split(" (")[0] == fav_name:
+                return i
+        return self.tabs.addTab(fav_name)
+
+    def toggle_favorite_track(self, tr: dict):
+        fav_name = "⭐ Улюблені"
+        favs = self.playlists.setdefault(fav_name, [])
+        uri = tr.get("uri")
+        exists = [i for i, x in enumerate(favs) if x.get("uri") == uri]
+        if exists:
+            for i in reversed(exists):
+                favs.pop(i)
+        else:
+            self._ensure_fav_tab()
+            favs.append({"title": tr.get("title", "Без назви"), "uri": uri})
+        self.refresh_list()
+        self.save_state()
+
+    def open_favorites_dialog(self):
+        fav_name = "⭐ Улюблені"
+        favs = self.playlists.setdefault(fav_name, [])
+        dlg = QDialog(self)
+        dlg.setWindowTitle("⭐ Улюблені пісні")
+        dlg.resize(520, 400)
+        lay = QVBoxLayout(dlg)
+
+        top = QHBoxLayout()
+        b_add_cur = QPushButton("➕ Додати поточний трек")
+        def add_cur():
+            if 0 <= self.cur_idx < len(self.playlists.get(self.cur_tab, [])):
+                tr = self.playlists[self.cur_tab][self.cur_idx]
+                if not any(x.get("uri") == tr.get("uri") for x in favs):
+                    self.toggle_favorite_track(tr)
+                    reload_favs()
+        b_add_cur.clicked.connect(add_cur)
+        top.addWidget(b_add_cur)
+
+        b_tab = QPushButton("📂 Відкрити у вкладці")
+        def open_tab():
+            idx = self._ensure_fav_tab()
+            self.tabs.setCurrentIndex(idx)
+            dlg.accept()
+        b_tab.clicked.connect(open_tab)
+        top.addWidget(b_tab)
+        lay.addLayout(top)
+
+        lw = QListWidget()
+        lay.addWidget(lw, 1)
+
+        def reload_favs():
+            lw.clear()
+            for i, tr in enumerate(favs):
+                it = QListWidgetItem(f"{i+1}. {tr.get('title', '')}")
+                it.setData(Qt.ItemDataRole.UserRole, i)
+                lw.addItem(it)
+
+        def play_fav(item):
+            i = item.data(Qt.ItemDataRole.UserRole)
+            idx_tab = self._ensure_fav_tab()
+            self.tabs.setCurrentIndex(idx_tab)
+            self.play_idx(i)
+
+        lw.itemDoubleClicked.connect(play_fav)
+
+        bot = QHBoxLayout()
+        b_del = QPushButton("🗑️ Прибрати вибране")
+        def del_fav():
+            row = lw.currentRow()
+            if 0 <= row < len(favs):
+                favs.pop(row)
+                self.refresh_list()
+                self.save_state()
+                reload_favs()
+        b_del.clicked.connect(del_fav)
+        bot.addWidget(b_del)
+        bot.addStretch(1)
+        b_ok = QPushButton("✅ Готово")
+        b_ok.clicked.connect(dlg.accept)
+        bot.addWidget(b_ok)
+        lay.addLayout(bot)
+
+        reload_favs()
+        dlg.exec()
 
     def _pl_menu(self, pos):
         it = self.pl_view.itemAt(pos)
@@ -387,13 +538,21 @@ class CustomAimpShell(QWidget):
         m = QMenu(self)
         idx = it.data(Qt.ItemDataRole.UserRole)
         m.addAction("▶ Відтворити зараз", lambda: self.play_idx(idx))
+        _tr = self.playlists[self.cur_tab][idx]
+        _is_fav = any(x.get("uri") == _tr.get("uri") for x in self.playlists.get("⭐ Улюблені", []))
+        m.addAction("💔 Прибрати з Улюблених" if _is_fav else "⭐ Додати в Улюблені", lambda: self.toggle_favorite_track(_tr))
         m.addAction("🔢 Промаркувати / зняти номер у черзі (Q)", lambda: self.toggle_queue_idx(idx))
         if self.queue: m.addAction("🧹 Скинути всі номери черги (Ctrl+Q)", self.clear_queue)
         m.addAction("🗑️ Видалити зі списку (Del)", self.del_selected)
-        m.addAction("ℹ️ Теги ID3", self.show_tags)
+        from ui.track_tools import show_track_details, open_ab_dialog, schedule_track_play, share_track
+        m.addAction("📊 Інформація про трек...", lambda: show_track_details(self, idx))
+        m.addAction("🔁 Інтервал A → B (за часом)...", lambda: open_ab_dialog(self, idx))
+        m.addAction("⏰ Запустити пісню за часом...", lambda: schedule_track_play(self, idx))
+        m.addAction("📤 Поширити пісню...", lambda: share_track(self, idx))
         m.addAction("✏️ Редагувати назву / теги...", lambda: self.edit_track(idx))
         m.addAction("🔄 Конвертувати формат (MP3/FLAC)...", lambda: AudioConverterDialog(self.playlists[self.cur_tab][it.data(Qt.ItemDataRole.UserRole)]["uri"], self).exec())
-        m.addAction("🔤 Сортувати список А-Я", self.sort_pl)
+        m.addAction("🔤 Сортування списку...", self.open_sort_gallery)
+        self._style_menu_icons(m)
         m.exec(self.pl_view.mapToGlobal(pos))
 
     def _tab_changed(self, i):
@@ -450,58 +609,53 @@ class CustomAimpShell(QWidget):
         self.refresh_list()
         if files and self.cur_idx < 0: self.play_idx(0)
 
-    def dragEnterEvent(self, e):
-        if e.mimeData().hasUrls():
-            e.acceptProposedAction()
-
-    def dropEvent(self, e):
-        if not e.mimeData().hasUrls():
-            return
-        exts = (".mp3", ".flac", ".ogg", ".wav", ".m4a", ".opus", ".aac", ".wma", ".webm")
-        added = 0
-        for u in e.mimeData().urls():
-            p = u.toLocalFile()
-            if not p or not os.path.exists(p):
-                continue
-            if os.path.isdir(p):
-                for r, _, names in os.walk(p):
-                    for n in sorted(names):
-                        if n.lower().endswith(exts):
-                            self.playlists.setdefault(self.cur_tab, []).append({"title": n, "uri": os.path.join(r, n)})
-                            added += 1
-            elif p.lower().endswith(".cue"):
-                tracks = parse_cue(p)
-                self.playlists.setdefault(self.cur_tab, []).extend(tracks)
-                added += len(tracks)
-            elif p.lower().endswith((".m3u8", ".m3u")):
-                tracks = import_m3u(p)
-                self.playlists.setdefault(self.cur_tab, []).extend(tracks)
-                added += len(tracks)
-            elif p.lower().endswith(exts):
-                self.playlists.setdefault(self.cur_tab, []).append({"title": os.path.basename(p), "uri": p})
-                added += 1
-        if added:
-            self.refresh_list()
-            if self.cur_idx < 0:
-                self.play_idx(0)
-        e.acceptProposedAction()
     def add_dir(self):
         sd = os.path.expanduser("~/Музика") if os.path.exists(os.path.expanduser("~/Музика")) else os.path.expanduser("~")
         d = QFileDialog.getExistingDirectory(self, "Папка з музикою", sd, QFileDialog.Option.ShowDirsOnly | QFileDialog.Option.DontUseNativeDialog)
         if not d: return
         exts = (".mp3", ".flac", ".ogg", ".wav", ".m4a", ".opus", ".aac", ".wma", ".webm")
+        start_idx = len(self.playlists.get(self.cur_tab, []))
         added = 0
         for r, _, names in os.walk(d):
             for n in sorted(names):
                 if n.lower().endswith(exts): self.playlists.setdefault(self.cur_tab, []).append({"title": n, "uri": os.path.join(r, n)}); added += 1
         self.refresh_list()
-        if added and self.cur_idx < 0: self.play_idx(0)
+        if added > 0: self.play_idx(start_idx)
 
     def toggle_shade(self):
-        self.is_shade = not self.is_shade
-        for w in [self.eq_box, self.search, self.tabs, self.pl_view, self.pl_handle, self.lbl_stats]:
-            w.setVisible(not self.is_shade)
-        if self.is_shade: self.eq_box.setVisible(False)
+        # 0 = повний плеєр, 1 = без списку, 2 = рівна міні-смужка (без переміщення віджетів!)
+        self.shade_mode = (getattr(self, "shade_mode", 0) + 1) % 3
+        self.is_shade = (self.shade_mode > 0)
+        is_micro = (self.shade_mode == 2)
+
+        # Список пісень показуємо тільки в режимі 0
+        for w in [self.search, self.tabs, self.pl_view, self.pl_handle, self.lbl_stats]:
+            w.setVisible(self.shade_mode == 0)
+
+        # У режимі 2: у шапці лишаємо тільки іконку плеєра, логотип або назву, і кнопки — ◫ ✕
+        self.btn_menu.setVisible(not is_micro)
+        for k, b in getattr(self, "hdr_btns", {}).items():
+            b.setVisible(True if not is_micro else (k in ("—", "◫", "✕")))
+
+        self.lbl_info.setVisible(not is_micro)
+        self.lbl_time.setVisible(not is_micro)
+        for btn in [self.btn_rec, self.btn_shuf, self.btn_rep, self.btn_ab, self.vol]:
+            btn.setVisible(not is_micro)
+
+        if is_micro:
+            self.lbl_cover.setVisible(False)
+            self.spec.setMinimumHeight(16)
+            self.spec.setMaximumHeight(16)
+            self.seek.setFixedHeight(18)
+            self.box.setFixedHeight(64)
+        else:
+            self.spec.setMinimumHeight(44)
+            self.spec.setMaximumHeight(16777215)
+            self.seek.setFixedHeight(22)
+            self.box.setFixedHeight(124)
+
+        self.setMinimumHeight(0)
+        self.setMaximumHeight(16777215)
         self.adjustSize()
 
     def open_radio_catalog(self):
@@ -543,8 +697,8 @@ class CustomAimpShell(QWidget):
             p = items[idx]["uri"].replace('"', '\\"')
             self.user_stopped = False; self.core.cmd(f'loadfile "{p}" replace'); self.core.set("pause", "no")
             if "start" in items[idx]: QTimer.singleShot(250, lambda st=items[idx]["start"]: self.core.set("time-pos", st))
-            self.tray.showMessage("MAXI Player", "▶ Зараз грає: " + items[idx]["title"], self.tray.icon(), 3000)
-            self.lbl_track.setText(items[idx]["title"]); self.tray.setToolTip(f"MAXI Player: {items[idx]['title']}"); self.lbl_cover.setPixmap(extract_cover(items[idx]["uri"], self.accent)); self.lbl_cover.setVisible(True); (self._cover_timer.start(3500) if hasattr(self, "_cover_timer") else None); self.spec.set_active(True); self.refresh_list()
+            subprocess.Popen(["notify-send", "-a", "MAXI Player", "▶ Зараз грає", items[idx]["title"]], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            self.lbl_track.setText(items[idx]["title"]); self.tray.setToolTip(f"MAXI Player: {items[idx]['title']}"); self.lbl_cover.setPixmap(extract_cover(items[idx]["uri"], self.accent)); self.lbl_cover.setVisible(True); (self._cover_timer.start(3500) if hasattr(self, "_cover_timer") else None); self.spec.set_active(True); self.refresh_list(); self.row_dancer.on_track_started(idx, items[idx].get("title", ""), items[idx].get("uri", ""))
 
     def toggle_p(self):
         if self.cur_idx < 0 and self.playlists.get(self.cur_tab):
@@ -553,7 +707,7 @@ class CustomAimpShell(QWidget):
         p = self.core.get("pause")
         paused = p is True or p == "yes"
         self.core.set("pause", False if paused else True)
-        self.spec.set_active(paused)
+        self.spec.set_active(paused); self.row_dancer.on_pause_toggled(not paused)
 
     def _fade_out(self):
         v = self.vol.value()
@@ -565,7 +719,7 @@ class CustomAimpShell(QWidget):
     def stop_t(self):
         self.user_stopped = True
         self._fade_out()
-        self.core.cmd("stop"); self.spec.set_active(False); self.lbl_time.setText("00:00 / 00:00"); self.seek.setValue(0)
+        self.core.cmd("stop"); self.spec.set_active(False); self.lbl_time.setText("00:00 / 00:00"); self.seek.setValue(0); self.row_dancer.on_stopped()
 
     def cycle_repeat(self):
         self.rep_mode = (self.rep_mode + 1) % 3
@@ -581,6 +735,20 @@ class CustomAimpShell(QWidget):
             self.refresh_list()
 
     def eventFilter(self, obj, e):
+        if obj is self and e.type() == e.Type.Paint and hasattr(self, "row_dancer"):
+            res = super().eventFilter(obj, e)
+            from PyQt6.QtGui import QPainter
+            pt = QPainter(self)
+            self.row_dancer.paint_overlay(pt, self.rect())
+            pt.end()
+            return res
+        if obj is self.pl_view.viewport() and e.type() == e.Type.Paint and hasattr(self, "row_dancer"):
+            res = super().eventFilter(obj, e)
+            from PyQt6.QtGui import QPainter
+            pt = QPainter(obj)
+            self.row_dancer.paint_overlay(pt, obj.rect())
+            pt.end()
+            return res
         if obj is self.pl_view.viewport() and e.type() == e.Type.MouseButtonPress and e.button() == Qt.MouseButton.MiddleButton:
             it = self.pl_view.itemAt(e.position().toPoint())
             if it:
@@ -653,6 +821,46 @@ class CustomAimpShell(QWidget):
         on = bool(self.windowFlags() & Qt.WindowType.WindowStaysOnTopHint)
         self.setWindowFlag(Qt.WindowType.WindowStaysOnTopHint, not on); self.btn_top.setChecked(not on); self.show()
 
+    def _on_online_cover(self, uri: str, img_path: str):
+        items = self.playlists.get(self.cur_tab, [])
+        if 0 <= self.cur_idx < len(items) and items[self.cur_idx].get("uri") == uri:
+            from PyQt6.QtGui import QPixmap
+            px = QPixmap(img_path)
+            if not px.isNull():
+                self.lbl_cover.setPixmap(px.scaled(44, 44, Qt.AspectRatioMode.KeepAspectRatio, Qt.TransformationMode.SmoothTransformation))
+                self.lbl_cover.setVisible(True)
+                if hasattr(self, "_cover_timer"): self._cover_timer.start(4500)
+
+    def open_profile_backup(self):
+        from ui.pro_addons import ProfileBackupDialog
+        ProfileBackupDialog(self).exec()
+
+    def open_external_paths(self, paths):
+        exts = (".mp3", ".flac", ".ogg", ".oga", ".opus", ".wav", ".m4a", ".m4b", ".aac", ".wma", ".alac", ".aiff", ".aif", ".ape", ".wv", ".tta", ".dsf", ".dff", ".ac3", ".dts", ".mp2", ".mka", ".webm", ".mp4", ".mkv", ".avi", ".mov")
+        start_idx = len(self.playlists.get(self.cur_tab, []))
+        added = 0
+        for p in paths:
+            if os.path.isdir(p):
+                for r, _, names in os.walk(p):
+                    for n in sorted(names):
+                        if n.lower().endswith(exts):
+                            self.playlists.setdefault(self.cur_tab, []).append({"title": n, "uri": os.path.join(r, n)}); added += 1
+            elif os.path.isfile(p):
+                if p.lower().endswith(".cue"):
+                    self.playlists.setdefault(self.cur_tab, []).extend(parse_cue(p)); added += 1
+                elif p.lower().endswith((".m3u", ".m3u8")):
+                    self.playlists.setdefault(self.cur_tab, []).extend(import_m3u(p)); added += 1
+                else:
+                    self.playlists.setdefault(self.cur_tab, []).append({"title": os.path.basename(p), "uri": p}); added += 1
+        if added > 0:
+            self.refresh_list(); self.play_idx(start_idx)
+
+    def closeEvent(self, event):
+        if self.cfg.get("close_to_tray", False):
+            event.ignore(); self.hide()
+        else:
+            event.accept(); self.quit_app()
+
     def on_close(self):
         self.hide() if self.cfg.get("close_to_tray", False) else self.quit_app()
 
@@ -676,7 +884,6 @@ class CustomAimpShell(QWidget):
         _, m_txt, s_txt, eq_txt, rad_txt, add_txt, pl_txt, l_lbl = self.LANGS.get(code, self.LANGS["UA"])
         self.btn_menu.setText(m_txt)
         if hasattr(self, "ed_search"): self.ed_search.setPlaceholderText(s_txt)
-        if hasattr(self, "btn_eq"): self.btn_eq.setText(eq_txt)
         if hasattr(self, "btn_rad"): self.btn_rad.setText(rad_txt)
         if hasattr(self, "btn_add"): self.btn_add.setText(add_txt)
         if hasattr(self, "btn_pl"): self.btn_pl.setText(pl_txt)
@@ -711,37 +918,57 @@ class CustomAimpShell(QWidget):
         meta = self.core.get_metadata()
         QMessageBox.information(self, "Теги ID3", "\n".join(f"{k}: {v}" for k, v in meta.items()) if meta else "Теги відсутні.")
 
-    def apply_preset(self, name):
-        vals = PRESETS.get(name, [0]*10)
-        for sl, v in zip(self.eq_sliders, vals):
-            sl.blockSignals(True); sl.setValue(v); sl.blockSignals(False)
-        if "БАХ-БАХ" in name:
-            self.sl_bass.setValue(8)
-            self.sl_low.setValue(6)
-            self.sl_high.setValue(4)
-        else:
-            self.sl_bass.setValue(0)
-            self.sl_low.setValue(0)
-            self.sl_high.setValue(0)
-        self.update_dsp()
-
-    def save_custom_preset(self):
-        name, ok = QInputDialog.getText(self, "Свій пресет еквалайзера", "Введіть назву вашого пресета:")
-        if ok and name.strip():
-            title = f"⭐ {name.strip()}"
-            vals = [s.value() for s in self.eq_sliders]
-            PRESETS[title] = vals
-            self.cfg.setdefault("custom_presets", {})[title] = vals
-            if self.cb_pre.findText(title) == -1:
-                self.cb_pre.addItem(title)
-            self.cb_pre.setCurrentText(title)
-            self.save_state()
 
     def update_dsp(self):
-        self.core.apply_dsp([s.value() for s in self.eq_sliders], self.sl_bal.value() / 100.0, self.cfg.get("normalize", False), self.sl_bass.value(), self.sl_rev.value())
+        self.apply_studio_dsp()
 
     def reset_dsp(self):
-        self.sl_bal.setValue(0); self.sl_spd.setValue(100); self.sl_bass.setValue(0); self.sl_rev.setValue(0); self.cb_pre.setCurrentIndex(0); self.apply_preset(self.cb_pre.currentText())
+        pass
+
+    def _init_studio_dsp(self):
+        import os
+        p = os.path.expanduser("~/.config/maxi_player_dsp32.json")
+        default = {"bands": [0]*32, "bass": 0, "low": 0, "high": 0, "reverb": 0, "bal": 0, "speed": 100, "crystal": 30, "stereo": 20, "preset": "Flat (Студійний нуль)", "custom_presets": {}}
+        try:
+            with open(p, "r", encoding="utf-8") as f:
+                default.update(json.load(f))
+        except Exception:
+            pass
+        self.dsp_state = default
+
+    def apply_studio_dsp(self):
+        import os
+        st = getattr(self, "dsp_state", None)
+        if not st: return
+        self.core.apply_dsp(st["bands"], st["bal"] / 100.0, self.cfg.get("normalize", False), st["bass"], st["reverb"], st["low"], st["high"], st.get("crystal", 30), st.get("stereo", 20))
+        self.core.set("speed", st["speed"] / 100.0)
+        try:
+            p = os.path.expanduser("~/.config/maxi_player_dsp32.json")
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "w", encoding="utf-8") as f:
+                json.dump(st, f, ensure_ascii=False, indent=2)
+        except Exception:
+            pass
+
+    def open_studio_eq(self):
+        from ui.studio_eq import StudioEqDialog
+        StudioEqDialog(self).exec()
+
+    def open_lang_gallery(self):
+        from ui.lang_gallery import LanguageGalleryDialog
+        LanguageGalleryDialog(self).exec()
+
+    def open_universal_url(self):
+        from ui.url_opener import UniversalUrlDialog
+        UniversalUrlDialog(self).exec()
+
+    def open_sort_gallery(self):
+        from ui.sort_gallery import SortGalleryDialog
+        SortGalleryDialog(self).exec()
+
+    def open_theme_gallery(self):
+        from ui.theme_gallery import ThemeGalleryDialog
+        ThemeGalleryDialog(self).exec()
 
     def load_skin(self, name):
         path = os.path.join(self.base_dir, "themes", f"{name}.json")
@@ -749,14 +976,21 @@ class CustomAimpShell(QWidget):
         self.cfg["skin"] = name
         t = json.load(open(path, encoding="utf-8"))
         ac, bd, btn = t["accent"], t.get("border", "#333"), t.get("btn_bg", "#20242b")
-        self.accent = ac; self.spec.accent.setNamedColor(ac)
+        self.setWindowOpacity(float(t.get("opacity", 1.0)))
+        bg_rel = t.get("bg_image", "")
+        bg_full = os.path.join(self.base_dir, "themes", bg_rel).replace("\\", "/") if bg_rel else ""
+        has_bg = bool(bg_full and os.path.isfile(bg_full))
+        self.accent = ac; self.spec.accent.setNamedColor(ac); self.row_dancer.set_theme("light" if name.startswith("white_") else "dark", ac)
         self.lbl_logo.setStyleSheet(f"color: {ac}; font-weight: bold; font-size: 13px;")
         self.lbl_track.setStyleSheet(f"color: {ac}; font-weight: bold; font-size: 13px;")
         self._update_tab_close_btns(t.get("fg_btn", "#ffffff"))
         if self.cur_idx < 0: self.lbl_cover.setPixmap(extract_cover("", ac))
         self.pl_handle.setStyleSheet(f"color: {ac}; background: {t['bg_panel']}; border: 1px solid {bd}; border-radius: 3px; font-weight: bold;")
-        self.pl_view.setStyleSheet(f"QListWidget {{ background: {t['bg_panel']}; color: {t['text_main']}; font-size: 13px; border: 1px solid {ac}; border-radius: 5px; }} QListWidget::item {{ padding: 7px 10px; border-bottom: 1px solid {bd}; }} QListWidget::item:selected {{ background: {ac}; color: {'#ffffff' if name.startswith('white_') else '#000000'}; font-weight: bold; }}")
-        self.setStyleSheet(f"QWidget {{ background: {t['bg_main']}; color: {t['text_main']}; font-family: sans-serif; font-size: 12px; }} QFrame#box {{ background: {t['bg_panel']}; border: 1px solid {bd}; border-radius: 7px; }} QPushButton, QComboBox, QLineEdit {{ background: {btn}; color: {'#111111' if name.startswith('white_') else '#ffffff'}; border: 1px solid {bd}; border-radius: 4px; padding: 2px 5px; font-size: 10px; font-weight: bold; min-height: 18px; }} QToolTip {{ background: {t['bg_panel']}; color: {ac}; border: 1px solid {ac}; padding: 4px 7px; font-size: 11px; font-weight: bold; }} QPushButton:hover, QPushButton:checked {{ background: {ac}; color: {'#ffffff' if name.startswith('white_') else '#000000'}; border: 1px solid {ac}; }}")
+        fg_sel = "#ffffff" if name.startswith("white_") else "#000000"
+        fg_btn = "#111111" if name.startswith("white_") else "#ffffff"
+        self.pl_view.setStyleSheet(f"QListWidget {{ background: {t['bg_panel']}; color: {t['text_main']}; font-size: 13px; border: 1px solid {ac}; border-radius: 5px; }} QListWidget::item {{ padding: 7px 10px; border-bottom: 1px solid {bd}; }} QListWidget::item:selected {{ background: {ac}; color: {fg_sel}; font-weight: bold; }}")
+        bg_css = f"MaxiPlayerShell {{ border-image: url({bg_full}) 0 0 0 0 stretch stretch; }} QWidget {{ background: transparent; " if has_bg else f"QWidget {{ background: {t['bg_main']}; "
+        self.setStyleSheet(bg_css + f" color: {t['text_main']}; font-family: sans-serif; font-size: 12px; }} QFrame#box {{ background: {t['bg_panel']}; border: 1px solid {bd}; border-radius: 7px; }} QPushButton, QComboBox, QLineEdit {{ background: {btn}; color: {fg_btn}; border: 1px solid {bd}; border-radius: 4px; padding: 2px 5px; font-size: 10px; font-weight: bold; min-height: 18px; }} QToolTip {{ background: {t['bg_panel']}; color: {ac}; border: 1px solid {ac}; padding: 4px 7px; font-size: 11px; font-weight: bold; }} QPushButton:hover, QPushButton:checked {{ background: {ac}; color: {fg_sel}; border: 1px solid {ac}; }}")
         self.refresh_list()
 
     def mousePressEvent(self, e):
@@ -796,7 +1030,6 @@ class CustomAimpShell(QWidget):
             if self.ab_a is not None and self.ab_b is not None and fpos >= self.ab_b: self.core.set("time-pos", self.ab_a)
             p, d = int(fpos), int(float(dur))
             self.lbl_time.setText(f"{p//60:02d}:{p%60:02d} / {d//60:02d}:{d%60:02d}")
-            self.lbl_info.setText(f"{codec} | {kbps} | {rate} Hz | Темп: {self.sl_spd.value()}% | Баланс: {self.sl_bal.value()}%")
             if not self.seek.isSliderDown(): self.seek.setRange(0, max(1, d)); self.seek.setValue(p)
         elif self.core.get("idle-active") in (True, "yes") and self.cur_idx >= 0 and not self.user_stopped:
             self.play_idx(self.cur_idx) if self.rep_mode == 2 else self.next_t()
@@ -867,12 +1100,8 @@ class CustomAimpShell(QWidget):
                 self.cfg.update(st.get("cfg", {}));
                 for k, v in self.cfg.get("custom_presets", {}).items():
                     PRESETS[k] = v
-                    if self.cb_pre.findText(k) == -1: self.cb_pre.addItem(k)
                 self.bookmarks = st.get("bookmarks", []); self.vol.setValue(st.get("vol", 80))
-                self.sl_bal.setValue(st.get("bal", 0)); self.sl_spd.setValue(st.get("spd", 100))
-                for s_sl, v in zip(self.eq_sliders, st.get("eq", [0]*10)):
-                    s_sl.blockSignals(True); s_sl.setValue(v); s_sl.blockSignals(False)
-                self.update_dsp(); last_idx = st.get("last_idx", -1)
+                self.apply_studio_dsp(); last_idx = st.get("last_idx", -1)
             except Exception: pass
         res_dirs = [getattr(sys, "_MEIPASS", ""), os.path.dirname(sys.executable), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
         for tab_title, fname in [("🇺🇦 Радіо Україна", "radio_ukraine.m3u8"), ("🌍 Радіо Світ", "radio_world.m3u8")]:
@@ -890,10 +1119,8 @@ class CustomAimpShell(QWidget):
             self.refresh_list()
         if self.cfg.get("autoplay", False) and last_idx >= 0: self.play_idx(last_idx)
 
-
     def save_state(self):
         os.makedirs(os.path.dirname(self.state_file), exist_ok=True)
-        json.dump({"playlists": self.playlists, "vol": self.vol.value(), "bal": self.sl_bal.value(), "spd": self.sl_spd.value(), "eq": [s_sl.value() for s_sl in self.eq_sliders], "last_idx": self.cur_idx, "cfg": self.cfg}, open(self.state_file, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
     def quit_app(self):
         self.save_state(); self.core.stop_proc(); QApplication.quit()
