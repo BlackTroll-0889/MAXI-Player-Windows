@@ -34,7 +34,7 @@
 ## ✨ 3. Аудіореактивна візуалізація та інтерфейс
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
@@ -45,7 +45,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
@@ -56,7 +56,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
@@ -67,7 +67,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
@@ -106,11 +106,16 @@
 ## 🚀 6. Встановлення та запуск
 
 ### 🐧 Linux (Arch / Ubuntu / Fedora / openSUSE)
-Завантажте готовий файл зі сторінки [Releases](https://github.com) або встановіть із коду:
+
+Завантажте готовий інсталятор зі сторінки **Releases**:
+- **Ubuntu / Debian:** `sudo apt install ./maxi-player_2.0.0_amd64.deb`
+- **Fedora / RedHat / openSUSE:** `sudo dnf install ./maxi-player-2.0.0-1.*.x86_64.rpm`
+- **Arch Linux / Manjaro:** `sudo pacman -U ./maxi-player-2.0.0-1-x86_64.pkg.tar.zst`
+
+Або встановіть напряму з вихідного коду:
 ```bash
 git clone https://github.com
-cd MAXI-Player
-chmod +x install.sh && ./install.sh
+cd MAXI-Player && chmod +x install.sh && ./install.sh
 ```
 
 ### 🪟 Windows 10/11 (x64)
