@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# ⚡ MAXI Player `v2.0.0 Studio Edition`
+# ⚡ MAXI Player `v2.0.1 Studio Edition`
 
 **Флагманський нативний аудіоплеєр для ПК (Black Troll AI Edition) з 32-бітним звуковим рушієм, 32-смуговим студійним еквалайзером та аудіореактивним інтерфейсом**
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 📊 1. Технічні характеристики (v2.0.0 Studio Edition)
+## 📊 1. Технічні характеристики (v2.0.1 Studio Edition)
 
 * **Звуковий рушій:** **libmpv + FFmpeg** (внутрішня обробка **32-bit float**, інтеграція **yt-dlp**, апаратне декодування, живий аналізатор спектру **WASAPI Loopback** на Windows).
 * **Студійний еквалайзер:** **32 смуги ISO 1/3 октави (20 Гц – 20 кГц)**, **25 жанрових пресетів** та збереження власних пресетів.
@@ -43,27 +43,27 @@
   <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.1 Studio Edition" width="440">
   <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <em>Живий інтерфейс MAXI Player v2.0.1 Studio Edition</em>
 </div>
 
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.1 Studio Edition" width="440">
   <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <em>Живий інтерфейс MAXI Player v2.0.1 Studio Edition</em>
 </div>
 
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
+  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.1 Studio Edition" width="440">
   <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <em>Живий інтерфейс MAXI Player v2.0.1 Studio Edition</em>
 </div>
 
 <div align="center">
@@ -106,9 +106,9 @@
 ### 🐧 Linux (Arch / Ubuntu / Fedora / openSUSE)
 
 Завантажте готовий інсталятор зі сторінки **Releases**:
-- **Ubuntu / Debian:** `sudo apt install ./maxi-player_2.0.0_amd64.deb`
-- **Fedora / RedHat / openSUSE:** `sudo dnf install ./maxi-player-2.0.0-1.*.x86_64.rpm`
-- **Arch Linux / Manjaro:** `sudo pacman -U ./maxi-player-2.0.0-1-x86_64.pkg.tar.zst`
+- **Ubuntu / Debian:** `sudo apt install ./maxi-player_2.0.1_amd64.deb`
+- **Fedora / RedHat / openSUSE:** `sudo dnf install ./maxi-player-2.0.1-1.*.x86_64.rpm`
+- **Arch Linux / Manjaro:** `sudo pacman -U ./maxi-player-2.0.1-1-x86_64.pkg.tar.zst`
 
 Або встановіть напряму з вихідного коду:
 ```bash
