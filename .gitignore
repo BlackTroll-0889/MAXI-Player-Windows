@@ -12,3 +12,6 @@ __pycache__/
 *.py[cod]
 build/
 dist/
+
+themes/backgrounds/
+themes/custom_*.json
