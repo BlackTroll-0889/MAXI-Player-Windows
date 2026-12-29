@@ -62,7 +62,7 @@ jobs:
           $iss = @(
             '[Setup]',
             'AppName=MAXI Player',
-            'AppVersion=1.0.4',
+            'AppVersion=2.0.0',
             'AppPublisher=Black Troll AI',
             'DefaultDirName={autopf}\MAXI Player',
             'DefaultGroupName=MAXI Player',
@@ -91,7 +91,7 @@ jobs:
       - name: Create Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0-win64-${{ github.run_number }}
+          tag_name: v2.0.0-win64-${{ github.run_number }}
           name: MAXI Player Windows x64 Build #${{ github.run_number }}
           files: |
             dist/MAXI-Player-Setup-x64.exe
