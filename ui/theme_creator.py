@@ -89,7 +89,7 @@ class CustomThemeEditorDialog(QDialog):
         ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes")
         cur_slug = self.p.cfg.get("skin", "")
         b_del.setVisible(os.path.isfile(os.path.join(ud, f"{cur_slug}.json")))
-                b_save = QPushButton("💾 Зберегти та застосувати тему")
+        b_save = QPushButton("💾 Зберегти та застосувати тему")
         b_save.setMinimumHeight(38)
         b_save.clicked.connect(self._save_theme)
         bot.addWidget(b_save, 1)
