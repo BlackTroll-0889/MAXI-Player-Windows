@@ -1,5 +1,11 @@
 <div align="center">
 
+**🇺🇦 [Українська](README.md) | 🇬🇧 [English](README.en.md)**
+
+</div>
+
+<div align="center">
+
 # ⚡ MAXI Player `v2.0.0 Studio Edition`
 
 **Флагманський нативний аудіоплеєр для ПК (Black Troll AI Edition) з 32-бітним звуковим рушієм, 32-смуговим студійним еквалайзером та аудіореактивним інтерфейсом**
@@ -34,9 +40,7 @@
 ## ✨ 3. Аудіореактивна візуалізація та інтерфейс
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
-  <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
@@ -45,9 +49,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
-  <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
@@ -56,9 +58,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
-  <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
@@ -67,9 +67,7 @@
 </div>
 
 <div align="center">
-  <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0" width="440">
-  <br>
-  <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
+  <img src="screenshots/player_live.png" alt="MAXI Player" width="440">
 </div>
 * **Подвійна неонова рамка:** Пульсує в такт спектру звуку по периметру списку треків та всього вікна (має перемикач у меню та автопідбір кольорів під активну тему).
 * **3 режими компактності вікна (`◫`):**
