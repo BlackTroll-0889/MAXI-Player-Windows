@@ -189,7 +189,7 @@ class MaxiPlayerShell(QWidget):
     def __init__(self, theme_path):
         super().__init__()
         self.base_dir = getattr(sys, '_MEIPASS', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-        self.state_file = os.path.expanduser("~/.config/my_aimp_state.json")
+        self.state_file = os.path.expanduser("~/.config/maxi_player_state.json")
         self.setWindowFlags(Qt.WindowType.FramelessWindowHint | Qt.WindowType.Window)
         self.setWindowTitle("MAXI Player")
         self.setAcceptDrops(True)
