@@ -15,7 +15,7 @@ try:
 
     from PyQt6.QtWidgets import QApplication
     from PyQt6.QtGui import QIcon
-    from ui.shell import CustomAimpShell
+    from ui.shell import MaxiPlayerShell
 
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
@@ -28,7 +28,7 @@ try:
     if os.path.exists(icon_p):
         app.setWindowIcon(QIcon(icon_p))
 
-    win = CustomAimpShell(os.path.join(base, "themes", "dark_orange.json"))
+    win = MaxiPlayerShell(os.path.join(base, "themes", "dark_orange.json"))
     win.show()
     sys.exit(app.exec())
 except Exception:

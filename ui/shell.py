@@ -978,7 +978,11 @@ class MaxiPlayerShell(QWidget):
         ac, bd, btn = t["accent"], t.get("border", "#333"), t.get("btn_bg", "#20242b")
         self.setWindowOpacity(float(t.get("opacity", 1.0)))
         bg_rel = t.get("bg_image", "")
-        bg_full = os.path.join(self.base_dir, "themes", bg_rel).replace("\\", "/") if bg_rel else ""
+        if bg_rel:
+            cand = os.path.expanduser(bg_rel)
+            bg_full = (cand if os.path.isabs(cand) and os.path.isfile(cand) else os.path.join(self.base_dir, "themes", bg_rel)).replace("\\", "/")
+        else:
+            bg_full = ""
         has_bg = bool(bg_full and os.path.isfile(bg_full))
         self.accent = ac; self.spec.accent.setNamedColor(ac); self.row_dancer.set_theme("light" if name.startswith("white_") else "dark", ac)
         self.lbl_logo.setStyleSheet(f"color: {ac}; font-weight: bold; font-size: 13px;")
@@ -989,7 +993,7 @@ class MaxiPlayerShell(QWidget):
         fg_sel = "#ffffff" if name.startswith("white_") else "#000000"
         fg_btn = "#111111" if name.startswith("white_") else "#ffffff"
         self.pl_view.setStyleSheet(f"QListWidget {{ background: {t['bg_panel']}; color: {t['text_main']}; font-size: 13px; border: 1px solid {ac}; border-radius: 5px; }} QListWidget::item {{ padding: 7px 10px; border-bottom: 1px solid {bd}; }} QListWidget::item:selected {{ background: {ac}; color: {fg_sel}; font-weight: bold; }}")
-        bg_css = f"MaxiPlayerShell {{ border-image: url({bg_full}) 0 0 0 0 stretch stretch; }} QWidget {{ background: transparent; " if has_bg else f"QWidget {{ background: {t['bg_main']}; "
+        bg_css = f"{type(self).__name__} {{ border-image: url("{bg_full}") 0 0 0 0 stretch stretch; }} QWidget {{ background: transparent; " if has_bg else f"QWidget {{ background: {t['bg_main']}; "
         self.setStyleSheet(bg_css + f" color: {t['text_main']}; font-family: sans-serif; font-size: 12px; }} QFrame#box {{ background: {t['bg_panel']}; border: 1px solid {bd}; border-radius: 7px; }} QPushButton, QComboBox, QLineEdit {{ background: {btn}; color: {fg_btn}; border: 1px solid {bd}; border-radius: 4px; padding: 2px 5px; font-size: 10px; font-weight: bold; min-height: 18px; }} QToolTip {{ background: {t['bg_panel']}; color: {ac}; border: 1px solid {ac}; padding: 4px 7px; font-size: 11px; font-weight: bold; }} QPushButton:hover, QPushButton:checked {{ background: {ac}; color: {fg_sel}; border: 1px solid {ac}; }}")
         self.refresh_list()
 
