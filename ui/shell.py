@@ -345,7 +345,6 @@ class MaxiPlayerShell(QWidget):
         for t, fn in [("＋ Файли", self.add_files), ("▤ Папка", self.add_dir), ("◈ Радіо", self.add_radio), ("＋ Таб", self.new_tab), ("🎤 Текст", self.open_lyrics), ("✕", self.clear_tab)]:
             b = QPushButton(t); b.clicked.connect(fn); srow.addWidget(b)
         root.addLayout(srow)
-        root.addLayout(srow)
 
         icon_p = os.path.expanduser("~/.local/share/icons/maxi-player.svg")
         icon = QIcon(icon_p) if os.path.exists(icon_p) else QIcon.fromTheme("multimedia-player")
@@ -1061,6 +1060,9 @@ class MaxiPlayerShell(QWidget):
             if self.ab_a is not None and self.ab_b is not None and fpos >= self.ab_b: self.core.set("time-pos", self.ab_a)
             p, d = int(fpos), int(float(dur))
             self.lbl_time.setText(f"{p//60:02d}:{p%60:02d} / {d//60:02d}:{d%60:02d}")
+            spd = self.dsp_state.get("speed", 100) if hasattr(self, "dsp_state") else 100
+            bal = self.dsp_state.get("bal", 0) if hasattr(self, "dsp_state") else 0
+            self.lbl_info.setText(f"{codec} | {kbps} | {rate} Hz | Темп: {spd}% | Баланс: {bal}%")
             if not self.seek.isSliderDown(): self.seek.setRange(0, max(1, d)); self.seek.setValue(p)
         elif self.core.get("idle-active") in (True, "yes") and self.cur_idx >= 0 and not self.user_stopped:
             self.play_idx(self.cur_idx) if self.rep_mode == 2 else self.next_t()
@@ -1152,6 +1154,15 @@ class MaxiPlayerShell(QWidget):
 
     def save_state(self):
         os.makedirs(os.path.dirname(self.state_file), exist_ok=True)
+        data = {
+            "playlists": self.playlists,
+            "vol": self.vol.value(),
+            "bookmarks": self.bookmarks,
+            "last_idx": self.cur_idx,
+            "cfg": self.cfg
+        }
+        with open(self.state_file, "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, indent=2)
 
     def quit_app(self):
-        self.save_state(); self.core.stop_proc(); QApplication.quit()
+        self.save_state(); self.core.cmd("quit"); QApplication.quit()
