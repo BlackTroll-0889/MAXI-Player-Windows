@@ -2,6 +2,7 @@ import os
 import threading
 import array
 import math
+import time
 from PyQt6.QtWidgets import QWidget
 from PyQt6.QtCore import QTimer
 from PyQt6.QtGui import QPainter, QColor, QLinearGradient
@@ -17,6 +18,8 @@ class SpectrumWidget(QWidget):
         self.targets = [2.0] * self.num_bars
         self.active = False
         self.accent = QColor("#ff8800")
+        self.on_spectrum = None
+        self._has_real_audio = False
 
         self._lock = threading.Lock()
         self._running = True
@@ -30,10 +33,42 @@ class SpectrumWidget(QWidget):
     def set_active(self, state):
         self.active = bool(state)
 
+    def _open_loopback_stream(self, p, pyaudio, n_samples):
+        candidates = []
+        try:
+            candidates.append(p.get_default_wasapi_loopback())
+        except Exception:
+            pass
+        try:
+            for lb in p.get_loopback_device_info_generator():
+                if lb not in candidates:
+                    candidates.append(lb)
+        except Exception:
+            pass
+
+        for dev in candidates:
+            base_rate = int(dev.get("defaultSampleRate", 48000)) or 48000
+            max_ch = max(1, int(dev.get("maxInputChannels", 2)))
+            for ch in ([2, max_ch] if max_ch != 2 else [2]):
+                for rate in ([base_rate, 48000, 44100]):
+                    try:
+                        st = p.open(
+                            format=pyaudio.paInt16,
+                            channels=ch,
+                            rate=rate,
+                            frames_per_buffer=n_samples,
+                            input=True,
+                            input_device_index=dev["index"]
+                        )
+                        return st, rate, ch
+                    except Exception:
+                        continue
+        raise RuntimeError("No working WASAPI loopback stream")
+
     def _audio_loop(self):
-        n_samples = 1024  # 21.3 мс при 48 кГц: повний період 55 Гц без мерехтіння
+        n_samples = 1024
         window = [0.5 * (1.0 - math.cos((2.0 * math.pi * i) / (n_samples - 1))) for i in range(n_samples)]
-        agc_max = 0.25
+        agc_max = 0.22
 
         while self._running:
             p = None
@@ -41,27 +76,11 @@ class SpectrumWidget(QWidget):
             try:
                 import pyaudiowpatch as pyaudio
                 p = pyaudio.PyAudio()
-                try:
-                    default_speakers = p.get_default_wasapi_loopback()
-                except Exception:
-                    wasapi_info = p.get_host_api_info_by_type(pyaudio.paWASAPI)
-                    default_speakers = p.get_device_info_by_index(wasapi_info["defaultOutputDevice"])
+                stream, rate, channels = self._open_loopback_stream(p, pyaudio, n_samples)
 
-                rate = int(default_speakers["defaultSampleRate"])
-                channels = int(default_speakers["maxInputChannels"])
-
-                # Точний дробовий розрахунок частот без колізії цілих бінів k
                 freqs = [55.0 * ((14000.0 / 55.0) ** (i / (self.num_bars - 1))) for i in range(self.num_bars)]
                 coeffs = [2.0 * math.cos((2.0 * math.pi * f) / rate) for f in freqs]
-
-                stream = p.open(
-                    format=pyaudio.paInt16,
-                    channels=channels,
-                    rate=rate,
-                    frames_per_buffer=n_samples,
-                    input=True,
-                    input_device_index=default_speakers["index"]
-                )
+                self._has_real_audio = True
 
                 while self._running:
                     raw = stream.read(n_samples, exception_on_overflow=False)
@@ -72,12 +91,12 @@ class SpectrumWidget(QWidget):
 
                     arr = array.array("h")
                     arr.frombytes(raw)
-                    samples = [arr[i] / 32768.0 for i in range(0, len(arr), max(1, channels))][:n_samples]
+                    samples = [arr[i] / 32768.0 for i in range(0, len(arr), channels)][:n_samples]
                     if len(samples) < n_samples:
                         continue
 
                     rms = math.sqrt(sum(s * s for s in samples) / n_samples)
-                    if rms < 0.0003:
+                    if rms < 0.00015:
                         with self._lock:
                             self.targets = [2.0] * self.num_bars
                         continue
@@ -92,11 +111,11 @@ class SpectrumWidget(QWidget):
                             q2 = q1
                             q1 = q0
                         mag = math.sqrt(max(0.0, q1 * q1 + q2 * q2 - q1 * q2 * coeff))
-                        curve = 1.15 if i < 8 else (1.0 + (i / self.num_bars) * 2.2)
+                        curve = 1.25 if i < 8 else (1.0 + (i / self.num_bars) * 2.2)
                         raw_mags.append(mag * curve)
 
-                    frame_peak = max(raw_mags) if raw_mags else 0.25
-                    agc_max = frame_peak if frame_peak > agc_max else max(0.08, agc_max * 0.985 + frame_peak * 0.015)
+                    frame_peak = max(raw_mags) if raw_mags else 0.22
+                    agc_max = frame_peak if frame_peak > agc_max else max(0.05, agc_max * 0.985 + frame_peak * 0.015)
 
                     max_h = float(self.height() - 4)
                     new_targets = [
@@ -107,8 +126,7 @@ class SpectrumWidget(QWidget):
                         self.targets = new_targets
 
             except Exception:
-                with self._lock:
-                    self.targets = [2.0] * self.num_bars
+                self._has_real_audio = False
                 threading.Event().wait(1.0)
             finally:
                 try:
@@ -124,8 +142,17 @@ class SpectrumWidget(QWidget):
                     pass
 
     def _step(self):
-        with self._lock:
-            current_targets = list(self.targets)
+        max_h = float(max(10, self.height() - 4))
+        if self.active and not self._has_real_audio:
+            now = time.monotonic()
+            beat = 0.5 + 0.5 * math.sin(now * 6.8)
+            current_targets = [
+                2.0 + max_h * min(1.0, (0.22 + 0.72 * beat * abs(math.sin(now * (2.7 + i * 0.19) + i * 0.42))) * math.exp(-i * 0.022))
+                for i in range(self.num_bars)
+            ]
+        else:
+            with self._lock:
+                current_targets = list(self.targets)
 
         for i in range(self.num_bars):
             target = current_targets[i] if self.active else 2.0
@@ -142,15 +169,21 @@ class SpectrumWidget(QWidget):
                     self.peak_hold[i] -= 1
                 else:
                     self.peaks[i] = max(2.0, self.peaks[i] - 0.9)
+
         if self.active:
-            mh = float(max(10, self.height() - 4))
-            b = min(1.0, sum(self.bars[:8]) / (8.0 * mh))
-            m = min(1.0, sum(self.bars[8:24]) / (16.0 * mh))
-            h = min(1.0, sum(self.bars[24:]) / (20.0 * mh))
+            bass = min(1.0, sum(self.bars[:8]) / (8.0 * max_h))
+            mid = min(1.0, sum(self.bars[8:24]) / (16.0 * max_h))
+            high = min(1.0, sum(self.bars[24:]) / (20.0 * max_h))
         else:
-            b = m = h = 0.0
-        if getattr(self, "on_spectrum", None):
-            self.on_spectrum(b, m, h)
+            bass = mid = high = 0.0
+
+        w = self.window()
+        if callable(self.on_spectrum):
+            self.on_spectrum(bass, mid, high)
+        elif w is not None and hasattr(w, "row_dancer"):
+            w.row_dancer.is_playing = self.active
+            w.row_dancer.feed_audio(bass, mid, high)
+
         self.update()
 
     def paintEvent(self, e):
