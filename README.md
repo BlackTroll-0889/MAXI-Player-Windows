@@ -38,7 +38,6 @@
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
-
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
   <br>
@@ -50,7 +49,6 @@
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
-
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
   <br>
@@ -62,7 +60,6 @@
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
-
 <div align="center">
   <img src="screenshots/player_live.png" alt="MAXI Player v2.0.0 Studio Edition" width="440">
   <br>
@@ -74,8 +71,6 @@
   <br>
   <em>Живий інтерфейс MAXI Player v2.0.0 Studio Edition</em>
 </div>
-
-
 * **Подвійна неонова рамка:** Пульсує в такт спектру звуку по периметру списку треків та всього вікна (має перемикач у меню та автопідбір кольорів під активну тему).
 * **3 режими компактності вікна (`◫`):**
   1. Повний студійний плеєр зі списком треків.
