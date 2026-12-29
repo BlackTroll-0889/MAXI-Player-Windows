@@ -44,7 +44,7 @@ class ThemeGalleryDialog(QDialog):
         self.lbl = QLabel("")
         bot.addWidget(self.lbl)
         bot.addStretch(1)
-        self.b_del = QPushButton("🗑️ Видалити"); self.b_del.clicked.connect(self._del_custom); bot.addWidget(self.b_del); b_new = QPushButton("➕ Створити свою")
+        b_new = QPushButton("➕ Створити свою")
         b_new.clicked.connect(self._open_creator)
         bot.addWidget(b_new)
         ok = QPushButton("✅ Готово")
@@ -82,7 +82,7 @@ class ThemeGalleryDialog(QDialog):
             it = self.grid.takeAt(0)
             if it.widget(): it.widget().deleteLater()
         q = self.search.text().strip().lower()
-        act = self.p.cfg.get("skin", "dark_orange"); ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes"); self.b_del.setEnabled(os.path.isfile(os.path.join(ud, f"{act}.json")))
+        act = self.p.cfg.get("skin", "dark_orange")
         n = 0
         for slug, d in self.themes:
             title = d.get("name", slug)
@@ -107,21 +107,6 @@ class ThemeGalleryDialog(QDialog):
             self.grid.addWidget(card, n // 2, n % 2)
             n += 1
         self.lbl.setText(f"Знайдено тем: {n} із {len(self.themes)}")
-
-    def _del_custom(self):
-        slug = self.p.cfg.get("skin", "")
-        ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes")
-        jf = os.path.join(ud, f"{slug}.json")
-        if not os.path.isfile(jf): return
-        if QMessageBox.question(self, "Видалення теми", f"Видалити власну тему «{slug}»?", QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No) != QMessageBox.StandardButton.Yes: return
-        try:
-            bg = json.load(open(jf, encoding="utf-8")).get("bg_image", "")
-            if bg and os.path.isfile(os.path.join(ud, bg)): os.remove(os.path.join(ud, bg))
-        except Exception: pass
-        os.remove(jf)
-        self.themes = self._load_all()
-        self.p.load_skin("dark_orange")
-        self._rebuild()
 
     def _open_creator(self):
         from ui.theme_creator import CustomThemeEditorDialog
