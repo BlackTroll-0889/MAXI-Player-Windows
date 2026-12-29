@@ -123,7 +123,7 @@ class CustomThemeEditorDialog(QDialog):
         if len(slug) < 8:
             slug = f"custom_theme_{abs(hash(title)) % 10000}"
 
-        themes_dir = os.path.join(self.p.base_dir, "themes")
+        themes_dir = os.path.join(os.path.expanduser("~"), ".maxi_player_themes")
         os.makedirs(themes_dir, exist_ok=True)
 
         saved_img_rel = ""

@@ -45,7 +45,7 @@ class SpectrumWidget(QWidget):
                 default_speakers = p.get_device_info_by_index(wasapi_info["defaultOutputDevice"])
                 if not default_speakers["isLoopbackDevice"]:
                     for loopback in p.get_loopback_device_info_generator():
-                        if default_speakers["name"] in loopback["name"]:
+                        if True:
                             default_speakers = loopback
                             break
 
@@ -144,6 +144,15 @@ class SpectrumWidget(QWidget):
                     self.peak_hold[i] -= 1
                 else:
                     self.peaks[i] = max(2.0, self.peaks[i] - 0.9)
+        if self.active:
+            mh = float(max(10, self.height() - 4))
+            b = min(1.0, sum(self.bars[:8]) / (8.0 * mh))
+            m = min(1.0, sum(self.bars[8:24]) / (16.0 * mh))
+            h = min(1.0, sum(self.bars[24:]) / (20.0 * mh))
+        else:
+            b = m = h = 0.0
+        if getattr(self, "on_spectrum", None):
+            self.on_spectrum(b, m, h)
         self.update()
 
     def paintEvent(self, e):

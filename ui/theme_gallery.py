@@ -54,9 +54,9 @@ class ThemeGalleryDialog(QDialog):
         self._rebuild()
 
     def _load_all(self):
-        td = os.path.join(self.p.base_dir, "themes")
         res = []
-        if os.path.isdir(td):
+        for td in [os.path.join(self.p.base_dir, "themes"), os.path.join(os.path.expanduser("~"), ".maxi_player_themes")]:
+          if os.path.isdir(td):
             for f in sorted(os.listdir(td)):
                 if f.endswith(".json"):
                     try:

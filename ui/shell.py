@@ -278,7 +278,7 @@ class MaxiPlayerShell(QWidget):
         self._cover_timer.timeout.connect(lambda: self.lbl_cover.setVisible(False))
         mid_h.addWidget(self.lbl_cover)
 
-        self.spec = SpectrumWidget(); self.spec.setMinimumHeight(44); mid_h.addWidget(self.spec, 1)
+        self.spec = SpectrumWidget(); self.spec.on_spectrum = lambda b, m, h: self.row_dancer.feed_audio(b, m, h); self.spec.setMinimumHeight(44); mid_h.addWidget(self.spec, 1)
         box_v.addLayout(mid_h, 1)
 
         # 3. Нижня шкала перемотування — жорстко закріплена на місці на всю ширину!
@@ -979,7 +979,7 @@ class MaxiPlayerShell(QWidget):
         ThemeGalleryDialog(self).exec()
 
     def load_skin(self, name):
-        path = os.path.join(self.base_dir, "themes", f"{name}.json")
+        path = (os.path.join(os.path.expanduser("~"), ".maxi_player_themes", f"{name}.json") if os.path.exists(os.path.join(os.path.expanduser("~"), ".maxi_player_themes", f"{name}.json")) else os.path.join(self.base_dir, "themes", f"{name}.json"))
         if not os.path.exists(path): return
         self.cfg["skin"] = name
         t = json.load(open(path, encoding="utf-8"))
@@ -988,7 +988,7 @@ class MaxiPlayerShell(QWidget):
         bg_rel = t.get("bg_image", "")
         if bg_rel:
             cand = os.path.expanduser(bg_rel)
-            bg_full = (cand if os.path.isabs(cand) and os.path.isfile(cand) else os.path.join(self.base_dir, "themes", bg_rel)).replace("\\", "/")
+            bg_full = (cand if os.path.isabs(cand) and os.path.isfile(cand) else (os.path.join(os.path.expanduser("~"), ".maxi_player_themes", bg_rel) if os.path.exists(os.path.join(os.path.expanduser("~"), ".maxi_player_themes", bg_rel)) else os.path.join(self.base_dir, "themes", bg_rel))).replace("\\", "/")
         else:
             bg_full = ""
         has_bg = bool(bg_full and os.path.isfile(bg_full))
