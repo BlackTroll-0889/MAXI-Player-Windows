@@ -82,7 +82,7 @@ class ThemeGalleryDialog(QDialog):
             it = self.grid.takeAt(0)
             if it.widget(): it.widget().deleteLater()
         q = self.search.text().strip().lower()
-        act = self.p.cfg.get("skin", "dark_orange"); ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes"); self.b_del.setVisible(os.path.isfile(os.path.join(ud, f"{act}.json")))
+        act = self.p.cfg.get("skin", "dark_orange"); ud = os.path.join(os.path.expanduser("~"), ".maxi_player_themes"); self.b_del.setEnabled(os.path.isfile(os.path.join(ud, f"{act}.json")))
         n = 0
         for slug, d in self.themes:
             title = d.get("name", slug)
