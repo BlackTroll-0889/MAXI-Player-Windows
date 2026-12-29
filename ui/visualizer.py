@@ -41,13 +41,11 @@ class SpectrumWidget(QWidget):
             try:
                 import pyaudiowpatch as pyaudio
                 p = pyaudio.PyAudio()
-                wasapi_info = p.get_host_api_info_by_type(pyaudio.paWASAPI)
-                default_speakers = p.get_device_info_by_index(wasapi_info["defaultOutputDevice"])
-                if not default_speakers["isLoopbackDevice"]:
-                    for loopback in p.get_loopback_device_info_generator():
-                        if True:
-                            default_speakers = loopback
-                            break
+                try:
+                    default_speakers = p.get_default_wasapi_loopback()
+                except Exception:
+                    wasapi_info = p.get_host_api_info_by_type(pyaudio.paWASAPI)
+                    default_speakers = p.get_device_info_by_index(wasapi_info["defaultOutputDevice"])
 
                 rate = int(default_speakers["defaultSampleRate"])
                 channels = int(default_speakers["maxInputChannels"])
