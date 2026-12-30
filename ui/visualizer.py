@@ -158,11 +158,13 @@ class SpectrumWidget(QWidget):
         w = self.window()
         if w and hasattr(w, "core"):
             try:
-                is_idle = w.core.get("idle-active", True)
-                is_paused = w.core.get("pause", False)
+                is_idle = w.core.get("idle-active")
+                if is_idle is None:
+                    is_idle = True
+                is_paused = bool(w.core.get("pause"))
                 self.active = bool(not is_idle and not is_paused)
-                path = w.core.get("path", "") or ""
-                pos = float(w.core.get("time-pos", 0.0) or 0.0)
+                path = w.core.get("path") or ""
+                pos = float(w.core.get("time-pos") or 0.0)
                 if path and path != self._cur_uri:
                     self._cur_uri = path
                     self._last_pos = pos
@@ -194,6 +196,8 @@ class SpectrumWidget(QWidget):
         mid = min(1.0, sum(self.bars[8:24]) / (16.0 * max_h)) if self.active else 0.0
         high = min(1.0, sum(self.bars[24:]) / (20.0 * max_h)) if self.active else 0.0
 
+        if w and hasattr(w, "row_dancer"):
+            w.row_dancer.is_playing = self.active
         if callable(self.on_spectrum):
             self.on_spectrum(bass, mid, high)
         elif w and hasattr(w, "row_dancer"):
