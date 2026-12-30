@@ -5,7 +5,7 @@ import sys
 import os, json, random
 from PyQt6.QtWidgets import (
     QApplication, QWidget, QVBoxLayout, QHBoxLayout, QPushButton, QLabel,
-    QSlider, QTabWidget, QListWidget, QFileDialog, QListWidgetItem, QFrame,
+    QSlider, QStyle, QStyleOptionSlider, QTabWidget, QListWidget, QFileDialog, QListWidgetItem, QFrame,
     QLineEdit, QInputDialog, QComboBox, QSystemTrayIcon, QMenu, QMessageBox,
     QDialog, QCheckBox, QFormLayout, QSizePolicy
 )
@@ -193,6 +193,31 @@ class ClickableSeekSlider(QSlider):
             return
         super().mousePressEvent(e)
 
+class ClickSlider(QSlider):
+    def mousePressEvent(self, e):
+        if e.button() == Qt.MouseButton.LeftButton:
+            opt = QStyleOptionSlider()
+            self.initStyleOption(opt)
+            gr = self.style().subControlRect(QStyle.ComplexControl.CC_Slider, opt, QStyle.SubControl.SC_SliderGroove, self)
+            sr = self.style().subControlRect(QStyle.ComplexControl.CC_Slider, opt, QStyle.SubControl.SC_SliderHandle, self)
+            if self.orientation() == Qt.Orientation.Horizontal:
+                slider_length = sr.width()
+                slider_min = gr.x()
+                slider_max = gr.right() - slider_length + 1
+                pos = e.position().toPoint().x() - slider_length // 2
+            else:
+                slider_length = sr.height()
+                slider_min = gr.y()
+                slider_max = gr.bottom() - slider_length + 1
+                pos = e.position().toPoint().y() - slider_length // 2
+            val = QStyle.sliderValueFromPosition(self.minimum(), self.maximum(), pos - slider_min, slider_max - slider_min, opt.upsideDown)
+            self.setValue(val)
+            self.sliderMoved.emit(val)
+            self.sliderReleased.emit()
+            e.accept()
+            return
+        super().mousePressEvent(e)
+
 class MaxiPlayerShell(QWidget):
     def __init__(self, theme_path):
         super().__init__()
@@ -217,7 +242,7 @@ class MaxiPlayerShell(QWidget):
         self._build_ui()
         QShortcut(QKeySequence(Qt.Key.Key_Space), self, self.toggle_p)
         QShortcut(QKeySequence(Qt.Key.Key_Delete), self, self.del_selected)
-        QShortcut(QKeySequence("Q"), self, self.toggle_queue_selected)
+        QShortcut(QKeySequence("Q"), self.pl_view, self.toggle_queue_selected, context=Qt.ShortcutContext.WidgetShortcut)
         QShortcut(QKeySequence("Ctrl+Q"), self, self.clear_queue)
         QShortcut(QKeySequence(Qt.Key.Key_MediaPlay), self, self.toggle_p)
         QShortcut(QKeySequence(Qt.Key.Key_MediaTogglePlayPause), self, self.toggle_p)
@@ -226,6 +251,9 @@ class MaxiPlayerShell(QWidget):
         QShortcut(QKeySequence(Qt.Key.Key_MediaStop), self, self.stop_t)
         QShortcut(QKeySequence("Ctrl+U"), self, self.open_universal_url)
         self.mpris = MediaBridge(self)
+        from ui.pro_addons import CoverFetcher
+        self.cover_fetcher = CoverFetcher(self)
+        self.cover_fetcher.cover_ready.connect(self._on_online_cover)
 
     def _build_ui(self):
         root = QVBoxLayout(self)
@@ -426,6 +454,7 @@ class MaxiPlayerShell(QWidget):
         m = QMenu(self)
         m.addAction("📂 Додати файли...", self.add_files); m.addAction("📁 Додати папку...", self.add_dir)
         m.addAction("📡 Каталог радіостанцій...", self.open_radio_catalog)
+        m.addAction("🌐 Відкрити посилання / потік (Ctrl+U)...", self.open_universal_url)
         m.addAction("▶ YouTube / SoundCloud URL...", self.add_youtube)
         m.addAction("📻 Інтернет-радіо (URL)...", self.add_radio)
         m.addAction("🎤 Текст пісні (Lyrics)...", self.open_lyrics)
@@ -440,6 +469,7 @@ class MaxiPlayerShell(QWidget):
         act_pulse.setCheckable(True)
         _st = self._load_pulse_state(); act_pulse.setChecked(_st); (setattr(self.row_dancer, "enabled", _st) if hasattr(self, "row_dancer") else None)
         act_pulse.toggled.connect(self.toggle_pulse_border)
+        m.addAction("💾 Профілі та бекап (.zip)...", self.open_profile_backup)
         m.addAction("⚙️ Налаштування...", lambda: SettingsDialog(self).exec())
         m.addAction("🔤 Сортування списку...", self.open_sort_gallery)
         m.addAction("🧹 Очистити список", self.clear_tab); m.addAction("❌ Вихід", self.quit_app)
@@ -481,6 +511,15 @@ class MaxiPlayerShell(QWidget):
         lay = QVBoxLayout(dlg)
 
         top = QHBoxLayout()
+        lw = QListWidget()
+
+        def reload_favs():
+            lw.clear()
+            for i, tr in enumerate(favs):
+                it = QListWidgetItem(f"{i+1}. {tr.get('title', '')}")
+                it.setData(Qt.ItemDataRole.UserRole, i)
+                lw.addItem(it)
+
         b_add_cur = QPushButton("➕ Додати поточний трек")
         def add_cur():
             if 0 <= self.cur_idx < len(self.playlists.get(self.cur_tab, [])):
@@ -499,16 +538,7 @@ class MaxiPlayerShell(QWidget):
         b_tab.clicked.connect(open_tab)
         top.addWidget(b_tab)
         lay.addLayout(top)
-
-        lw = QListWidget()
         lay.addWidget(lw, 1)
-
-        def reload_favs():
-            lw.clear()
-            for i, tr in enumerate(favs):
-                it = QListWidgetItem(f"{i+1}. {tr.get('title', '')}")
-                it.setData(Qt.ItemDataRole.UserRole, i)
-                lw.addItem(it)
 
         def play_fav(item):
             i = item.data(Qt.ItemDataRole.UserRole)
@@ -605,7 +635,12 @@ class MaxiPlayerShell(QWidget):
         pass
 
     def close_tab(self, idx):
-        if self.tabs.count() > 1: self.playlists.pop(self.tabs.tabText(idx).split(" (")[0], None); self.tabs.removeTab(idx)
+        if self.tabs.count() > 1:
+            tab_name = self.tabs.tabText(idx).split(" (")[0]
+            if tab_name == self.cur_tab:
+                self.cur_idx = -1
+            self.playlists.pop(tab_name, None)
+            self.tabs.removeTab(idx)
 
     def add_files(self):
         sd = os.path.expanduser("~/Музика") if os.path.exists(os.path.expanduser("~/Музика")) else os.path.expanduser("~")
@@ -705,7 +740,7 @@ class MaxiPlayerShell(QWidget):
             self.user_stopped = False; self.core.cmd(f'loadfile "{p}" replace'); self.core.set("pause", "no")
             if "start" in items[idx]: QTimer.singleShot(250, lambda st=items[idx]["start"]: self.core.set("time-pos", st))
             subprocess.Popen(["notify-send", "-a", "MAXI Player", "▶ Зараз грає", items[idx]["title"]], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            self.lbl_track.setText(items[idx]["title"]); self.tray.setToolTip(f"MAXI Player: {items[idx]['title']}"); self.lbl_cover.setPixmap(extract_cover(items[idx]["uri"], self.accent)); self.lbl_cover.setVisible(True); (self._cover_timer.start(3500) if hasattr(self, "_cover_timer") else None); self.spec.set_active(True); self.refresh_list(); self.row_dancer.on_track_started(idx, items[idx].get("title", ""), items[idx].get("uri", ""))
+            self.lbl_track.setText(items[idx]["title"]); self.tray.setToolTip(f"MAXI Player: {items[idx]['title']}"); self.lbl_cover.setPixmap(extract_cover(items[idx]["uri"], self.accent)); self.cover_fetcher.fetch_async(items[idx]["uri"], items[idx]["title"]); self.lbl_cover.setVisible(True); (self._cover_timer.start(3500) if hasattr(self, "_cover_timer") else None); self.spec.set_active(True); self.refresh_list(); self.row_dancer.on_track_started(idx, items[idx].get("title", ""), items[idx].get("uri", ""))
 
     def toggle_p(self):
         if self.cur_idx < 0 and self.playlists.get(self.cur_tab):
@@ -799,7 +834,12 @@ class MaxiPlayerShell(QWidget):
             nxt = self.queue.pop(0)
             p = nxt["uri"].replace('"', '\"')
             self.user_stopped = False; self.core.cmd(f'loadfile "{p}" replace'); self.core.set("pause", "no")
-            self.lbl_track.setText(f"[Черга] {nxt['title']}"); self.spec.set_active(True); self.refresh_list()
+            subprocess.Popen(["notify-send", "-a", "MAXI Player", "▶ За чергою", nxt["title"]], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            self.lbl_track.setText(f"[Черга] {nxt['title']}")
+            self.lbl_cover.setPixmap(extract_cover(nxt["uri"], self.accent)); self.lbl_cover.setVisible(True)
+            if hasattr(self, "_cover_timer"): self._cover_timer.start(3500)
+            if hasattr(self, "cover_fetcher"): self.cover_fetcher.fetch_async(nxt["uri"], nxt["title"])
+            self.spec.set_active(True); self.refresh_list(); self.row_dancer.on_track_started(0, nxt.get("title", ""), nxt.get("uri", ""))
             return
         items = self.playlists.get(self.cur_tab, [])
         if not items: return
@@ -888,9 +928,11 @@ class MaxiPlayerShell(QWidget):
 
     def set_lang(self, code):
         self.lang = code
+        self.cfg["lang"] = code
+        self.save_state()
         _, m_txt, s_txt, eq_txt, rad_txt, add_txt, pl_txt, l_lbl = self.LANGS.get(code, self.LANGS["UA"])
         self.btn_menu.setText(m_txt)
-        if hasattr(self, "ed_search"): self.ed_search.setPlaceholderText(s_txt)
+        if hasattr(self, "search"): self.search.setPlaceholderText(s_txt)
         if hasattr(self, "btn_rad"): self.btn_rad.setText(rad_txt)
         if hasattr(self, "btn_add"): self.btn_add.setText(add_txt)
         if hasattr(self, "btn_pl"): self.btn_pl.setText(pl_txt)
@@ -1105,7 +1147,7 @@ class MaxiPlayerShell(QWidget):
             self.refresh_list()
 
     def toggle_rec(self, checked):
-        if checked and self.cur_idx >= 0:
+        if checked and (self.cur_idx >= 0 or self.spec.active):
             os.makedirs(os.path.expanduser("~/Музика/Записи_MAXI_Player"), exist_ok=True)
             out = os.path.expanduser(f"~/Музика/Записи_MAXI_Player/rec_{int(time.time())}.mp3").replace('"', '\"')
             self.core.set("stream-record", out)
@@ -1134,7 +1176,7 @@ class MaxiPlayerShell(QWidget):
                 for k, v in self.cfg.get("custom_presets", {}).items():
                     PRESETS[k] = v
                 self.bookmarks = st.get("bookmarks", []); self.vol.setValue(st.get("vol", 80))
-                self.apply_studio_dsp(); last_idx = st.get("last_idx", -1)
+                self.apply_studio_dsp(); self.set_lang(self.cfg.get("lang", "UA")); last_idx = st.get("last_idx", -1)
             except Exception: pass
         res_dirs = [getattr(sys, "_MEIPASS", ""), os.path.dirname(sys.executable), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
         for tab_title, fname in [("🇺🇦 Радіо Україна", "radio_ukraine.m3u8"), ("🌍 Радіо Світ", "radio_world.m3u8")]:

@@ -22,7 +22,7 @@ class CoverFetcher(QObject):
         def worker():
             try:
                 q = urllib.parse.quote(clean)
-                url = f"https://apple.com{q}&media=music&limit=1"
+                url = f"https://itunes.apple.com/search?term={q}&media=music&limit=1"
                 req = urllib.request.Request(url, headers={"User-Agent": "MAXI Player/2.0"})
                 with urllib.request.urlopen(req, timeout=4) as r:
                     data = json.loads(r.read().decode("utf-8", "ignore"))

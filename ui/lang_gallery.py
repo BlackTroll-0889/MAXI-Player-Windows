@@ -42,7 +42,7 @@ class LanguageGalleryDialog(QDialog):
             it = self.grid.takeAt(0)
             if it.widget(): it.widget().deleteLater()
         q = self.search.text().strip().lower()
-        cur = self.p.cfg.get("lang", "uk")
+        cur = self.p.cfg.get("lang", "UA")
         ac = getattr(self.p, "accent", "#ff8800")
         n = 0
         for code, info in self.langs:

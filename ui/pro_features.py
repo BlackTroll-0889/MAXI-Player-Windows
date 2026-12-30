@@ -16,7 +16,7 @@ class LyricsDialog(QDialog):
         self.txt.setStyleSheet("font-size: 13px; line-height: 1.4;")
         l.addWidget(self.txt)
         try:
-            url = "https://lrclib.net" + urllib.parse.quote(clean)
+            url = "https://lrclib.net/api/search?q=" + urllib.parse.quote(clean)
             req = urllib.request.Request(url, headers={"User-Agent": "MAXI Player/1.0"})
             data = json.loads(urllib.request.urlopen(req, timeout=8).read().decode())
             if data and isinstance(data, list):

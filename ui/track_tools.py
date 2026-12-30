@@ -1,5 +1,5 @@
 import os, json, datetime, subprocess
-from PyQt6.QtWidgets import QDialog, QVBoxLayout, QHBoxLayout, QLabel, QPushButton, QLineEdit, QFormLayout, QMessageBox, QApplication
+from PyQt6.QtWidgets import QDialog, QVBoxLayout, QHBoxLayout, QLabel, QPushButton, QLineEdit, QFormLayout, QMessageBox, QApplication, QInputDialog
 from PyQt6.QtCore import Qt, QTimer, QMimeData, QUrl
 from ui.extras import extract_cover
 
