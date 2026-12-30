@@ -15,3 +15,4 @@ dist/
 
 themes/backgrounds/
 themes/custom_*.json
+__pycache__/
