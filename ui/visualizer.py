@@ -55,7 +55,6 @@ class SpectrumWidget(QWidget):
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL
         )
         self.detected_backend = f"Linux PipeWire/Pulse: {mon} (48 kHz)"
-        self.setToolTip(f"🎧 Джерело візуалізації: {self.detected_backend}")
         self._has_real_audio = True
         bytes_needed = n_samples * 2
         try:
@@ -143,7 +142,6 @@ class SpectrumWidget(QWidget):
                     if chosen: break
                 if not stream or not chosen: raise RuntimeError("No capture device")
                 self.detected_backend = f"{tag}: {chosen.get('name', 'Audio')} ({rate} Hz)"
-                self.setToolTip(f"🎧 Джерело візуалізації: {self.detected_backend}")
                 freqs = [55.0 * ((14000.0 / 55.0) ** (i / (self.num_bars - 1))) for i in range(self.num_bars)]
                 coeffs = [2.0 * math.cos((2.0 * math.pi * f) / rate) for f in freqs]
                 self._has_real_audio = True
@@ -159,6 +157,9 @@ class SpectrumWidget(QWidget):
                     if len(samples) < n_samples: continue
                     if math.sqrt(sum(s * s for s in samples) / n_samples) < 0.00015:
                         silent += 1
+                        if silent > 25:
+                            self._has_real_audio = False
+                            self.detected_backend = "Auto-DSP Spectrum"
                         if silent > 95 and len(cands) > 1: break
                         with self._lock: self.targets = [2.0] * self.num_bars
                         continue
@@ -167,7 +168,6 @@ class SpectrumWidget(QWidget):
             except Exception:
                 self._has_real_audio = False
                 self.detected_backend = "Auto-DSP Spectrum (Fallback)"
-                self.setToolTip(f"🎧 Джерело візуалізації: {self.detected_backend}")
                 threading.Event().wait(1.2)
             finally:
                 try:
@@ -176,6 +176,9 @@ class SpectrumWidget(QWidget):
                 except Exception: pass
 
     def _step(self):
+        if getattr(self, "_last_tip", "") != self.detected_backend:
+            self._last_tip = self.detected_backend
+            self.setToolTip(f"🎧 Джерело візуалізації: {self.detected_backend}")
         max_h = float(max(10, self.height() - 4))
         if self.active and not self._has_real_audio:
             now = time.monotonic()
