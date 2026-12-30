@@ -2,7 +2,7 @@
 
 **🇺🇦 [Українська](README.md) | 🇬🇧 [English](README.en.md)**
 
-# ⚡ MAXI Player v2.0.1 Studio Edition
+# ⚡ MAXI Player v2.0.3 Studio Edition
 
 **Native Desktop Audio Player with a 32-Bit Engine, 32-Band Equalizer, and Audio-Reactive Interface**
 
