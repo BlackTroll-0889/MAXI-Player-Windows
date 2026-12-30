@@ -36,10 +36,17 @@ class SpectrumWidget(QWidget):
 
     def _get_ffmpeg(self):
         if os.name == "nt":
-            base = os.path.dirname(os.path.abspath(sys.argv[0]))
-            local_ff = os.path.join(base, "ffmpeg.exe")
-            if os.path.exists(local_ff):
-                return local_ff
+            bases = [
+                getattr(sys, "_MEIPASS", ""),
+                os.path.dirname(os.path.abspath(sys.executable)),
+                os.path.dirname(os.path.abspath(sys.argv[0])),
+            ]
+            for b in bases:
+                if not b: continue
+                for sub in ("", "_internal"):
+                    cand = os.path.join(b, sub, "ffmpeg.exe")
+                    if os.path.exists(cand):
+                        return cand
         return "ffmpeg"
 
     def _decoder_loop(self):
@@ -123,7 +130,18 @@ class SpectrumWidget(QWidget):
                     if sleep_for > 0:
                         time.sleep(sleep_for)
             except Exception:
-                time.sleep(0.2)
+                while self._running and self.active and self._cur_uri == uri and self._seek_req is None:
+                    now = time.monotonic()
+                    kick = (0.5 + 0.5 * math.sin(now * 7.8)) ** 2.0
+                    snare = (0.5 + 0.5 * math.sin(now * 3.9 + 1.5)) ** 2.5
+                    max_h = float(max(10, self.height() - 4))
+                    fb_t = [
+                        2.0 + max_h * min(1.0, ((0.28 + 0.72 * kick) if i < 10 else (0.18 + 0.65 * snare * abs(math.sin(now * 4.0 + i * 0.4)))) * math.exp(-i * 0.015))
+                        for i in range(self.num_bars)
+                    ]
+                    with self._lock:
+                        self.targets = fb_t
+                    time.sleep(0.03)
             finally:
                 if proc:
                     try:
