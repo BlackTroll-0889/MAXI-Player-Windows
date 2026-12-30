@@ -1020,16 +1020,31 @@ class MaxiPlayerShell(QWidget):
         ThemeGalleryDialog(self).exec()
 
     def load_skin(self, name):
-        path = (os.path.join(os.path.expanduser("~"), ".maxi_player_themes", f"{name}.json") if os.path.exists(os.path.join(os.path.expanduser("~"), ".maxi_player_themes", f"{name}.json")) else os.path.join(self.base_dir, "themes", f"{name}.json"))
-        if not os.path.exists(path): return
-        self.cfg["skin"] = name
+        clean_name = os.path.splitext(os.path.basename(str(name)))[0] if name else "dark_orange"
+        cand_paths = [
+            str(name) if str(name).endswith(".json") and os.path.exists(str(name)) else "",
+            os.path.join(os.path.expanduser("~"), ".maxi_player_themes", f"{clean_name}.json"),
+            os.path.join(getattr(sys, "_MEIPASS", ""), "themes", f"{clean_name}.json"),
+            os.path.join(os.path.dirname(os.path.abspath(sys.executable)), "_internal", "themes", f"{clean_name}.json"),
+            os.path.join(os.path.dirname(os.path.abspath(sys.executable)), "themes", f"{clean_name}.json"),
+            os.path.join(self.base_dir, "themes", f"{clean_name}.json"),
+        ]
+        path = next((p for p in cand_paths if p and os.path.exists(p)), "")
+        if not path:
+            return
+        self.cfg["skin"] = clean_name
+        if hasattr(self, "timer"):
+            try:
+                self.save_state()
+            except Exception:
+                pass
         t = json.load(open(path, encoding="utf-8"))
         ac, bd, btn = t["accent"], t.get("border", "#333"), t.get("btn_bg", "#20242b")
         self.setWindowOpacity(float(t.get("opacity", 1.0)))
         bg_rel = t.get("bg_image", "")
         if bg_rel:
             cand = os.path.expanduser(bg_rel)
-            bg_full = (cand if os.path.isabs(cand) and os.path.isfile(cand) else (os.path.join(os.path.expanduser("~"), ".maxi_player_themes", bg_rel) if os.path.exists(os.path.join(os.path.expanduser("~"), ".maxi_player_themes", bg_rel)) else os.path.join(self.base_dir, "themes", bg_rel))).replace("\\", "/")
+            bg_full = next((p.replace("\\", "/") for p in [cand, os.path.join(os.path.expanduser("~"), ".maxi_player_themes", bg_rel), os.path.join(getattr(sys, "_MEIPASS", ""), "themes", bg_rel), os.path.join(os.path.dirname(os.path.abspath(sys.executable)), "_internal", "themes", bg_rel), os.path.join(self.base_dir, "themes", bg_rel)] if p and os.path.isfile(p)), "")
         else:
             bg_full = ""
         has_bg = bool(bg_full and os.path.isfile(bg_full))
