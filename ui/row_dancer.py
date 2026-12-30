@@ -39,6 +39,8 @@ class PlaylistRowDancer(QWidget):
 
     def feed_audio(self, bass: float, mid: float = 0.0, high: float = 0.0, raw_bars=None):
         rb = max(0.0, min(1.0, bass))
+        if rb > 0.02:
+            self.is_playing = True
         rm = max(0.0, min(1.0, mid))
         rh = max(0.0, min(1.0, high))
 
